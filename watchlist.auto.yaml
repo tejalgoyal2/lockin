@@ -85,3 +85,5 @@ boards:
   - {ats: greenhouse, slug: clutch, name: "clutch"}        # 85 Canadian postings when found, 2026-11-28
   - {ats: lever, slug: ataccama, name: "ataccama"}        # 5 Canadian postings when found, 2026-11-28
   - {ats: workday, slug: openlane.wd115/openlane_careers, name: "openlane"}        # 49 Canadian postings when found, 2026-11-28
+  - {ats: workday, slug: southbow.wd10/southbow, name: "southbow"}        # 4 Canadian postings when found, 2026-11-28
+  - {ats: lever, slug: sunrisefarms, name: "sunrisefarms"}        # 31 Canadian postings when found, 2026-11-28

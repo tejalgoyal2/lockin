@@ -221,9 +221,18 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "ServiceRocket",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "empty"
+  },
+  "lever/sunrisefarms": {
+   "canadian": 31,
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "name": "sunrisefarms",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
   },
   "lever/syntronic": {
    "canadian": 24,
@@ -498,7 +507,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "autostore",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -544,7 +553,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "barr",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -1716,9 +1725,9 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "myhrabc",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/myview.wd3/holt_renfrew_external_career_site": {
    "canadian": 0,
@@ -1795,6 +1804,16 @@
    "seen": 4,
    "status": "dead"
   },
+  "workday/omers.wd3/omers_external": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/omers_externa",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "name": "omers",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/openlane.wd115/openlane_careers": {
    "canadian": 49,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openl",
@@ -1831,7 +1850,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "osc",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -1889,9 +1908,9 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "pillsburylaw",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
-   "status": "error"
+   "status": "empty"
   },
   "workday/premierresearch.wd12/premierresearch": {
    "canadian": 0,
@@ -2029,7 +2048,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "sanimax",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -2096,7 +2115,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "soti",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -2107,6 +2126,15 @@
    "name": "soti",
    "probes": 0,
    "seen": 6,
+   "status": "added"
+  },
+  "workday/southbow.wd10/southbow": {
+   "canadian": 4,
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "name": "southbow",
+   "probes": 0,
+   "seen": 3,
    "status": "added"
   },
   "workday/spgi.wd5/spgi_careers": {
@@ -2124,7 +2152,7 @@
    "first": "2026-11-28",
    "last": "2026-11-28",
    "name": "sprinklr",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -2877,6 +2905,11 @@
    "fails": 4,
    "last_fail": "2026-11-20",
    "next_try": "2026-12-04"
+  },
+  "workday/openlane.wd115/openlane_careers": {
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openl",
+   "fails": 1,
+   "last_fail": "2026-11-28"
   },
   "workday/paloaltonetworks.wd5/panwexternalcareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloalto",

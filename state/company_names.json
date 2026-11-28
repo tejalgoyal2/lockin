@@ -215,6 +215,10 @@
   "name": "Martello Technologies",
   "checked": "2026-10-28"
  },
+ "BambooHR:mmist": {
+  "name": "MMIST",
+  "checked": "2026-11-28"
+ },
  "BambooHR:morison": {
   "name": "Morison Insurance Brokers",
   "checked": "2026-11-15"
@@ -734,6 +738,10 @@
  "Workday:ryan.wd1.myworkdayjobs.com/students-graduates": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles": {
+  "name": "",
+  "checked": "2026-11-28"
  },
  "Workday:sandvik.wd3.myworkdayjobs.com/coromant-jobs": {
   "name": "",
