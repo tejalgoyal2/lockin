@@ -87,3 +87,6 @@ boards:
   - {ats: workday, slug: openlane.wd115/openlane_careers, name: "openlane"}        # 49 Canadian postings when found, 2026-11-28
   - {ats: workday, slug: southbow.wd10/southbow, name: "southbow"}        # 4 Canadian postings when found, 2026-11-28
   - {ats: lever, slug: sunrisefarms, name: "sunrisefarms"}        # 31 Canadian postings when found, 2026-11-28
+  - {ats: workday, slug: toyota.wd503/toyota_ca, name: "toyota"}        # 8 Canadian postings when found, 2026-11-29
+  - {ats: greenhouse, slug: varicent, name: "varicent"}        # 22 Canadian postings when found, 2026-11-29
+  - {ats: workday, slug: central1resources.wd10/central1, name: "central1resources"}        # 3 Canadian postings when found, 2026-11-29
