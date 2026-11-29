@@ -63,6 +63,15 @@
    "seen": 5,
    "status": "added"
   },
+  "greenhouse/charlesriverassociates": {
+   "canadian": 9,
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "charlesriverassociates",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "greenhouse/cloudbedsthirdpartyboard": {
    "canadian": 6,
    "first": "2026-11-17",
@@ -270,6 +279,16 @@
    "seen": 3,
    "status": "added"
   },
+  "workday/ace.wd5/careers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ace.wd5.myworkdayjobs.com/wday/cxs/ace/careers/jobs",
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "ace",
+   "probes": 1,
+   "seen": 1,
+   "status": "error"
+  },
   "workday/aep.wd1/aepcareersite": {
    "canadian": 0,
    "error": "HTTPError: 521 Server Error: <none> for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/aepcareersite/jobs",
@@ -336,6 +355,15 @@
    "probes": 3,
    "seen": 2,
    "status": "dead"
+  },
+  "workday/aimco.wd10/aimcocareers": {
+   "canadian": 6,
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "aimco",
+   "probes": 0,
+   "seen": 1,
+   "status": "added"
   },
   "workday/airliquidehr.wd3/airliquideexternalcareer": {
    "canadian": 65,
@@ -572,7 +600,7 @@
    "first": "2026-11-29",
    "last": "2026-11-29",
    "name": "bb",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -619,7 +647,7 @@
    "first": "2026-11-29",
    "last": "2026-11-29",
    "name": "blueorigin",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -1609,6 +1637,16 @@
    "seen": 2,
    "status": "dead"
   },
+  "workday/lumentum.wd5/lite": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/lite/jo",
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "lumentum",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/manulife.wd3/mfcjh_adminjobs": {
    "canadian": 8,
    "first": "2026-11-14",
@@ -1729,6 +1767,16 @@
    "seen": 8,
    "status": "dead"
   },
+  "workday/mtb.wd5/mtb": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/mtb/jobs",
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "mtb",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/mufgub.wd3/mufg-careers": {
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/mufg-career",
@@ -1848,9 +1896,9 @@
    "first": "2026-11-28",
    "last": "2026-11-29",
    "name": "omers",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/openlane.wd115/openlane_careers": {
    "canadian": 49,
@@ -2194,6 +2242,16 @@
    "seen": 2,
    "status": "error"
   },
+  "workday/starrcompanies.wd1/careers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://starrcompanies.wd1.myworkdayjobs.com/wday/cxs/starrcompa",
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "starrcompanies",
+   "probes": 1,
+   "seen": 7,
+   "status": "error"
+  },
   "workday/strayer.wd1/sei": {
    "canadian": 0,
    "first": "2026-11-13",
@@ -2308,6 +2366,16 @@
    "seen": 2,
    "status": "added"
   },
+  "workday/truist.wd1/careers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/careers/job",
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "name": "truist",
+   "probes": 1,
+   "seen": 3,
+   "status": "error"
+  },
   "workday/ubc.wd10/ubcstudentjob": {
    "canadian": 11,
    "first": "2026-11-27",
@@ -2387,12 +2455,13 @@
   },
   "workday/veralto.wd1/eskojobs": {
    "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/eskojobs/",
    "first": "2026-11-29",
    "last": "2026-11-29",
    "name": "veralto",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
-   "status": "empty"
+   "status": "error"
   },
   "workday/verizon.wd12/verizon-careers": {
    "canadian": 0,
@@ -2405,12 +2474,13 @@
   },
   "workday/wiley.wd1/wiley_careers": {
    "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wiley.wd1.myworkdayjobs.com/wday/cxs/wiley/wiley_careers",
    "first": "2026-11-29",
    "last": "2026-11-29",
    "name": "wiley",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
-   "status": "empty"
+   "status": "error"
   },
   "workday/wk.wd3/external": {
    "canadian": 0,
@@ -3040,7 +3110,7 @@
   },
   "workday/salesforce.wd12/external_career_site": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/Ex",
-   "fails": 1,
+   "fails": 2,
    "last_fail": "2026-11-29",
    "last_ok": "2026-11-28"
   },
@@ -3077,7 +3147,9 @@
    "next_try": "2026-12-09"
   },
   "workday/spgi.wd5/spgi_careers": {
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jo",
+   "fails": 1,
+   "last_fail": "2026-11-29",
    "last_ok": "2026-11-29"
   },
   "workday/sunlife.wd3/campus": {

@@ -1,130 +1,43 @@
 # Canadian entry-level tech jobs: candidates
 
-- Generated: 2026-11-29 16:21 UTC
+- Generated: 2026-11-29 23:11 UTC
 - Window: first seen in the last 7 day(s)
-- Feashliaa dataset last updated: 2026-11-28T17:08:55.468644Z
-- New candidates after dedupe: **1032**
-- Kept by the JD rules: **115** (best Score first)
+- Feashliaa dataset last updated: 2026-11-29T17:17:19.253193Z
+- New candidates after dedupe: **947**
+- Kept by the JD rules: **28** (best Score first)
 - Skipped as already applied to: 6 (by link 0, by company + title 6)
 
 Score = role + skills + level (scanner/rating.py). Fit is the share of the tech the posting names that is in skills.yaml; Skills counts your tools it names.
 
 | Score | Exp | Province | Posted | Company | Role | Title tier | Fit | Skills | Notes | Gaps | Source | URL |
 |---:|---:|---|---|---|---|---|---:|---:|---|---|---|---|
-| 4 | 2 | BC | 2026-11-29 | NOV | Business Data Scientist | core | 79% | 7 |  | Snowflake | Google Jobs | https://www.jobs.ca/nov/jobs/business-data-scientist-houston-bc-dbacbb0cc2ab?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
-| 4 | 2 | Canada | 2026-11-28 | dotsub | Tailwind Front-end Developer for B2B Platform | core | 83% | 4 |  |  | Built In | https://builtinvancouver.org/job/tailwind-front-end-developer-b2b-platform/12595489 |
-| 3 | 2 | Ontario | 2026-11-29 | Mercor | Software Developer | core |  | 0 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50834108 |
-| 3 | 2 | Ontario | 2026-11-29 | Maple Supply Chain Management Inc | Data Engineer | core |  | 0 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50833691 |
-| 3 | 2 | Ontario | 2026-11-28 | Blair Health | Software Developer | core |  | 0 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50833683 |
-| 3 | 2 | Ontario | 2026-11-28 | 49 Solutions | Cloud Engineer | core | 50% | 2 |  | Swift | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50833680 |
-| 2 | 1 | Canada | 2026-11-29 | tmx | Canadian Capital Markets - Data Analyst Intern | core |  | 0 | internship, no description |  | Site Search | https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828827 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827143 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831331 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829254 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825015 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827200 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830325 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50821824 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829967 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829854 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829800 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829444 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831067 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831039 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830254 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831088 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50821806 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830607 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830128 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830288 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827103 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828705 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827192 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830687 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830130 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50826992 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829989 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825016 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825104 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831367 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831406 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831227 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828712 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829938 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828786 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828767 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828822 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828834 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828879 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829584 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829218 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829115 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829314 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829252 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829184 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50821794 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825070 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829934 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829615 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829727 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829731 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829795 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829798 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829782 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829676 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830219 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830125 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830152 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50826970 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50826972 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827093 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827038 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827083 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829501 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830260 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830282 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829436 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830295 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830933 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830739 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830799 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831146 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831133 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831134 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50831095 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828844 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828842 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50828843 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829369 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830564 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830374 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830469 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830380 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830450 |
-| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830456 |
-| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830827 |
-| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830873 |
-| 1 | 2 | Ontario | 2026-11-28 | Native Child and Family Services of Toronto | Information Technology (IT) Analyst | adjacent |  | 0 | no description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50833640 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820487 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820883 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50819964 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820493 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820271 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829354 |
-| 1 | 2 | Alberta | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829370 |
-| 1 | 2 | Alberta | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50824930 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50824949 |
-| 1 | 2 | Alberta | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50824950 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825289 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825191 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829403 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829510 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830264 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50829513 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825296 |
-| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820427 |
-| 1 | 2 | BC | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50820467 |
+| 3 | 2 | BC | 2026-11-24 | Amazon Canada Fulfillment Services, ULC | Database analysts and data administrators | core |  | 0 | thin description |  | Google Jobs | https://lmiafinder.ca/jobs/68304?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827291 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827520 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827395 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830755 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827434 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825984 |
+| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50827405 |
+| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830856 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830711 |
+| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830735 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830971 |
+| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50830863 |
+| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825156 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825263 |
+| 2 | 3 | Alberta | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825176 |
+| 2 | 3 | BC | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825337 |
+| 2 | 3 | Ontario | 2026-11-27 | Workada | Software Developer | core | 67% | 2 | asks 2 years, thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825903 |
+| 1 | 2 | Canada | 2026-11-29 | starrcompanies | Underwriting Analyst - Toronto - Casualty | generic |  | 0 | no description |  | Workday | https://starrcompanies.wd1.myworkdayjobs.com/careers/job/Canada/Underwriting-Analyst---Toronto---Casualty_JR4741 |
+| 1 | 2 | Canada | 2026-11-29 | starrcompanies | Underwriting Analyst | generic |  | 0 | no description |  | Workday | https://starrcompanies.wd1.myworkdayjobs.com/careers/job/Canada/Underwriting-Analyst_JR4719 |
+| 1 | 2 | Canada | 2026-11-29 | starrcompanies | Underwriting Analyst, Construction | generic |  | 0 | no description |  | Workday | https://starrcompanies.wd1.myworkdayjobs.com/careers/job/Canada/Underwriting-Analyst--Construction_JR4744 |
+| 1 | 2 | Ontario | 2026-11-29 | brocku | Change Management Specialist, SIS | generic |  | 0 | no description |  | Workday | https://brocku.wd3.myworkdayjobs.com/brocku_careers/job/St-Catharines-Main-Campus/Change-Management-Specialist--SIS_JR-1025841 |
+| 1 | 2 | Ontario | 2026-11-29 | mmc | Training Specialist | generic |  | 0 | no description |  | Workday | https://mmc.wd1.myworkdayjobs.com/mmc/job/Toronto---Bremner/Training-Specialist_R_373345 |
+| 1 | 2 | Ontario | 2026-11-29 | lumentum | MEMS Verification Engineer | generic |  | 0 | no description |  | Workday | https://lumentum.wd5.myworkdayjobs.com/lite/job/Canada---Ottawa-Bill-Leathem/MEMS-Verification-Engineer_20261526 |
+| 1 | 2 | Alberta | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50824889 |
+| 1 | 2 | Ontario | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 50% | 1 | thin description |  | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825291 |
+| 1 | 2 | Alberta | 2026-11-27 | Workada | Information Technology (IT) Analyst | adjacent | 33% | 1 | thin description | Tableau | Job Bank | https://www.jobbank.gc.ca/jobsearch/jobposting/50825161 |
 | 1 | 2 | Ontario | 2026-11-23 | fil | Product Support Specialist | generic | 56% | 3 |  | VBA | Workday | https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Mississauga-Office/Product-Support-Specialist_J73596 |
 
 ## Stage counts
@@ -133,24 +46,24 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 1,286,005 |
-| first seen within window | 54,577 |
-| Canadian location | 3,818 |
-| not Quebec-only | 3,565 |
-| BC, Alberta, Ontario or remote | 3,438 |
-| not on blocklist | 3,202 |
-| not French-only | 3,198 |
-| title matches tech roles | 1,048 |
-| not senior / non-software | 449 |
-| not an intern / co-op / student title | 415 |
-|   of which not a core title | 281 |
+| raw records | 1,260,872 |
+| first seen within window | 56,925 |
+| Canadian location | 4,007 |
+| not Quebec-only | 3,749 |
+| BC, Alberta, Ontario or remote | 3,620 |
+| not on blocklist | 3,384 |
+| not French-only | 3,378 |
+| title matches tech roles | 1,115 |
+| not senior / non-software | 477 |
+| not an intern / co-op / student title | 442 |
+|   of which not a core title | 299 |
 
 **Simplify**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 36,008 |
-| active, visible, tech category | 5,852 |
+| raw records | 35,917 |
+| active, visible, tech category | 5,849 |
 | first seen within window | 352 |
 | Canadian location | 33 |
 | not Quebec-only | 31 |
@@ -166,17 +79,17 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 16,768 |
-| first seen within window | 2,095 |
-| Canadian location | 1,342 |
-| not Quebec-only | 1,228 |
-| BC, Alberta, Ontario or remote | 1,139 |
-| not on blocklist | 1,139 |
-| not French-only | 1,137 |
-| title matches tech roles | 322 |
-| not senior / non-software | 129 |
-| not an intern / co-op / student title | 115 |
-|   of which not a core title | 77 |
+| raw records | 16,787 |
+| first seen within window | 2,105 |
+| Canadian location | 1,352 |
+| not Quebec-only | 1,238 |
+| BC, Alberta, Ontario or remote | 1,149 |
+| not on blocklist | 1,149 |
+| not French-only | 1,147 |
+| title matches tech roles | 328 |
+| not senior / non-software | 135 |
+| not an intern / co-op / student title | 121 |
+|   of which not a core title | 83 |
 
 **YC**
 
@@ -247,17 +160,17 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 991 |
-| first seen within window | 991 |
-| Canadian location | 833 |
-| not Quebec-only | 599 |
-| BC, Alberta, Ontario or remote | 451 |
-| not on blocklist | 451 |
-| not French-only | 451 |
-| title matches tech roles | 443 |
-| not senior / non-software | 432 |
-| not an intern / co-op / student title | 432 |
-|   of which not a core title | 153 |
+| raw records | 966 |
+| first seen within window | 966 |
+| Canadian location | 803 |
+| not Quebec-only | 577 |
+| BC, Alberta, Ontario or remote | 431 |
+| not on blocklist | 431 |
+| not French-only | 431 |
+| title matches tech roles | 423 |
+| not senior / non-software | 414 |
+| not an intern / co-op / student title | 414 |
+|   of which not a core title | 142 |
 
 **BC Gov**
 
@@ -295,31 +208,31 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 10 |
-| first seen within window | 3 |
-| Canadian location | 3 |
-| not Quebec-only | 3 |
-| BC, Alberta, Ontario or remote | 3 |
-| not on blocklist | 3 |
-| not French-only | 3 |
-| title matches tech roles | 3 |
-| not senior / non-software | 1 |
-| not an intern / co-op / student title | 1 |
-|   of which not a core title | 0 |
+| raw records | 15 |
+| first seen within window | 9 |
+| Canadian location | 9 |
+| not Quebec-only | 9 |
+| BC, Alberta, Ontario or remote | 9 |
+| not on blocklist | 9 |
+| not French-only | 9 |
+| title matches tech roles | 9 |
+| not senior / non-software | 5 |
+| not an intern / co-op / student title | 5 |
+|   of which not a core title | 3 |
 
 **Site Search**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 3 |
-| first seen within window | 3 |
-| Canadian location | 3 |
-| not Quebec-only | 3 |
-| BC, Alberta, Ontario or remote | 3 |
-| not on blocklist | 3 |
-| not French-only | 3 |
-| title matches tech roles | 2 |
-| not senior / non-software | 1 |
+| raw records | 0 |
+| first seen within window | 0 |
+| Canadian location | 0 |
+| not Quebec-only | 0 |
+| BC, Alberta, Ontario or remote | 0 |
+| not on blocklist | 0 |
+| not French-only | 0 |
+| title matches tech roles | 0 |
+| not senior / non-software | 0 |
 | not an intern / co-op / student title | 0 |
 |   of which not a core title | 0 |
 
@@ -327,14 +240,14 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 10,915 |
-| first seen within window | 10,915 |
-| Canadian location | 10,784 |
-| not Quebec-only | 9,302 |
-| BC, Alberta, Ontario or remote | 7,240 |
-| not on blocklist | 7,008 |
-| not French-only | 6,990 |
-| title matches tech roles | 1,422 |
+| raw records | 10,894 |
+| first seen within window | 10,894 |
+| Canadian location | 10,763 |
+| not Quebec-only | 9,282 |
+| BC, Alberta, Ontario or remote | 7,224 |
+| not on blocklist | 6,992 |
+| not French-only | 6,974 |
+| title matches tech roles | 1,419 |
 | not senior / non-software | 632 |
 | not an intern / co-op / student title | 609 |
 |   of which not a core title | 447 |
@@ -343,10 +256,10 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| before dedupe | 1,616 |
-|   merged by canonical URL | 157 |
-|   merged by fuzzy company+title | 70 |
-| after dedupe | 1,389 |
+| before dedupe | 1,635 |
+|   merged by canonical URL | 167 |
+|   merged by fuzzy company+title | 80 |
+| after dedupe | 1,388 |
 
 ## JD rules
 
@@ -354,11 +267,11 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Reason | Jobs |
 |---|---:|
-| not_a_tech_job | 314 |
+| not_a_tech_job | 301 |
 | experience_too_high | 267 |
-| location_not_canada | 193 |
-| location_unresolved_url_not_canadian | 44 |
-| security_clearance | 30 |
+| location_not_canada | 195 |
+| location_unresolved_url_not_canadian | 56 |
+| security_clearance | 31 |
 | requires_french | 29 |
 | requires_enrollment | 19 |
 | location_quebec_only | 13 |
@@ -370,34 +283,38 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 |---|---:|
 | Ashby:ok | 10 |
 | BC Gov:ok | 2 |
-| BambooHR:ok | 21 |
+| BambooHR:ok | 22 |
 | Bay Street Oracle:ok | 1 |
-| Built In:ok | 1 |
-| Google Jobs:ok | 1 |
+| Google Jobs:ok | 4 |
 | Greenhouse:ok | 20 |
 | HN:ok | 1 |
-| Job Bank:error | 1 |
-| Job Bank:ok | 205 |
+| Job Bank:ok | 98 |
 | Jobhive:ok | 394 |
 | Jobicy:ok | 10 |
 | Lever:ok | 18 |
 | Phenom:ok | 7 |
 | Simplify:ok | 4 |
-| Site Search:error | 1 |
 | SmartRecruiters:ok | 1 |
 | SuccessFactors:ok | 39 |
-| Workday:error | 43 |
-| Workday:not_found | 1 |
-| Workday:ok | 248 |
+| Workday:error | 62 |
+| Workday:ok | 251 |
 | iCIMS:ok | 3 |
+
+**Company names that look like raw slugs** (add them to `company_names.yaml`)
+
+| Slug | Shown as |
+|---|---|
+| brocku | Brocku |
+| lumentum | Lumentum |
+| starrcompanies | Starrcompanies |
 
 **Scores (kept jobs)**
 
 | Score | Jobs |
 |---|---:|
 | Score 5 | 0 |
-| Score 4 | 2 |
-| Score 3 | 4 |
-| Score 2 | 88 |
-| Score 1 | 21 |
+| Score 4 | 0 |
+| Score 3 | 1 |
+| Score 2 | 17 |
+| Score 1 | 10 |
 
