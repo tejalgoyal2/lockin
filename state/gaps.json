@@ -1094,6 +1094,15 @@
    ],
    "title": "IT Co-Op Student"
   },
+  "05c861926390f4f42f1002af375b9162808fa4de": {
+   "company": "D2L",
+   "date": "2026-12-01",
+   "gaps": [
+    "Java",
+    "Salesforce"
+   ],
+   "title": "Bilingual Product Support Analyst (Canadian French)"
+  },
   "05c8e71590196644d34072e19de3566058593dcc": {
    "company": "Interac",
    "date": "2026-10-21",
@@ -2911,6 +2920,15 @@
    "gaps": [],
    "title": "IT Support"
   },
+  "0f674ddda116afb2b769238a668f3b39fb6cef3a": {
+   "company": "Alberta Machine Intelligence Institute",
+   "date": "2026-12-01",
+   "gaps": [
+    "GraphQL",
+    "microservices"
+   ],
+   "title": "Software Engineer"
+  },
   "0f696b095b951561c7e9ced699a05dc9aad98232": {
    "company": "WCB Alberta",
    "date": "2026-10-20",
@@ -3398,6 +3416,12 @@
     "Snowflake"
    ],
    "title": "Support Operations Engineer - NAMER"
+  },
+  "11fa72abf0a382a194f0d4a81523391ffcea5a87": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "1208b40f3597069652ad2c886b2c780dc4bca27f": {
    "company": "Huawei Technologies Canada Co., Ltd.",
@@ -6481,6 +6505,14 @@
    "gaps": [],
    "title": "Test Engineering Co-op"
   },
+  "21201e9c6430f8cd679905613a99ab886ab78d85": {
+   "company": "D2L",
+   "date": "2026-12-01",
+   "gaps": [
+    "distributed systems"
+   ],
+   "title": "Software Developer"
+  },
   "2127ec3a4f761e31e66bbc1570f4257ff558b4ed": {
    "company": "Workada",
    "date": "2026-11-29",
@@ -6934,6 +6966,12 @@
    "gaps": [],
    "title": "Forward Deployed Engineer – Digital, Data & AI"
   },
+  "238946a8a0bccbdebe755dbc3dfed399236da1e3": {
+   "company": "PointClickCare",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "(Canada) Software Implementation Consultant - Clinical"
+  },
   "238c0a31dc2732ca76baf754da096832e59dafcb": {
    "company": "FYidoctors",
    "date": "2026-11-21",
@@ -7034,6 +7072,12 @@
    "date": "2026-10-27",
    "gaps": [],
    "title": "Accounts Payable Specialist Contract (1026)"
+  },
+  "240a6a8b6a8895ba9584cbdeb9b4f2eda9675c0a": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "240b20377fddd418910f922931bc267623fdb38a": {
    "company": "Turner & Townsend",
@@ -8178,6 +8222,14 @@
    "gaps": [],
    "title": "Supply Chain Analyst - THD Order Management"
   },
+  "2a0b657411520d431df9b94d24039157942303c2": {
+   "company": "Quora",
+   "date": "2026-12-01",
+   "gaps": [
+    "Splunk"
+   ],
+   "title": "Detection & CorpSec Engineer"
+  },
   "2a0d2d14e5db64d1ebfe2cd367c7a7961c2da658": {
    "company": "Catulpa",
    "date": "2026-11-09",
@@ -8792,6 +8844,12 @@
    ],
    "title": "Full Stack Java Engineer"
   },
+  "2d0b47930e83820c623b648cc48c1f32dbd7ec8d": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "2d2870f0a894e0b37a9c0c09c589153585739787": {
    "company": "Foundation Health Canada",
    "date": "2026-11-24",
@@ -9065,6 +9123,12 @@
    "date": "2026-10-10",
    "gaps": [],
    "title": "Carrier Operations Specialist"
+  },
+  "2e47e8065522a2f513f1dd24eb2d1b4b48e851dc": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Software Developer"
   },
   "2e4a630213265f1d388d34a5a427fc1f3ad87f7e": {
    "company": "Capitalpower",
@@ -9777,6 +9841,12 @@
    "date": "2026-11-06",
    "gaps": [],
    "title": "Legal Engineer"
+  },
+  "32558ed6801dcaa41a3c3de01484824a68bf1a72": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "325ab854047bc6bcdd94929358d2f9bcc1665de8": {
    "company": "Uhaul",
@@ -10594,6 +10664,12 @@
    "date": "2026-11-16",
    "gaps": [],
    "title": "Strategic Sourcing - Strategic Sourcing Specialist"
+  },
+  "37070092d04ceaeff1275e7d28981c82617a09df": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "3711b59b29cc6ccf2b8e03fb7cc63520afed4cb9": {
    "company": "Corpay",
@@ -11424,6 +11500,12 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "3bba83cf39540f9f40b3570702cdb76e2782b462": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "3bc07f0064e2057b2ef055200e0f669366e82061": {
    "company": "Canadian Tire",
@@ -12939,6 +13021,12 @@
    "gaps": [],
    "title": "Forward Deployed AI Engineer, Canada - BCG X"
   },
+  "42e487aa7cc840109709a28f992fd21cd3babf1e": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "42eaa7a1732a27a61d3c1a78a07ac0ed0f31d037": {
    "company": "MobSquad",
    "date": "2026-11-20",
@@ -13635,6 +13723,12 @@
    "date": "2026-11-10",
    "gaps": [],
    "title": "Continuous Improvement Jr. Analyst"
+  },
+  "46764f6d8dcf118472972d216435e6073ae63ef0": {
+   "company": "Mythic",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Compiler Engineer – MLIR / PyTorch Infrastructure"
   },
   "467f13e6ddd5ff7e3268040137834a377c648b8b": {
    "company": "Torys LLP",
@@ -15096,6 +15190,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Circuit Analyst"
+  },
+  "4e13fd14c6fcb519efc26406ccd62419c693c4a7": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "4e16b819354565685ab79e0af92c4bba108f256f": {
    "company": "Loblaw",
@@ -16863,6 +16963,12 @@
     "Java"
    ],
    "title": "Full Stack Liferay Application Developer"
+  },
+  "57c0dcff727d3b04c282c595997634b70c876092": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "57cc567362c8f2004ccb9103945e399afc98d63d": {
    "company": "University of Toronto",
@@ -20302,6 +20408,12 @@
    "gaps": [],
    "title": "Partnership Specialist"
   },
+  "6a71732478e04afe07f2a05b69d0cccc19996f4f": {
+   "company": "PLATO",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Data Engineer- Silver Conversions and Scheduling"
+  },
   "6a71feaee89bed451c4797d3516aad6ad62b22e1": {
    "company": "Canonical",
    "date": "2026-11-10",
@@ -22000,6 +22112,12 @@
    "date": "2026-11-11",
    "gaps": [],
    "title": "Business Systems Consultant, Technical Change, Release Governance & Operations"
+  },
+  "7341a435719b789acafbbe68cf5f246f96968787": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "735f3b5ebfbab7a06d11ebaedc060169447c8541": {
    "company": "Clutch Technologies Inc.",
@@ -23861,6 +23979,12 @@
    "gaps": [],
    "title": "Analyst - Quality"
   },
+  "7cbb2b331f3e90f43bd30dd242a28169d74c14df": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "7cbc88a05f1e16d11d5ae2004f94e61eae4d2c9c": {
    "company": "Celestica",
    "date": "2026-11-09",
@@ -25456,6 +25580,12 @@
    "gaps": [],
    "title": "Inventory - Field Data Collector"
   },
+  "84cb6da5c02864012308f930172da8405266a387": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "84ceb72b0c28a52e5ae3cf2b338d74962c25ac6f": {
    "company": "Scotiabank",
    "date": "2026-11-13",
@@ -26807,6 +26937,12 @@
    "date": "2026-10-28",
    "gaps": [],
    "title": "Behaviour Analyst, Neurodevelopmental Health, Temporary Full Time (1.0) (until August 2027) (Eastern Region)"
+  },
+  "8c63b437bfa87a4067da16932d6934e79d7aa64d": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Software Developer"
   },
   "8c6ae1c1ac36b4fb48875aaa31e689d5d26a7e86": {
    "company": "Q-Block Computing",
@@ -31109,6 +31245,12 @@
    "gaps": [],
    "title": "Analyst, Construction Funding"
   },
+  "a298c0e265b459babcb1357927fd854a9b65d4bc": {
+   "company": "Zynga",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Technical Art Intern"
+  },
   "a29e0234ce95930be7d3976cf31faa6becff190c": {
    "company": "Wasteconnections",
    "date": "2026-11-05",
@@ -33867,6 +34009,14 @@
    "gaps": [],
    "title": "Mobile Mortgage Specialist"
   },
+  "b21057d110b332ee40f41e1fe74e5dfb5a713b7a": {
+   "company": "Zynga",
+   "date": "2026-12-01",
+   "gaps": [
+    "MySQL"
+   ],
+   "title": "Software Engineering Intern"
+  },
   "b2267a65a382920f0183ad6a0ed6797454ce7783": {
    "company": "TMX Group",
    "date": "2026-11-07",
@@ -34112,6 +34262,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Field Engineer - Intern"
+  },
+  "b3513469c9cf512b93b05deb8bc4ced6eddb279d": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "b3542d9fee99a18ffb97b516c2bc38880ead4363": {
    "company": "1Password",
@@ -35379,6 +35535,12 @@
    ],
    "title": "Engineer - Architectural"
   },
+  "b9fab53ceb4bc30bcfab3631c5ca056825dd1224": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "ba0c6dbb66e94682f50dc6e4737c898598a4f48e": {
    "company": "PLATO",
    "date": "2026-11-22",
@@ -35464,6 +35626,12 @@
    "gaps": [
     "Tableau"
    ],
+   "title": "Information Technology (IT) Analyst"
+  },
+  "ba5fbc2c2f73d84fbaaf99d0e5c1475d9b5cf603": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
    "title": "Information Technology (IT) Analyst"
   },
   "ba6f944d3ea580185c7985b1215bb9ec4585a743": {
@@ -36834,6 +37002,12 @@
    ],
    "title": "Machine Learning Engineer"
   },
+  "c184b242b8b06ba7836248e109abbfe48f05f3a8": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "c19a66f65666813afbe74179e427cec10e0093b4": {
    "company": "CATSA",
    "date": "2026-11-13",
@@ -36944,6 +37118,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Applications Engineer"
+  },
+  "c24951493a9d108d37a2ec622b9bc3d44e48b881": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
   },
   "c24be5f78a001424929bf3a1f524f0431a5a71d5": {
    "company": "Interac",
@@ -39092,6 +39272,12 @@
    ],
    "title": "Technical Solutions Consultant - 12 Month Term"
   },
+  "cda8ebd9841f003fdc638e9cb8146c3de0a7b137": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "cdab3ff73f8c3a0fd56c6e731036bfa47264bb92": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -41123,6 +41309,12 @@
    "gaps": [],
    "title": "Policy Services Specialist - Work From Home"
   },
+  "d823fd4abfc98cba11fa218b336f29b73faf84b8": {
+   "company": "Zynga",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Software Engineer Intern"
+  },
   "d82f0550a1d7e073fa3c78dbc1032fec41398b37": {
    "company": "Ciena",
    "date": "2026-11-13",
@@ -41355,6 +41547,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Product Engineering Analyst (12- Month Contract)"
+  },
+  "d954837c7f331aad5d71b74bce1697a83d3a819f": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [
+    "Tableau"
+   ],
+   "title": "Information Technology (IT) Analyst"
   },
   "d9587c4cb69315317eb15adcb0b1fea4a4092c4a": {
    "company": "Actalent",
@@ -42692,6 +42892,12 @@
    "gaps": [],
    "title": "Lease Analyst"
   },
+  "dfcd5ab2679235c67cc7d3c3d50365e5b1210f27": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Software Developer"
+  },
   "dfd21e9c83919a2ab81b7053d5dcf9534c95915f": {
    "company": "The Government of Nova Scotia",
    "date": "2026-11-09",
@@ -42786,6 +42992,12 @@
    "date": "2026-11-26",
    "gaps": [],
    "title": "Energy Markets Analyst"
+  },
+  "e056bae8b888f1a66ac0c111a2a681d6f3529ceb": {
+   "company": "AI (Artificial Intelligence) Incorporated",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Embedded Software Engineer"
   },
   "e05d1a673a16f143fba0ad9c79d4f0cbf6a84920": {
    "company": "TMX Group",
@@ -43725,6 +43937,12 @@
    "gaps": [],
    "title": "Support Services Specialist - Temporary Full Time"
   },
+  "e4b9de1f49c38d455112a213c9383c806bd73828": {
+   "company": "Workada",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Information Technology (IT) Analyst"
+  },
   "e4c13e697dd17ea04e006e137601bf6d8d5f4b1c": {
    "company": "Great Canadian Entertainment",
    "date": "2026-11-12",
@@ -44017,6 +44235,12 @@
     "integration testing"
    ],
    "title": "Full Stack Software Engineer"
+  },
+  "e61e5861d31e29e080c62ca9f42d7870b15b133c": {
+   "company": "Long View",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "Service Desk Consultant - Spanish Bilingual Overnight"
   },
   "e61f711c17393b7c023eaffa5813d596464f0fd5": {
    "company": "Intel",
@@ -44367,6 +44591,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Branch Supervision Specialist"
+  },
+  "e7dff7a72fb522e7efe167d7fdc86f29c6a0d7d7": {
+   "company": "de Jong DUKE",
+   "date": "2026-12-01",
+   "gaps": [],
+   "title": "DATA ENGINEER (32 TOT 40 UUR PER WEEK)"
   },
   "e7e9d719f660c3b25a4d9510400c3a4181d15600": {
    "company": "Jj",

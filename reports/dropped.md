@@ -2,11 +2,12 @@
 
 Read this when you suspect a good job is being lost: each reason names the rule, then lists the jobs it dropped (up to 40, newest first). A reason that drops a job you wanted is a rule to loosen in `config.yaml`.
 
-## not_a_tech_job: 275
+## not_a_tech_job: 249
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
-- [AI Research + AI Engineering roles](https://news.ycombinator.com/item?id=50348566) | Aloe | ONSITE Vancouver, BC, Canada | 2026-11-30 (no tech term in the description)
+- [AI Research + AI Engineering roles](https://news.ycombinator.com/item?id=50348566) | Aloe | ONSITE Vancouver, BC, Canada | 2026-12-01 (no tech term in the description)
+- [Service Desk Consultant - Spanish Bilingual Overnight](https://jobs.lever.co/lvs1/13e43621-d1f8-480e-bf12-47c880af3605) | lvs1 | Remote Opportunities - Canada | 2026-12-01 (no tool or technology named in the description)
 - [Inclusion Support Specialist (Wrangler)](https://themeljrmartyzajacfoundation.bamboohr.com/careers/55) | themeljrmartyzajacfoundation | Mission, British Columbia | 2026-11-30 (generic title, 0 of your tools in the description (needs 2))
 - [Ranger (Activity Specialist)](https://themeljrmartyzajacfoundation.bamboohr.com/careers/53) | themeljrmartyzajacfoundation | Mission, British Columbia | 2026-11-30 (generic title, 0 of your tools in the description (needs 2))
 - [Security Coordinator](https://ellisdon.wd3.myworkdayjobs.com/ellis-don/job/Ottawa-ON/Security-Coordinator_R2026-01938) | ellisdon | Ottawa, ON | 2026-11-30 (no tech term in the description)
@@ -41,16 +42,17 @@ _the description does not show a tech job: the less the title says, the more of 
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50833645) | Carlton Cards LTD | Mississauga, ON | 2026-11-28 (no tool or technology named in the description)
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50825372) | Workada | Cambridge, ON | 2026-11-28 (no tool or technology named in the description)
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50830451) | Workada | Richmond Hill, ON | 2026-11-28 (no tool or technology named in the description)
-- [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50828606) | Workada | Bowen Island, BC | 2026-11-28 (no tool or technology named in the description)
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50828628) | Workada | New Tecumseth, ON | 2026-11-28 (no tool or technology named in the description)
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50830267) | Workada | Wellesley, ON | 2026-11-28 (no tool or technology named in the description)
-- [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50828745) | Workada | Wasaga Beach, ON | 2026-11-28 (no tool or technology named in the description)
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50830004) | Workada | Petawawa, ON | 2026-11-28 (no tool or technology named in the description)
+- [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50827238) | Workada | Greater Napanee, ON | 2026-11-28 (no tool or technology named in the description)
 
-## experience_too_high: 258
+## experience_too_high: 239
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
+- [Compiler Engineer – MLIR / PyTorch Infrastructure](https://jobicy.com/jobs/165234-compiler-engineer-mlir-pytorch-infrastructure) | Mythic | Remote, Canada | 2026-12-01 (asks 3+ years)
+- [AI Engineer (Data Scientist)](https://jobs.hydroone.com/job/Toronto-AI-Engineer-%28Data-Scientist%29-ON/1291715047/) | Hydro One | Toronto, ON, CA | 2026-12-01 (asks 5+ years)
 - [Financing Analyst](https://desjardins.wd10.myworkdayjobs.com/desjardins2/job/Ontario/Analyste-en-financement--March-agricole_R2614501-1) | desjardins | Ontario | 2026-11-30 (asks 5+ years)
 - [Analog Layout Engineer](https://ciena.wd5.myworkdayjobs.com/careers/job/Ottawa/Analog-Layout-Engineer_R032187) | ciena | Ottawa | 2026-11-30 (asks 3+ years)
 - [Integration Reliability Engineer, Payment Intelligence](https://stripe.com/jobs/search?gh_jid=8429801) | Stripe | Toronto | 2026-11-30 (asks 2-6 years)
@@ -77,7 +79,6 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Web Developer](https://www.jobbank.gc.ca/jobsearch/jobposting/50836496) | EllisDon | Ottawa, ON | 2026-11-29 (asks 3+ years)
 - [Experienced Security Systems Integration Technician](https://newagegroup.applytojob.com/apply/jobs/details/uNNYrn0HTQ) | New Age Group | Concord, ON, Canada | 2026-11-29 (asks 5+ years)
 - [Infrastructure Engineer/SRE](https://jobicy.com/jobs/157619-infrastructure-engineer-sre) | Cresta | Remote, Canada | 2026-11-28 (asks 5+ years)
-- [ERP System Administrator (Acumatica)](https://jobicy.com/jobs/151608-erp-system-administrator-acumatica) | Alimentiv | Remote, Canada | 2026-11-28 (asks 5+ years)
 - [Site Reliability Engineer (SRE)](https://jobs.scotiabank.com/job/Toronto-Site-Reliability-Engineer-%28SRE%29-ON-M5V2T3/598813017/) | Scotiabank | Toronto, ON, CA, M5V2T3 | 2026-11-28 (asks 7+ years)
 - [Business Analyst with Murex Migration](https://jobs.scotiabank.com/job/Toronto-Business-Analyst-with-Murex-Migration-ON-M5H-1H1/605774717/) | Scotiabank | Toronto, ON, CA, M5H 1H1 | 2026-11-28 (asks 7+ years)
 - [Instrumentation And Controls Engineer](https://careers.actalentservices.com/us/en/job/JP-006446354) | Actalent | Mississauga, Ontario, Canada | 2026-11-27 (asks 7+ years)
@@ -90,20 +91,17 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [HR Analyst](https://quadreal.wd10.myworkdayjobs.com/quadreal/job/Vancouver/HR-Analyst_R0007074-1) | quadreal | Vancouver | 2026-11-27 (asks 3+ years)
 - [Cyber Security Analyst Contract 10 Months](https://woodbineentertainment.wd10.myworkdayjobs.com/ext/job/Etobicoke-Ontario/Cyber-Security-Analyst-Contract-10-Months_JR1374) | woodbineentertainment | Etobicoke, Ontario | 2026-11-27 (asks 3+ years)
 - [Substation Engineer](https://careers.actalentservices.com/us/en/job/JP-006445832) | Actalent | Mississauga, Ontario, Canada | 2026-11-27 (asks 4+ years)
-- [Emerging Technology & Venture Capital - Commercial Technology Associate (Contract)](https://recruiting.ultipro.ca/FMD5000FMD/JobBoard/ffa183b1-98fc-4f2f-8b3a-964fe70f1167/OpportunityDetail?opportunityId=d2f0c45f-5e83-4a6a-b2b1-2e2b2eb48f48) | Fasken | Toronto, ON, Canada | 2026-11-27 (asks 7+ years)
 
-## location_not_canada: 153
+## location_not_canada: 162
 
 Not a Canadian posting; not listed.
 
-## location_unresolved_url_not_canadian: 83
+## location_unresolved_url_not_canadian: 74
 
 _"N Locations", the description could not be read and the place in the link is not Canadian_
 
 - [Product Security Engineer (all genders)](https://diconium.wd3.myworkdayjobs.com/diconium/job/Stuttgart/Product-Security-Engineer--all-genders-_JR101918) | diconium | 5 Locations | 2026-11-30
 - [Associate Automation Engineer](https://gea.wd3.myworkdayjobs.com/geacareers/job/Vadodara--Block-No-8-PO-Dumad-Savli-Road/Associate-Automation-Engineer_JR-0040707) | gea | 3 Locations | 2026-11-30
-- [Legal Engineer - Workflows Specialist (Large Law)](https://relx.wd3.myworkdayjobs.com/lexisnexislegal/job/Home-based-California/Legal-Engineer---Workflows-Specialist--Large-Law-_R111306-2) | relx | 2 Locations | 2026-11-30
-- [Technical Specialist - High Tech - Data Cooling](https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Cleveland-OH/Technical-Specialist---High-Tech---Data-Cooling_R004462) | csagroup | 2 Locations | 2026-11-30
 - [Customer Care Specialist](https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Cleveland-OH/Customer-Care-Specialist_R005023) | csagroup | 2 Locations | 2026-11-30
 - [Field Certification Engineer - Energy Storage](https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Cleveland-OH/Field-Certification-Engineer---Energy-Storage_R005137) | csagroup | 3 Locations | 2026-11-30
 - [Documentation and Training Specialist, Capital Markets](https://fnz.wd3.myworkdayjobs.com/fnz_careers/job/Brisbane---Australia/Documentation-and-Training-Specialist--Capital-Markets_REQ-16829-1) | fnz | 2 Locations | 2026-11-30
@@ -128,7 +126,6 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Data Scientist](https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/London/Data-Scientist_60014053-1) | hastingsdirect | 3 Locations | 2026-11-30
 - [Training Specialist I](https://simmonsbank.wd5.myworkdayjobs.com/simmonscareers/job/Springfield-MO/Training-Specialist-I_R115791) | simmonsbank | 2 Locations | 2026-11-30
 - [Information Security Engineer I](https://simmonsbank.wd5.myworkdayjobs.com/simmonscareers/job/Little-Rock-AR/Information-Security-Engineer--I_R115836) | simmonsbank | 3 Locations | 2026-11-30
-- [System Administration - AWS Cloud Automation](https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers/job/Bangalore-Karnataka-India/System-Administration---AWS-Cloud-Automation_R-72360) | kyndryl | 4 Locations | 2026-11-30
 - [Technology Change and Communications Analyst](https://mwe.wd5.myworkdayjobs.com/mwe_careers/job/New-York/Technology-Change-and-Communications-Analyst_R-101002) | mwe | 11 Locations | 2026-11-30
 - [IBM Verify Engineer](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Boston-Massachusetts/CIAM-Security-Developer_JR26091576-1) | manulife | 3 Locations | 2026-11-30
 - [Analyst, Data Operations](https://cambridgeassociates.wd5.myworkdayjobs.com/cambridge_associates/job/Arlington/Analyst--Data-Operations_JR0000482-1) | cambridgeassociates | 2 Locations | 2026-11-30
@@ -139,12 +136,16 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Part-Time Doorstep Trash Collection Specialist – Weekend – Nights – Pickup Truck Required](https://valet.wd1.myworkdayjobs.com/career_site/job/Lewisville-TX/Part-Time-Doorstep-Trash-Collection-Specialist---Weekend---Nights---Pickup-Truck-Required_R0030636) | valet | 10 Locations | 2026-11-30
 - [P&C Design and Change Management Specialist](https://theirc.wd1.myworkdayjobs.com/external_careers/job/Beirut-Lebanon/P-C-Design-and-Change-Management-Specialist_JR00005073) | theirc | 3 Locations | 2026-11-30
 - [IT System Administrator](https://apacheip.wd1.myworkdayjobs.com/apache_careers/job/Geismar-LA-Office/IT-System-Administrator_R115582) | apacheip | 2 Locations | 2026-11-30
-- [Identity Security Engineer](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/Remote-Mexico/Identity-Security-Engineer_R014401) | sailpoint | 2 Locations | 2026-11-30
+- [Specialist Representative COPD - Bologna e Ravenna (sostituzione maternità)](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/Field-Worker---ITA/Specialist-Representative-COPD--sostituzione-maternit----Bologna-e-Ravenna_452420-2) | gsk | 2 Locations | 2026-11-30
+- [Clinical Applications Specialist- Neurology/Oncology (AZ, NM, CO, TX)](https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/Remote/Clinical-Applications-Specialist--Neurology-Oncology--AZ--NM--CO--TX-_R4049930-1) | gehc | 4 Locations | 2026-11-30
+- [Accounting Service Desk Specialist](https://dlapiper.wd1.myworkdayjobs.com/dlapiper/job/Atlanta-GA/Accounting-Service-Desk-Specialist_R2026-3036-2) | dlapiper | 9 Locations | 2026-11-30
+- [CSG Solutions Analyst - Multi Asset](https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/New-York/CSG-Solutions-Analyst---Multi-Asset_JR7845) | capgroup | 2 Locations | 2026-11-30
 
 ## security_clearance: 30
 
 _the JD requires a security clearance_
 
+- [Data Engineer- Silver Conversions and Scheduling](https://www.jobs.ca/plato/jobs/data-engineer-silver-conversions-and-scheduling-bc-6ad7642a153f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | PLATO | British Columbia | 2026-12-01
 - [Industry Specialist](https://wcbalberta.wd10.myworkdayjobs.com/wcbalbertacareers/job/Edmonton-Alberta/Industry-Specialist_JR102670) | wcbalberta | Edmonton, Alberta | 2026-11-30
 - [Machine Learning Engineer](https://mcss.bamboohr.com/careers/87) | mcss | Ottawa, Ontario | 2026-11-29
 - [Level 1 Security Systems Technician](https://newagegroup.applytojob.com/apply/jobs/details/tju0q9ohnN) | New Age Group | Concord, ON, Canada | 2026-11-29
@@ -174,12 +175,12 @@ _the JD requires a security clearance_
 - [Proposal Support Specialist](https://jobs.smartrecruiters.com/gdmsi/744000163548249) | General Dynamics Missions System International | Ottawa, ON, ca | 2026-11-24
 - [AI Process Integration (Engineering)](https://jobs.smartrecruiters.com/gdmsi/744000163523968) | General Dynamics Missions System International | Ottawa, ON, ca | 2026-11-24
 - [IMIT/ICT Technology Designer](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=7867b82b-ae14-4eec-8ed4-cf17c6443d4f) | Salas O’Brien | North York, ON, Canada | 2026-11-24
-- [Engineering Student, Mission Operations - 8-16 months](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=4d66c2ea-38ba-479b-9920-62d2a281a277) | MDA Space | Brampton, ON, Canada | 2026-11-23
 
-## requires_french: 24
+## requires_french: 23
 
 _the JD requires French_
 
+- [Bilingual Product Support Analyst (Canadian French)](https://jobicy.com/jobs/151964-bilingual-product-support-analyst-canadian-french) | D2L | Remote, Canada | 2026-12-01
 - [Operations Support Analyst](https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Toronto/Operations-Support-Analyst_R005107) | csagroup | Toronto | 2026-11-30
 - [AI Trainers Network - Canadian French](https://jobicy.com/jobs/157944-ai-trainers-network-canadian-french) | Welo Global | Remote, Canada | 2026-11-30
 - [Information Technology (IT) Analyst](https://www.jobbank.gc.ca/jobsearch/jobposting/50824754) | Phoenix AMD International Inc. | Clarington, ON | 2026-11-28
@@ -199,21 +200,19 @@ _the JD requires French_
 - [Bilingual Technical Support Services Analyst](https://jobs.rbc.com/ca/en/job/R-0000174067) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-11-25
 - [Financial Planning Analyst](https://jobs.rbc.com/ca/en/job/R-0000193562) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-11-25
 - [Financial Planning Analyst](https://jobs.rbc.com/ca/en/job/R-0000193561) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-11-25
+- [Flight Service Specialist (FS Specialist) Careers - Montreal Flight Information Region (Quebec and National Capital) (YUL FIR)](https://navcanada.wd10.myworkdayjobs.com/nav_careers/job/Canada/Flight-Service-Specialist---Airport-Advisory-Services--AAS----Quebec_JR-6512) | navcanada | Canada | 2026-11-24
 - [Service Desk Consultant - French](https://jobs.lever.co/lvs1/c2dbb0ec-526c-42f2-94b1-08e51c7785f8) | lvs1 | Remote Opportunities - Canada | 2026-11-24
 - [Job Developer](https://jobs.smartrecruiters.com/WCGInternationalConsultantsLtd/3743990017068376) | WCG International Consultants Ltd. | Kelowna, BC, ca | 2026-11-24
-- [Bilingual Credit & Collections Analyst - Canada](https://recruiting.ultipro.com/PIE1006PPINC/JobBoard/ccbd8ad3-8aac-47c4-9b6a-fd3d6ffefd7f/OpportunityDetail?opportunityId=e680ee4c-3ba5-45dc-a4b9-a9a5f58ffb7a) | Piedmont Plastics | Scarborough, ON, Canada | 2026-11-24
-- [Bilingual HR Specialist](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/176827) | Securitas Canada | Ottawa, ON, Canada | 2026-11-24
-- [Flight Service Specialist (FS Specialist) Careers - Montreal Flight Information Region (Quebec and National Capital) (YUL FIR)](https://navcanada.wd10.myworkdayjobs.com/nav_careers/job/Canada/Flight-Service-Specialist---Airport-Advisory-Services--AAS----Quebec_JR-6512) | navcanada | Canada | 2026-11-24
 
-## requires_enrollment: 17
+## requires_enrollment: 14
 
 _the JD asks for a currently enrolled student_
 
 - [IT Co-Op Student](https://multimatic.wd10.myworkdayjobs.com/mmec/job/Newmarket-Ontario/IT-Co-Op-Student_JR103757) | multimatic | Newmarket, Ontario | 2026-11-30
 - [Developer, Co-op](https://carfaxcanada.bamboohr.com/careers/84) | carfaxcanada | London, Ontario | 2026-11-27
 - [Student Intern, Aerospace and Defense, Material Pricing and Product Data](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Aerospace-and-Defense%2C-Material-Pricing-and-Product-Data-ON/1452685833/) | Celestica | Toronto, ON, CA | 2026-11-27
-- [Student Intern, Industrial Engineering Associate](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Industrial-Engineering-Associate-ON/1452651333/) | Celestica | Remote Employee Canada, ON, CA | 2026-11-27
 - [Engineering Co-op Student - Infrastructure (Winter 2027) – 12 Month Term](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009100) | Stantec | Vancouver, BC, Canada | 2026-11-27
+- [Student Intern, Industrial Engineering Associate](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Industrial-Engineering-Associate-ON/1452651333/) | Celestica | Remote Employee Canada, ON, CA | 2026-11-27
 - [Associate AI Marketing Builder (Co-op)](https://yokegtm.breezy.hr/p/5e98a6de3b31-associate-ai-marketing-builder-co-op) | Yoke | Vancouver, BC | 2026-11-26
 - [Engineering Intern - Airport Projects](https://jobs.smartrecruiters.com/aecom2/744000163769529) | AECOM | Mississauga, ON, ca | 2026-11-25
 - [Engineering Co-op, Distribution Lines](https://careers.fortisbc.com/job/Kelowna-Engineering-Co-op%2C-Distribution-Lines-BC/607404617/) | FortisBC | Kelowna, BC, CA | 2026-11-25
@@ -223,9 +222,6 @@ _the JD asks for a currently enrolled student_
 - [Information Systems Co-op](https://careers.fortisbc.com/job/Kelowna-Information-Systems-Co-op-BC/608392317/) | FortisBC | Kelowna, BC, CA | 2026-11-25
 - [Geotechnical Engineering Student](https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CNRL-Professional/job/2425698) | CNRL Professional | Calgary, AB, Canada | 2026-11-25
 - [Transportation Engineering Co-op Student](https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=TOWNOFOA&cws=43&rid=4820) | Town of Oakville | Town Hall, ON, CA | 2026-11-25
-- [Electrical & Instrumentation Engineering Student](https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CNRL-Professional/job/2425508) | CNRL Professional | Fort McMurray, AB, Canada | 2026-11-24
-- [Intern Full Stack Developer (C#)](https://careers-kinaxis.icims.com/jobs/35343/intern-full-stack-developer-%28c%23%29/job) | Kinaxis | Ottawa, ON | 2026-11-23
-- [Winter 2027 Intern – AI Program](https://careersen-mackenzieinvestments.icims.com/jobs/6446/winter-2027-intern-%e2%80%93-ai-program/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-11-23
 
 ## location_quebec_only: 13
 

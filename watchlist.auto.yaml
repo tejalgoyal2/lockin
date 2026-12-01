@@ -92,3 +92,4 @@ boards:
   - {ats: workday, slug: central1resources.wd10/central1, name: "central1resources"}        # 3 Canadian postings when found, 2026-11-29
   - {ats: greenhouse, slug: charlesriverassociates, name: "charlesriverassociates"}        # 9 Canadian postings when found, 2026-11-29
   - {ats: workday, slug: aimco.wd10/aimcocareers, name: "aimco"}        # 6 Canadian postings when found, 2026-11-29
+  - {ats: greenhouse, slug: zyngaearlycareers, name: "Zynga"}        # 6 Canadian postings when found, 2026-12-01
