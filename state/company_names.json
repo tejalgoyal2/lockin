@@ -65,7 +65,7 @@
  },
  "BambooHR:amii": {
   "name": "Alberta Machine Intelligence Institute",
-  "checked": "2026-10-31"
+  "checked": "2026-12-03"
  },
  "BambooHR:armstrongfluidtechnology": {
   "name": "Armstrong Fluid Technology",
@@ -183,6 +183,10 @@
   "name": "Integrity360",
   "checked": "2026-11-27"
  },
+ "BambooHR:investottawabayviewyards": {
+  "name": "Invest Ottawa",
+  "checked": "2026-12-03"
+ },
  "BambooHR:issbc": {
   "name": "Immigrant Services Society of BC",
   "checked": "2026-11-06"
@@ -239,9 +243,17 @@
   "name": "Offworld industries",
   "checked": "2026-10-28"
  },
+ "BambooHR:pact": {
+  "name": "PACT",
+  "checked": "2026-12-03"
+ },
  "BambooHR:pontosense": {
   "name": "Pontosense",
   "checked": "2026-11-09"
+ },
+ "BambooHR:privateai": {
+  "name": "Private AI",
+  "checked": "2026-12-03"
  },
  "BambooHR:protocase": {
   "name": "Protocase Inc./45Drives",
@@ -295,6 +307,10 @@
   "name": "Traction Rec",
   "checked": "2026-11-10"
  },
+ "BambooHR:trp": {
+  "name": "Trillium Rail Partners",
+  "checked": "2026-12-03"
+ },
  "BambooHR:truecontext": {
   "name": "TrueContext",
   "checked": "2026-11-17"
@@ -330,6 +346,10 @@
  "BambooHR:yuja": {
   "name": "YuJa",
   "checked": "2026-11-20"
+ },
+ "BambooHR:ztr": {
+  "name": "ZTR",
+  "checked": "2026-12-03"
  },
  "Greenhouse:dept": {
   "name": "DEPT®",
@@ -830,6 +850,10 @@
  "Workday:ttmtech.wd5.myworkdayjobs.com/jobs": {
   "name": "",
   "checked": "2026-11-13"
+ },
+ "Workday:uline.wd1.myworkdayjobs.com/uline_careers": {
+  "name": "",
+  "checked": "2026-12-03"
  },
  "Workday:unimelb.wd105.myworkdayjobs.com/broadbean_external": {
   "name": "",
