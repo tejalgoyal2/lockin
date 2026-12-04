@@ -95,3 +95,6 @@ boards:
   - {ats: greenhouse, slug: zyngaearlycareers, name: "Zynga"}        # 6 Canadian postings when found, 2026-12-01
   - {ats: greenhouse, slug: spacexglobal, name: "SpaceX"}        # 13 Canadian postings when found, 2026-12-03
   - {ats: ashby, slug: pragmatike, name: "pragmatike"}        # 11 Canadian postings when found, 2026-12-03
+  - {ats: lever, slug: lwolf, name: "lwolf"}        # 4 Canadian postings when found, 2026-12-04
+  - {ats: ashby, slug: openai, name: "openai"}        # 8 Canadian postings when found, 2026-12-04
+  - {ats: workday, slug: publichealthontario.wd10/phocareersite, name: "publichealthontario"}        # 9 Canadian postings when found, 2026-12-04

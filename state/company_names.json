@@ -67,6 +67,10 @@
   "name": "Alberta Machine Intelligence Institute",
   "checked": "2026-12-03"
  },
+ "BambooHR:appficiency": {
+  "name": "Appficiency",
+  "checked": "2026-12-04"
+ },
  "BambooHR:armstrongfluidtechnology": {
   "name": "Armstrong Fluid Technology",
   "checked": "2026-11-09"
@@ -86,6 +90,10 @@
  "BambooHR:cd": {
   "name": "Citadel Drilling / Opla Energy",
   "checked": "2026-11-25"
+ },
+ "BambooHR:centrilogic": {
+  "name": "Centrilogic",
+  "checked": "2026-12-04"
  },
  "BambooHR:chrysos": {
   "name": "Chrysos",
@@ -142,6 +150,10 @@
  "BambooHR:decisivedividendmil": {
   "name": "Marketing Impact",
   "checked": "2026-11-19"
+ },
+ "BambooHR:emilanderson": {
+  "name": "Emil Anderson Group",
+  "checked": "2026-12-04"
  },
  "BambooHR:encepta": {
   "name": "Encepta",
@@ -247,6 +259,10 @@
   "name": "PACT",
   "checked": "2026-12-03"
  },
+ "BambooHR:paybyphone": {
+  "name": "PayByPhone",
+  "checked": "2026-12-04"
+ },
  "BambooHR:pontosense": {
   "name": "Pontosense",
   "checked": "2026-11-09"
@@ -298,6 +314,10 @@
  "BambooHR:teldio": {
   "name": "Teldio",
   "checked": "2026-11-25"
+ },
+ "BambooHR:tlcsolutions": {
+  "name": "TLC Solutions",
+  "checked": "2026-12-04"
  },
  "BambooHR:torontobluejays": {
   "name": "Toronto Blue Jays",
@@ -734,6 +754,10 @@
  "Workday:primerica.wd1.myworkdayjobs.com/pri": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:publichealthontario.wd10.myworkdayjobs.com/phocareersite": {
+  "name": "",
+  "checked": "2026-12-04"
  },
  "Workday:quadreal.wd10.myworkdayjobs.com/quadreal": {
   "name": "",
