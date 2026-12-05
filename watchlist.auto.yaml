@@ -98,3 +98,4 @@ boards:
   - {ats: lever, slug: lwolf, name: "lwolf"}        # 4 Canadian postings when found, 2026-12-04
   - {ats: ashby, slug: openai, name: "openai"}        # 8 Canadian postings when found, 2026-12-04
   - {ats: workday, slug: publichealthontario.wd10/phocareersite, name: "publichealthontario"}        # 9 Canadian postings when found, 2026-12-04
+  - {ats: lever, slug: tramgroup, name: "tramgroup"}        # 2 Canadian postings when found, 2026-12-05
