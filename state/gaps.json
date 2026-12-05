@@ -7495,6 +7495,14 @@
    ],
    "title": "Technical Consultant - Patient Monitoring (Field: Vancouver, BC)"
   },
+  "22f35f7d6946c46980f15dd4d21826b32b26ba09": {
+   "company": "Borrowell",
+   "date": "2026-12-05",
+   "gaps": [
+    "microservices"
+   ],
+   "title": "Server Administrator"
+  },
   "22f534a56dc6c5640f98ce9c5ed7d05a0fff5768": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -7903,6 +7911,12 @@
     "Salesforce"
    ],
    "title": "Test Automation Specialist"
+  },
+  "250ae647dd2bfcddc14b3766e13c149b9f1d09c5": {
+   "company": "Expedia Group",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Learning & Development Specialist"
   },
   "250cf8ef9a68cdbee89ecd158c3e237cb116766a": {
    "company": "Ledcor",
@@ -12566,6 +12580,14 @@
    "date": "2026-11-05",
    "gaps": [],
    "title": "Advanced Quality Engineer"
+  },
+  "3c3ccd5a063348800957d22806da7e6d17a7cae8": {
+   "company": "Region of Waterloo",
+   "date": "2026-12-05",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Financial Analyst (Permanent FT)"
   },
   "3c4c8d35d1c81c001cffaa42efcb5850def11a0b": {
    "company": "Astra North Infoteck Inc.",
@@ -18855,6 +18877,12 @@
    "gaps": [],
    "title": "Mortgage Specialist"
   },
+  "5aaeb4e50441b26f52c813700486ca9c145d502e": {
+   "company": "iA Financial Group",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "P&C Product Business Analyst"
+  },
   "5aba4881d2027d4aa30c1354fbde2d7fa30bc419": {
    "company": "South Bruce Grey Health Centre",
    "date": "2026-11-13",
@@ -19320,6 +19348,12 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Energy Engineer – Co-op"
+  },
+  "5cd318da83792692d2ca2cc8fe5a8af6aa19d90d": {
+   "company": "Rogers",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Music Operations Specialist"
   },
   "5ce36c59a9a6b7cc764d9da62cb1728217baeaaf": {
    "company": "Workada",
@@ -27012,6 +27046,12 @@
    "gaps": [],
    "title": "Implementation Specialist-1"
   },
+  "81a475a333d57a698670b5753fbb5ed2b0474d03": {
+   "company": "Canonical",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Financial Analyst"
+  },
   "81a526f04c254869f2c945bf89ce4af7fc74038a": {
    "company": "Desjardins",
    "date": "2026-11-26",
@@ -28576,6 +28616,12 @@
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
   },
+  "89d3e9974c9efc547a907b812b6ab121c98d1b3a": {
+   "company": "Delta Controls",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Software QA Specialist - Coop"
+  },
   "89d831d78702db05cef623ebece2c115d596c691": {
    "company": "Netdigix",
    "date": "2026-10-07",
@@ -29899,6 +29945,16 @@
    "date": "2026-10-14",
    "gaps": [],
    "title": "DevOps Engineer"
+  },
+  "8ff552e73dc87ea9830adcc050f7af424ffdc923": {
+   "company": "Alberta Machine Intelligence Institute",
+   "date": "2026-12-05",
+   "gaps": [
+    "Grafana",
+    "Prometheus",
+    "microservices"
+   ],
+   "title": "Analyst, Information Technology (IT)"
   },
   "8ff6d987b3d8c5da8937498850318fffd81bdd2a": {
    "company": "Lyft",
@@ -32213,6 +32269,12 @@
     "Tableau"
    ],
    "title": "Procurement Analyst (8 Month) - Winter 2027 Co-op"
+  },
+  "9b5230e6104ed59981c61df9c7c38222454b044b": {
+   "company": "Varicent",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "HRIS Analyst"
   },
   "9b6cae897b2e6ddfcbb64974b94151d92fec78ab": {
    "company": "Samsara",
@@ -34890,6 +34952,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Mortgage Specialist"
+  },
+  "a90e6fb31f73f5f7d13d986ae3b86d624afc1348": {
+   "company": "Innovation Factory",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Business Systems Analyst"
   },
   "a911698a812b134b65d83105d7a2f1815af89ef1": {
    "company": "DEPT®",
@@ -44155,6 +44223,12 @@
    ],
    "title": "Database Developer (Oracle / MS SQL)"
   },
+  "d57ffa7ee6d34f8fd42f5141aeb8328cb7aef4f4": {
+   "company": "Love Environment Inc",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Data Analyst - Informatics And Systems"
+  },
   "d588bc1a07bd66e676c129f0bb6b908344f7534a": {
    "company": "SAIT",
    "date": "2026-12-04",
@@ -49661,6 +49735,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "efbb2838317ef9198e310287844adeb64bb85157": {
+   "company": "FortisBC",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "Integrated Resource Planning Analyst"
+  },
   "efbfc569a3a5f4f5ddb10b61cffa2ba7e854f785": {
    "company": "BC Public Service",
    "date": "2026-11-13",
@@ -52484,6 +52564,12 @@
    "date": "2026-10-10",
    "gaps": [],
    "title": "Applications Engineering Intern"
+  },
+  "fe7f70cb1e54348811f4bc95f92055174fd3301e": {
+   "company": "Superside",
+   "date": "2026-12-05",
+   "gaps": [],
+   "title": "AI Solutions Engineer"
   },
   "fe83ba0c0842176b6687f2b22bf0170308b9a561": {
    "company": "Visfuture Inc.",

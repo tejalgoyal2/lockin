@@ -189,6 +189,15 @@
    "seen": 3,
    "status": "added"
   },
+  "lever/360learning": {
+   "canadian": 0,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "360learning",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
+  },
   "lever/ataccama": {
    "canadian": 5,
    "first": "2026-11-28",
@@ -329,6 +338,15 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "tramgroup",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
+  "smartrecruiters/klick1": {
+   "canadian": 59,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "Klick",
    "probes": 0,
    "seen": 2,
    "status": "added"
@@ -730,9 +748,9 @@
    "first": "2026-12-04",
    "last": "2026-12-05",
    "name": "beneva",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "empty"
+   "status": "dead"
   },
   "workday/bestbuycanada.wd3/bestbuyca_career": {
    "canadian": 22,
@@ -818,6 +836,16 @@
    "seen": 5,
    "status": "dead"
   },
+  "workday/cambridgeassociates.wd5/cambridge_associates": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cambridgeassociates.wd5.myworkdayjobs.com/wday/cxs/cambr",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "cambridgeassociates",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/canadiantirecorporation.wd3/enterprise_external_careers_site": {
    "canadian": 98,
    "first": "2026-11-11",
@@ -826,6 +854,16 @@
    "probes": 0,
    "seen": 5,
    "status": "added"
+  },
+  "workday/capgroup.wd1/capitalgroupcareers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capital",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "capgroup",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
   },
   "workday/capitalone.wd12/capital_one": {
    "canadian": 21,
@@ -2081,6 +2119,16 @@
    "seen": 4,
    "status": "dead"
   },
+  "workday/olg.wd3/careers-students": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers-Students/",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "OLG",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/omers.wd3/omers_external": {
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/omers_externa",
@@ -2362,9 +2410,9 @@
    "first": "2026-12-04",
    "last": "2026-12-05",
    "name": "schreiberfoods",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/sierraspace.wd1/sierra_space_external_career_site": {
    "canadian": 0,
@@ -2382,9 +2430,9 @@
    "first": "2026-12-04",
    "last": "2026-12-05",
    "name": "simmonsbank",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/slihrms.wd3/careers": {
    "canadian": 266,
@@ -2421,9 +2469,9 @@
    "first": "2026-12-04",
    "last": "2026-12-05",
    "name": "solvenergy",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/soti.wd3/careers": {
    "canadian": 0,
@@ -2459,9 +2507,9 @@
    "first": "2026-12-04",
    "last": "2026-12-05",
    "name": "sovereignnetworkgroup",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/spgi.wd5/spgi_careers": {
    "canadian": 6,
@@ -2565,9 +2613,9 @@
    "first": "2026-11-20",
    "last": "2026-12-05",
    "name": "tempurpedic",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/terminix.wd1/steritech": {
    "canadian": 0,
@@ -2584,7 +2632,7 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "thehartford",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -3399,9 +3447,10 @@
   },
   "workday/spgi.wd5/spgi_careers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jo",
-   "fails": 2,
+   "fails": 3,
    "last_fail": "2026-12-05",
-   "last_ok": "2026-12-03"
+   "last_ok": "2026-12-03",
+   "next_try": "2026-12-12"
   },
   "workday/sunlife.wd3/campus": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/campus/jo",
