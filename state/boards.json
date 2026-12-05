@@ -194,7 +194,7 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "360learning",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
    "status": "empty"
   },
@@ -351,6 +351,16 @@
    "seen": 2,
    "status": "added"
   },
+  "workday/aaaie.wd1/csaacareers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aaaie.wd1.myworkdayjobs.com/wday/cxs/aaaie/csaacareers/j",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "aaaie",
+   "probes": 1,
+   "seen": 1,
+   "status": "error"
+  },
   "workday/abb.wd3/external_career_page": {
    "canadian": 14,
    "first": "2026-11-10",
@@ -359,6 +369,16 @@
    "probes": 0,
    "seen": 10,
    "status": "added"
+  },
+  "workday/abbluecross.wd3/careers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbluecross.wd3.myworkdayjobs.com/wday/cxs/abbluecross/c",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "abbluecross",
+   "probes": 1,
+   "seen": 1,
+   "status": "error"
   },
   "workday/abbott.wd5/abbottcareers": {
    "canadian": 17,
@@ -446,6 +466,16 @@
    "seen": 3,
    "status": "added"
   },
+  "workday/agiliti.wd5/sales": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://agiliti.wd5.myworkdayjobs.com/wday/cxs/agiliti/sales/job",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "agiliti",
+   "probes": 1,
+   "seen": 1,
+   "status": "error"
+  },
   "workday/agloan.wd5/americanagcredit": {
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://agloan.wd5.myworkdayjobs.com/wday/cxs/agloan/americanagc",
@@ -455,6 +485,16 @@
    "probes": 3,
    "seen": 2,
    "status": "dead"
+  },
+  "workday/agropur.wd3/agropur_careers": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://agropur.wd3.myworkdayjobs.com/wday/cxs/agropur/agropur_c",
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "agropur",
+   "probes": 1,
+   "seen": 1,
+   "status": "error"
   },
   "workday/aimco.wd10/aimcocareers": {
    "canadian": 6,
@@ -842,7 +882,7 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "cambridgeassociates",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -861,7 +901,7 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "capgroup",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -1017,6 +1057,15 @@
    "seen": 3,
    "status": "dead"
   },
+  "workday/copart.wd12/copart": {
+   "canadian": 5,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "copart",
+   "probes": 0,
+   "seen": 1,
+   "status": "added"
+  },
   "workday/corpay.wd103/ext_001": {
    "canadian": 11,
    "first": "2026-11-11",
@@ -1025,6 +1074,15 @@
    "probes": 0,
    "seen": 6,
    "status": "added"
+  },
+  "workday/crowe.wd12/external_careers": {
+   "canadian": 0,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "crowe",
+   "probes": 1,
+   "seen": 3,
+   "status": "empty"
   },
   "workday/csagroup.wd3/csagroup": {
    "canadian": 0,
@@ -2125,7 +2183,7 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "OLG",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "error"
   },
@@ -2632,9 +2690,9 @@
    "first": "2026-12-05",
    "last": "2026-12-05",
    "name": "thehartford",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/thermofisher.wd5/thermofishercareers": {
    "canadian": 11,
@@ -2769,6 +2827,15 @@
    "probes": 3,
    "seen": 6,
    "status": "dead"
+  },
+  "workday/vitalant.wd12/careers": {
+   "canadian": 0,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "name": "vitalant",
+   "probes": 1,
+   "seen": 2,
+   "status": "empty"
   },
   "workday/wiley.wd1/wiley_careers": {
    "canadian": 0,
