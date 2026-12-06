@@ -101,3 +101,4 @@ boards:
   - {ats: lever, slug: tramgroup, name: "tramgroup"}        # 2 Canadian postings when found, 2026-12-05
   - {ats: smartrecruiters, slug: Klick1, name: "Klick"}        # 59 Canadian postings when found, 2026-12-05
   - {ats: workday, slug: copart.wd12/copart, name: "copart"}        # 5 Canadian postings when found, 2026-12-05
+  - {ats: greenhouse, slug: adyen, name: "adyen"}        # 4 Canadian postings when found, 2026-12-06

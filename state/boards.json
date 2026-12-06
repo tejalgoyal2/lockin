@@ -45,6 +45,15 @@
    "seen": 2,
    "status": "added"
   },
+  "greenhouse/adyen": {
+   "canadian": 4,
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "name": "adyen",
+   "probes": 0,
+   "seen": 1,
+   "status": "added"
+  },
   "greenhouse/aon3d": {
    "canadian": 0,
    "first": "2026-11-21",
@@ -357,9 +366,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "aaaie",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "error"
+   "status": "dead"
   },
   "workday/abb.wd3/external_career_page": {
    "canadian": 14,
@@ -376,9 +385,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "abbluecross",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "error"
+   "status": "dead"
   },
   "workday/abbott.wd5/abbottcareers": {
    "canadian": 17,
@@ -472,9 +481,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "agiliti",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "error"
+   "status": "dead"
   },
   "workday/agloan.wd5/americanagcredit": {
    "canadian": 0,
@@ -492,9 +501,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "agropur",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "error"
+   "status": "dead"
   },
   "workday/aimco.wd10/aimcocareers": {
    "canadian": 6,
@@ -895,6 +904,16 @@
    "seen": 5,
    "status": "added"
   },
+  "workday/candescent.wd501/hiring": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://candescent.wd501.myworkdayjobs.com/wday/cxs/candescent/h",
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "name": "candescent",
+   "probes": 1,
+   "seen": 7,
+   "status": "error"
+  },
   "workday/capgroup.wd1/capitalgroupcareers": {
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capital",
@@ -1068,12 +1087,13 @@
   },
   "workday/cornerstone.wd501/cornerstoneresearch_careers": {
    "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cornerstone.wd501.myworkdayjobs.com/wday/cxs/cornerstone",
    "first": "2026-12-06",
    "last": "2026-12-06",
    "name": "cornerstone",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
-   "status": "empty"
+   "status": "error"
   },
   "workday/corpay.wd103/ext_001": {
    "canadian": 11,
@@ -1089,9 +1109,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "crowe",
-   "probes": 2,
+   "probes": 3,
    "seen": 3,
-   "status": "empty"
+   "status": "dead"
   },
   "workday/csagroup.wd3/csagroup": {
    "canadian": 0,
@@ -1119,7 +1139,7 @@
    "first": "2026-12-06",
    "last": "2026-12-06",
    "name": "cw",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
    "status": "error"
   },
@@ -1188,6 +1208,16 @@
    "name": "diageo",
    "probes": 1,
    "seen": 2,
+   "status": "error"
+  },
+  "workday/diconium.wd3/diconium": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/diconiu",
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "name": "diconium",
+   "probes": 1,
+   "seen": 1,
    "status": "error"
   },
   "workday/dlapiper.wd1/dlapiper": {
@@ -2636,6 +2666,16 @@
    "seen": 6,
    "status": "dead"
   },
+  "workday/suncor.wd1/suncor_external": {
+   "canadian": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://suncor.wd1.myworkdayjobs.com/wday/cxs/suncor/suncor_exte",
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "name": "suncor",
+   "probes": 1,
+   "seen": 2,
+   "status": "error"
+  },
   "workday/sunlife.wd3/campus": {
    "canadian": 2,
    "first": "2026-11-13",
@@ -2852,9 +2892,9 @@
    "first": "2026-12-05",
    "last": "2026-12-06",
    "name": "vitalant",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "empty"
+   "status": "dead"
   },
   "workday/wiley.wd1/wiley_careers": {
    "canadian": 0,
@@ -3374,7 +3414,9 @@
    "next_try": "2026-12-08"
   },
   "workday/marmon.wd501/marmon_careers": {
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://marmon.wd501.myworkdayjobs.com/wday/cxs/marmon/marmon_ca",
+   "fails": 1,
+   "last_fail": "2026-12-06",
    "last_ok": "2026-12-06"
   },
   "workday/mars.wd3/external": {
@@ -3426,7 +3468,9 @@
    "next_try": "2027-01-01"
   },
   "workday/openlane.wd115/openlane_careers": {
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://openlane.wd115.myworkdayjobs.com/wday/cxs/openlane/openl",
+   "fails": 1,
+   "last_fail": "2026-12-06",
    "last_ok": "2026-12-06"
   },
   "workday/paloaltonetworks.wd5/panwexternalcareers": {
@@ -3601,7 +3645,9 @@
    "next_try": "2026-12-08"
   },
   "workday/toyota.wd503/toyota_ca": {
-   "fails": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/toyota_ca",
+   "fails": 1,
+   "last_fail": "2026-12-06",
    "last_ok": "2026-12-06"
   },
   "workday/transunion.wd5/transunion": {
