@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (1)
+## Added this run (0)
 
-- `workday/copart.wd12/copart` copart: 5 Canadian postings, 2 pass the title filters
+- none
 
 ## Resting (114)
 
@@ -27,7 +27,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `workday/aviva.wd1/external`: 4 failures, back on 2026-12-09 (HTTPError: 429 Client Error: Too Many Requests for url: https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs)
 - `workday/bakerhughes.wd5/bakerhughes`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/b)
 - `workday/barclays.wd3/external_career_site_barclays`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/externa)
-- `workday/bdo.wd3/bdo`: 4 failures, back on 2026-12-06 (HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/bdo/jobs)
+- `workday/bdo.wd3/bdo`: 5 failures, back on 2027-01-03 (HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/bdo/jobs)
 - `workday/bestbuycanada.wd3/bestbuyca_career`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://bestbuycanada.wd3.myworkdayjobs.com/wday/cxs/bestbuycana)
 - `workday/blackrock.wd1/blackrock_professional`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/Black)
 - `workday/bmo.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs)
@@ -125,7 +125,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `workday/zeissgroup.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/ext)
 - `workday/zoom.wd5/zoom`: 4 failures, back on 2026-12-13 (HTTPError: 429 Client Error: Too Many Requests for url: https://zoom.wd5.myworkdayjobs.com/wday/cxs/zoom/Zoom/jobs)
 
-## Candidates not added (208)
+## Candidates not added (210)
 
 A board is given up after 3 probes that find nothing to add.
 
@@ -134,21 +134,21 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
-- `lever/360learning` 360learning: empty after 2 probes
+- `lever/360learning` 360learning: dead after 3 probes
 - `lever/kickmaker` kickmaker: dead after 3 probes
 - `lever/mirego` mirego: dead after 3 probes
 - `lever/servicerocket` ServiceRocket: dead after 3 probes
-- `workday/aaaie.wd1/csaacareers` aaaie: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://aaaie.wd1.myworkdayjobs.com/wday/cxs/aaaie/csaacareers/j
-- `workday/abbluecross.wd3/careers` abbluecross: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://abbluecross.wd3.myworkdayjobs.com/wday/cxs/abbluecross/c
+- `workday/aaaie.wd1/csaacareers` aaaie: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://aaaie.wd1.myworkdayjobs.com/wday/cxs/aaaie/csaacareers/j
+- `workday/abbluecross.wd3/careers` abbluecross: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://abbluecross.wd3.myworkdayjobs.com/wday/cxs/abbluecross/c
 - `workday/ace.wd5/careers` ace: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://ace.wd5.myworkdayjobs.com/wday/cxs/ace/careers/jobs
 - `workday/acg.wd1/careers` acg: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://acg.wd1.myworkdayjobs.com/wday/cxs/acg/careers/jobs
 - `workday/aep.wd1/aepcareersite` aep: dead after 3 probes HTTPError: 521 Server Error: <none> for url: https://aep.wd1.myworkdayjobs.com/wday/cxs/aep/aepcareersite/jobs
 - `workday/aero.wd5/external` aero: dead after 3 probes
 - `workday/aes.wd1/aes_clean_energy` aes: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/aes_clean_energy/
 - `workday/aes.wd1/aes_us` aes: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://aes.wd1.myworkdayjobs.com/wday/cxs/aes/aes_us/jobs
-- `workday/agiliti.wd5/sales` agiliti: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://agiliti.wd5.myworkdayjobs.com/wday/cxs/agiliti/sales/job
+- `workday/agiliti.wd5/sales` agiliti: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://agiliti.wd5.myworkdayjobs.com/wday/cxs/agiliti/sales/job
 - `workday/agloan.wd5/americanagcredit` agloan: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://agloan.wd5.myworkdayjobs.com/wday/cxs/agloan/americanagc
-- `workday/agropur.wd3/agropur_careers` agropur: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://agropur.wd3.myworkdayjobs.com/wday/cxs/agropur/agropur_c
+- `workday/agropur.wd3/agropur_careers` agropur: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://agropur.wd3.myworkdayjobs.com/wday/cxs/agropur/agropur_c
 - `workday/alcoa.wd5/careers` alcoa: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://alcoa.wd5.myworkdayjobs.com/wday/cxs/alcoa/careers/jobs
 - `workday/alcon.wd5/careers_alcon` alcon: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon
 - `workday/alfalaval.wd3/alfa_laval_jobs` alfalaval: dead after 3 probes
@@ -176,8 +176,8 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/broadridge.wd5/careers` broadridge: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/car
 - `workday/caci.wd1/external` caci: dead after 3 probes HTTPError: 502 Server Error: Bad Gateway for url: https://caci.wd1.myworkdayjobs.com/wday/cxs/caci/external/jobs
 - `workday/cambiahealth.wd504/external` cambiahealth: dead after 3 probes
-- `workday/cambridgeassociates.wd5/cambridge_associates` cambridgeassociates: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cambridgeassociates.wd5.myworkdayjobs.com/wday/cxs/cambr
-- `workday/capgroup.wd1/capitalgroupcareers` capgroup: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capital
+- `workday/cambridgeassociates.wd5/cambridge_associates` cambridgeassociates: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cambridgeassociates.wd5.myworkdayjobs.com/wday/cxs/cambr
+- `workday/capgroup.wd1/capitalgroupcareers` capgroup: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capital
 - `workday/cat.wd5/caterpillarcareers` cat: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/caterpillarcareer
 - `workday/cbrands.wd5/cbi_external_careers` cbrands: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/cbi_exter
 - `workday/centene.wd5/centene_external` centene: dead after 3 probes
@@ -190,9 +190,11 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/clearesult.wd1/clearesult_external_careers` clearesult: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://clearesult.wd1.myworkdayjobs.com/wday/cxs/clearesult/cle
 - `workday/cna.wd1/cna_careers` cna: dead after 3 probes
 - `workday/columbiabank.wd108/columbia` columbiabank: dead after 3 probes
-- `workday/crowe.wd12/external_careers` crowe: empty after 1 probes
+- `workday/cornerstone.wd501/cornerstoneresearch_careers` cornerstone: empty after 1 probes
+- `workday/crowe.wd12/external_careers` crowe: empty after 2 probes
 - `workday/csagroup.wd3/csagroup` csagroup: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://csagroup.wd3.myworkdayjobs.com/wday/cxs/csagroup/csagrou
 - `workday/csiweb.wd1/csi_careers` csiweb: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://csiweb.wd1.myworkdayjobs.com/wday/cxs/csiweb/csi_careers
+- `workday/cw.wd1/external` cw: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/external/jobs
 - `workday/daikinapplied.wd1/daikin-careers` daikinapplied: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://daikinapplied.wd1.myworkdayjobs.com/wday/cxs/daikinappli
 - `workday/dallascollege.wd1/dallas_college_careers` dallascollege: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://dallascollege.wd1.myworkdayjobs.com/wday/cxs/dallascolle
 - `workday/dedalus.wd3/external` dedalus: dead after 3 probes
@@ -282,7 +284,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/nrel.wd5/nlr` nrel: dead after 3 probes
 - `workday/nttlimited.wd3/ntt_careers` nttlimited: dead after 3 probes
 - `workday/nztagovtnz.wd3/nztagovtnz` nztagovtnz: dead after 3 probes
-- `workday/olg.wd3/careers-students` OLG: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers-Students/
+- `workday/olg.wd3/careers-students` OLG: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers-Students/
 - `workday/omers.wd3/omers_external` omers: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/omers_externa
 - `workday/optioncare.wd1/optioncare` optioncare: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://optioncare.wd1.myworkdayjobs.com/wday/cxs/optioncare/opt
 - `workday/organon.wd5/searchjobs` organon: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://organon.wd5.myworkdayjobs.com/wday/cxs/organon/searchjob
@@ -332,7 +334,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/vanguard.wd5/vanguard_external` vanguard: dead after 3 probes HTTPError: 521 Server Error: <none> for url: https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/
 - `workday/veralto.wd1/eskojobs` veralto: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://veralto.wd1.myworkdayjobs.com/wday/cxs/veralto/eskojobs/
 - `workday/verizon.wd12/verizon-careers` verizon: dead after 3 probes
-- `workday/vitalant.wd12/careers` vitalant: empty after 1 probes
+- `workday/vitalant.wd12/careers` vitalant: empty after 2 probes
 - `workday/wiley.wd1/wiley_careers` wiley: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://wiley.wd1.myworkdayjobs.com/wday/cxs/wiley/wiley_careers
 - `workday/wk.wd3/external` wk: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/external/jobs
 - `workday/xcelenergy.wd1/external` xcelenergy: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/ext
