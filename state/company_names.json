@@ -7,6 +7,10 @@
   "name": "AeroVect",
   "checked": "2026-11-06"
  },
+ "Ashby:clipboard": {
+  "name": "Clipboard",
+  "checked": "2026-12-07"
+ },
  "Ashby:cohere": {
   "name": "Cohere",
   "checked": "2026-10-28"
@@ -113,7 +117,7 @@
  },
  "BambooHR:clearwaygroup": {
   "name": "Clearway",
-  "checked": "2026-11-03"
+  "checked": "2026-12-07"
  },
  "BambooHR:clvgroup": {
   "name": "CLV Group",
@@ -610,6 +614,10 @@
  "Workday:ia.wd3.myworkdayjobs.com/professional": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:iko.wd3.myworkdayjobs.com/iko_careers": {
+  "name": "",
+  "checked": "2026-12-07"
  },
  "Workday:ingredion.wd1.myworkdayjobs.com/ingredioncareers": {
   "name": "Ingredion",

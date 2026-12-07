@@ -1,63 +1,63 @@
 # Gap terms: what JDs ask for that skills.yaml does not cover
 
-Generated 2026-11-30 (UTC). Counts are jobs, not mentions: each job is counted once, from every JD fetched (including jobs the filters later dropped). Move a term from `gaps.yaml` to `skills.yaml` once you have it.
+Generated 2026-12-07 (UTC). Counts are jobs, not mentions: each job is counted once, from every JD fetched (including jobs the filters later dropped). Move a term from `gaps.yaml` to `skills.yaml` once you have it.
 
-## Top 25 gap terms, last 7 days (1294 jobs with a JD)
-
-| Term | Jobs | Example titles |
-|---|---:|---|
-| Java | 35 | Software Engineer, Embedded Finance (Toast); Integration Reliability Engineer, Payment Intelligence (Stripe); SAP Integration Specialist (SAP PO) (Celestica) |
-| Tableau | 33 | Information Technology (IT) Analyst (Workada); Information Technology (IT) Analyst (Workada); Information Technology (IT) Analyst (Workada) |
-| SAP | 25 | SAP Integration Specialist (SAP PO) (Celestica); Digital Platforms Administrator (Concert Properties LTD.); Application Support Specialist (multimatic) |
-| Oracle | 19 | Security Engineer, Threat Intelligence (1Password); Digital Platforms Administrator (Concert Properties LTD.); Database Administrator (Eizie) |
-| microservices | 16 | SAP Integration Specialist (SAP PO) (Celestica); Application Support Engineer (73 Strings); Software Developer (Orion Digital) |
-| distributed systems | 15 | Site Reliability Engineer (MaintainX); Software Engineer New Grad (Ciena); Dedicated Support Engineer - Toronto (OpenAI) |
-| Cisco | 14 | IT Co-Op Student (multimatic); Solutions Engineer Co-op (Intercept); Cyber Security Analyst Contract 10 Months (Woodbineentertainment) |
-| Snowflake | 14 | Product Support Specialist - Americas (Ashby); Business Data Scientist (NOV); Renewals Innovation Analyst, Emerging Talent (Salesforce) |
-| Salesforce | 13 | Customer Onboarding Specialist (Jobber); Operations Support Analyst (Csagroup); RevOps Specialist (CoVet) |
-| Datadog | 12 | Application Support Engineer (73 Strings); Customer Support Technical Representative (1Password); Full-Stack Software Engineer, Integrations (Cardata) |
-| integration testing | 12 | HR Analyst (Quadreal); Full-Stack Software Engineer, Integrations (Cardata); Android Developer (MMIST) |
-| Spring | 11 | Software Developer (Alert Driving); Full Stack Developer (Angular & Java ) (capco); Java Developer with cloud development and deployment. (Scotiabank) |
-| GCP | 10 | Data Scientist, AML Models and Analytics - Client Risk Rating (Scotiabank); Builder (Agentic Developer) (Viral Nation Inc.); Software Engineer- Cash Management Technology (Scotiabank) |
-| Grafana | 10 | Cloud Engineer (Spareminds Consulting Services Inc.); Internal Technical Support Engineer (REW.ca); Technical Application Support Specialist (Ejov) |
-| Kafka | 8 | Data Engineer (Citi); Application Support Engineer (73 Strings); Software Development Engineer in Test, Non-Functional Engineering (Vancity) |
-| VLANs | 8 | Technical Services - Security Systems Specialists (New Age Group); IT Support & Network Analyst (Exportpackers); IT Infrastructure Engineer (Hiltonfoods) |
-| unit testing | 8 | Developer, Co-op (CARFAX Canada); Software Developer (Alert Driving); Full Stack Developer (Angular & Java ) (capco) |
-| Jenkins | 7 | Associate Release Engineer (Veeva); Engineer - Machine Learning SW Verification (Qualcomm); Technical Support Engineer (REW.ca) |
-| Postman | 7 | Business Systems Analyst (Co-operators); Technical Application Support Specialist (Ejov); QA Automation Engineer (12 Month Contract) (Transcontinental Inc.) |
-| Splunk | 7 | IT Operations & Support Analyst (Central1Resources); L2 SOC Analyst - Calgary (Integrity360); Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
-| VBA | 7 | Settlements Data Analyst (Rodan Energy Solutions Inc.); Data Analyst - Digital Marketing (LawDepot); Mutual Fund Operations Analyst (Royal Bank of Canada) |
-| Vue | 7 | Applications Analyst - Computer Systems (Metro Vancouver); Developer, Co-op (CARFAX Canada); Software Developer (Alert Driving) |
-| Go | 6 | Software Engineer, Backend - GPTZero (Toronto) (Superhuman); Dedicated Support Engineer - Toronto (OpenAI); Cloud Platform Engineer (GitLab) |
-| MySQL | 6 | Software Developer (Orion Digital); Artificial Intelligence (AI) Designer (Aplicata Technologies Inc.); Site Reliability Engineer I (kaseya) |
-| NestJS | 6 | Full-Stack Software Engineer, Integrations (Cardata); DevSecOps Engineer (Baselane); Full Stack AI Engineer (3Y Health) |
-
-## Top 25 gap terms, last 30 days (4832 jobs with a JD)
+## Top 25 gap terms, last 7 days (823 jobs with a JD)
 
 | Term | Jobs | Example titles |
 |---|---:|---|
-| Java | 169 | Software Engineer, Embedded Finance (Toast); Integration Reliability Engineer, Payment Intelligence (Stripe); SAP Integration Specialist (SAP PO) (Celestica) |
-| SAP | 141 | SAP Integration Specialist (SAP PO) (Celestica); Digital Platforms Administrator (Concert Properties LTD.); Application Support Specialist (multimatic) |
-| Salesforce | 129 | Customer Onboarding Specialist (Jobber); Operations Support Analyst (Csagroup); RevOps Specialist (CoVet) |
-| microservices | 116 | SAP Integration Specialist (SAP PO) (Celestica); Application Support Engineer (73 Strings); Software Developer (Orion Digital) |
-| Oracle | 105 | Security Engineer, Threat Intelligence (1Password); Digital Platforms Administrator (Concert Properties LTD.); Database Administrator (Eizie) |
-| distributed systems | 83 | Site Reliability Engineer (MaintainX); Software Engineer New Grad (Ciena); Dedicated Support Engineer - Toronto (OpenAI) |
-| Tableau | 71 | Information Technology (IT) Analyst (Workada); Information Technology (IT) Analyst (Workada); Information Technology (IT) Analyst (Workada) |
-| Cisco | 70 | IT Co-Op Student (multimatic); Solutions Engineer Co-op (Intercept); Cyber Security Analyst Contract 10 Months (Woodbineentertainment) |
-| unit testing | 63 | Developer, Co-op (CARFAX Canada); Software Developer (Alert Driving); Full Stack Developer (Angular & Java ) (capco) |
-| GCP | 62 | Data Scientist, AML Models and Analytics - Client Risk Rating (Scotiabank); Builder (Agentic Developer) (Viral Nation Inc.); Software Engineer- Cash Management Technology (Scotiabank) |
-| integration testing | 57 | HR Analyst (Quadreal); Full-Stack Software Engineer, Integrations (Cardata); Android Developer (MMIST) |
-| Jenkins | 52 | Associate Release Engineer (Veeva); Engineer - Machine Learning SW Verification (Qualcomm); Technical Support Engineer (REW.ca) |
-| Kafka | 52 | Data Engineer (Citi); Application Support Engineer (73 Strings); Software Development Engineer in Test, Non-Functional Engineering (Vancity) |
-| Snowflake | 48 | Product Support Specialist - Americas (Ashby); Business Data Scientist (NOV); Renewals Innovation Analyst, Emerging Talent (Salesforce) |
-| Spring | 47 | Software Developer (Alert Driving); Full Stack Developer (Angular & Java ) (capco); Java Developer with cloud development and deployment. (Scotiabank) |
-| Go | 46 | Software Engineer, Backend - GPTZero (Toronto) (Superhuman); Dedicated Support Engineer - Toronto (OpenAI); Cloud Platform Engineer (GitLab) |
-| Grafana | 40 | Cloud Engineer (Spareminds Consulting Services Inc.); Internal Technical Support Engineer (REW.ca); Technical Application Support Specialist (Ejov) |
-| VBA | 36 | Settlements Data Analyst (Rodan Energy Solutions Inc.); Data Analyst - Digital Marketing (LawDepot); Mutual Fund Operations Analyst (Royal Bank of Canada) |
-| Vue | 36 | Applications Analyst - Computer Systems (Metro Vancouver); Developer, Co-op (CARFAX Canada); Software Developer (Alert Driving) |
-| MySQL | 34 | Software Developer (Orion Digital); Artificial Intelligence (AI) Designer (Aplicata Technologies Inc.); Site Reliability Engineer I (kaseya) |
-| Angular | 32 | Software Engineer (GRIDEB SERVICES and RESEARCH PVT LTD); Application Support Engineer (73 Strings); Full Stack Developer (Angular & Java ) (capco) |
-| Postman | 31 | Business Systems Analyst (Co-operators); Technical Application Support Specialist (Ejov); QA Automation Engineer (12 Month Contract) (Transcontinental Inc.) |
-| Splunk | 31 | IT Operations & Support Analyst (Central1Resources); L2 SOC Analyst - Calgary (Integrity360); Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
-| Prometheus | 30 | Cloud Engineer (Spareminds Consulting Services Inc.); Platform & Infrastructure Engineer (Q-Block Computing); Cloud DevOps / Site Reliability Engineer (AWS & GCP) (Miratech) |
-| VLANs | 30 | Technical Services - Security Systems Specialists (New Age Group); IT Support & Network Analyst (Exportpackers); IT Infrastructure Engineer (Hiltonfoods) |
+| Java | 26 | Full Stack Engineer (Scotiabank); Associate Software Engineer - 2027 Start Dates (Veeva Systems); Entry Level Software Engineer AWS (Identity Digital) |
+| SAP | 26 | Workday Security Administrator (UBC); Asset Management Analyst 1 (FortisBC); Financial Analyst Corporate Accounting (Hydro One) |
+| Salesforce | 22 | Data Analyst (Archera); New Analyst Program (Clarity); Acquisition - Pricing Analyst - ON (United Services Group) |
+| Oracle | 20 | Workday Security Administrator (UBC); Analyst, Commercial Performance and Analytics (Calgary Airports); Payroll Specialist (Fa Evvx Saasfaprod1) |
+| distributed systems | 15 | Developer I / Développeur I (Insurity); Software Maintenance Engineer (Canonical); Software Design Engineer (Actalent) |
+| microservices | 14 | Full Stack Engineer (Scotiabank); Java Developer - Officer (Citi); AI Full Stack Developer (Quest Global) |
+| GCP | 13 | Data Analyst (Archera); Full Stack Engineer (Scotiabank); Research Engineer: Clinical Simulation & Agent Evals (League) |
+| integration testing | 10 | Software Engineer, Underwriting (Coalition, Inc.); Reliability Engineering (Natus Medical Incorporated); Software Developer in Test, Remote in Canada (Cisco) |
+| Snowflake | 9 | Data Analyst (Archera); Analyst, Commercial Performance and Analytics (Calgary Airports); Big Data Analyst (Caprileo tech Pvt Ltd) |
+| Ansible | 8 | DevSecOps Engineer \| Protein Metrics (Dotmatics); CloudOps Administrator (Canada) - N.A. Service Delivery Group (Canadian Bank Note Company); DevOps Engineer (Corpay) |
+| Datadog | 8 | IT Analyst - Cloud & Infrastructure Operations (Celestica); Software Engineer, Underwriting (Coalition, Inc.); Site Reliability Engineer (Clarity) |
+| unit testing | 8 | Site Reliability Engineer - DevOps (MMIST); FY27 Intern - Firmware Engineering Internship - Canada (16 months) (Qualcomm); Fully Remote Full Stack .Net Developer (With Python/Django Experience) (TEKsystems) |
+| Go | 7 | Machine Learning Engineer (Fusemachines); Risk & Fraud Analyst - Toronto (Openai); Software Design Engineer (Actalent) |
+| Grafana | 7 | IT Analyst - Cloud & Infrastructure Operations (Celestica); DevSecOps Engineer \| Protein Metrics (Dotmatics); Analyst, Information Technology (IT) (Alberta Machine Intelligence Institute) |
+| MATLAB | 7 | Power Electronics Design Engineer (Socomec); PA linearization and Modeling Developer (Ericsson); Linux Engineer (Socomec) |
+| MySQL | 7 | Full Stack Developer (Surge Learning); Software Engineer – Context Graph /AI Search (Autodesk); Web Designer (Central Painting Inc.) |
+| Vue | 7 | Test Administrator (Hccz); Aircraft Maintenance Engineer (Aerotek); Electrical Tester (Aerotek) |
+| Jenkins | 6 | DevSecOps Engineer \| Protein Metrics (Dotmatics); Engineer - Infrastructure (Xero); Full Stack Engineer (Scotiabank) |
+| Kafka | 6 | Delivery Specialist (Scotiabank); Full Stack Engineer (Scotiabank); AI/ML Engineer — Agentic AI Systems (Kaseya Careers) |
+| Prometheus | 6 | IT Analyst - Cloud & Infrastructure Operations (Celestica); DevSecOps Engineer \| Protein Metrics (Dotmatics); Analyst, Information Technology (IT) (Alberta Machine Intelligence Institute) |
+| Splunk | 6 | Full Stack Engineer (Scotiabank); Cloud Developer (Prophecy Technologies Corp); Technology, Production Support, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
+| Tableau | 6 | GIS Analyst - Ontario (Dillon Consulting Limited); Associate Analyst, Summer 2026 (Klick); Technology, Production Support, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
+| Airflow | 5 | Machine Learning Engineer (Opendoor); Data Engineer (Consor Engineers); AI & Automation Engineer, Revenue Operations (Motus) |
+| Cisco | 5 | IP Network Designer (Rogers); Software Design Engineer (Actalent); Application Specialist (Bell) |
+| Spring | 5 | Java Developer - Officer (Citi); AI Full Stack Developer (Quest Global); Full Stack Developer (Surge Learning) |
+
+## Top 25 gap terms, last 30 days (5155 jobs with a JD)
+
+| Term | Jobs | Example titles |
+|---|---:|---|
+| Java | 175 | Full Stack Engineer (Scotiabank); Associate Software Engineer - 2027 Start Dates (Veeva Systems); Entry Level Software Engineer AWS (Identity Digital) |
+| SAP | 139 | Workday Security Administrator (UBC); Asset Management Analyst 1 (FortisBC); Financial Analyst Corporate Accounting (Hydro One) |
+| Salesforce | 125 | Data Analyst (Archera); New Analyst Program (Clarity); Acquisition - Pricing Analyst - ON (United Services Group) |
+| microservices | 116 | Full Stack Engineer (Scotiabank); Java Developer - Officer (Citi); AI Full Stack Developer (Quest Global) |
+| Oracle | 113 | Workday Security Administrator (UBC); Analyst, Commercial Performance and Analytics (Calgary Airports); Payroll Specialist (Fa Evvx Saasfaprod1) |
+| distributed systems | 87 | Developer I / Développeur I (Insurity); Software Maintenance Engineer (Canonical); Software Design Engineer (Actalent) |
+| Tableau | 73 | GIS Analyst - Ontario (Dillon Consulting Limited); Associate Analyst, Summer 2026 (Klick); Technology, Production Support, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
+| GCP | 72 | Data Analyst (Archera); Full Stack Engineer (Scotiabank); Research Engineer: Clinical Simulation & Agent Evals (League) |
+| Cisco | 71 | IP Network Designer (Rogers); Software Design Engineer (Actalent); Application Specialist (Bell) |
+| integration testing | 61 | Software Engineer, Underwriting (Coalition, Inc.); Reliability Engineering (Natus Medical Incorporated); Software Developer in Test, Remote in Canada (Cisco) |
+| unit testing | 61 | Site Reliability Engineer - DevOps (MMIST); FY27 Intern - Firmware Engineering Internship - Canada (16 months) (Qualcomm); Fully Remote Full Stack .Net Developer (With Python/Django Experience) (TEKsystems) |
+| Jenkins | 54 | DevSecOps Engineer \| Protein Metrics (Dotmatics); Engineer - Infrastructure (Xero); Full Stack Engineer (Scotiabank) |
+| Kafka | 54 | Delivery Specialist (Scotiabank); Full Stack Engineer (Scotiabank); AI/ML Engineer — Agentic AI Systems (Kaseya Careers) |
+| Snowflake | 53 | Data Analyst (Archera); Analyst, Commercial Performance and Analytics (Calgary Airports); Big Data Analyst (Caprileo tech Pvt Ltd) |
+| Spring | 49 | Java Developer - Officer (Citi); AI Full Stack Developer (Quest Global); Full Stack Developer (Surge Learning) |
+| Go | 48 | Machine Learning Engineer (Fusemachines); Risk & Fraud Analyst - Toronto (Openai); Software Design Engineer (Actalent) |
+| Grafana | 43 | IT Analyst - Cloud & Infrastructure Operations (Celestica); DevSecOps Engineer \| Protein Metrics (Dotmatics); Analyst, Information Technology (IT) (Alberta Machine Intelligence Institute) |
+| MySQL | 39 | Full Stack Developer (Surge Learning); Software Engineer – Context Graph /AI Search (Autodesk); Web Designer (Central Painting Inc.) |
+| Vue | 37 | Test Administrator (Hccz); Aircraft Maintenance Engineer (Aerotek); Electrical Tester (Aerotek) |
+| Splunk | 36 | Full Stack Engineer (Scotiabank); Cloud Developer (Prophecy Technologies Corp); Technology, Production Support, Full Time Analyst, Mississauga, Canada, 2027 (Citi) |
+| VBA | 36 | Specialist, Retail Portfolio Operations (Connor, Clark & Lunn Financial Group Ltd.); Specialist, Retail Portfolio Operations (Connor, Clark & Lunn Financial Group Ltd.); Epic Business Intelligence Developer (William Osler Health System) |
+| Angular | 33 | UI Angular Developer - Citi Velocity (Citi); Full Stack Developer (Actalent); Software Engineer (GRIDEB SERVICES and RESEARCH PVT LTD) |
+| Datadog | 33 | IT Analyst - Cloud & Infrastructure Operations (Celestica); Software Engineer, Underwriting (Coalition, Inc.); Site Reliability Engineer (Clarity) |
+| Prometheus | 33 | IT Analyst - Cloud & Infrastructure Operations (Celestica); DevSecOps Engineer \| Protein Metrics (Dotmatics); Analyst, Information Technology (IT) (Alberta Machine Intelligence Institute) |
+| VLANs | 31 | CloudOps Administrator (Canada) - N.A. Service Delivery Group (Canadian Bank Note Company); Software Developer Embedded Systems I (Full Time) - Canada (Cisco); IT Support Specialist (Great Canadian Entertainment) |
