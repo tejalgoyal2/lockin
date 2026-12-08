@@ -2,126 +2,126 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (0)
+## Added this run (3)
 
-- none
+- `workday/medaviehs.wd10/medavie_external` medaviehs: 16 Canadian postings, 2 pass the title filters
+- `ashby/technitask` technitask: 6 Canadian postings, 5 pass the title filters
+- `greenhouse/airnorth` airnorth: 11 Canadian postings, 5 pass the title filters
 
-## Resting (113)
+## Resting (111)
 
 Failed 3+ reads in a row; tried again after the date shown (a working read clears it).
 
 - `workday/3m.wd1/search`: 4 failures, back on 2026-12-12 (HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)
-- `workday/abb.wd3/external_career_page`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_p)
+- `workday/abb.wd3/external_career_page`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_p)
 - `workday/abbott.wd5/abbottcareers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcaree)
-- `workday/accenture.wd103/avanadecareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/Ava)
-- `workday/ag.wd3/airbus`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/airbus/jobs)
-- `workday/agf.wd3/agf_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://agf.wd3.myworkdayjobs.com/wday/cxs/agf/AGF_Careers/jobs)
+- `workday/accenture.wd103/avanadecareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/Ava)
+- `workday/ag.wd3/airbus`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/airbus/jobs)
+- `workday/agf.wd3/agf_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://agf.wd3.myworkdayjobs.com/wday/cxs/agf/AGF_Careers/jobs)
 - `workday/agilent.wd5/agilent_careers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/agilent_c)
 - `workday/aig.wd1/aig`: 4 failures, back on 2026-12-10 (HTTPError: 429 Client Error: Too Many Requests for url: https://aig.wd1.myworkdayjobs.com/wday/cxs/aig/aig/jobs)
-- `workday/airliquidehr.wd3/airliquideexternalcareer`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr)
+- `workday/airliquidehr.wd3/airliquideexternalcareer`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr)
 - `workday/algonquincollege.wd3/careeropportunities`: 4 failures, back on 2026-12-17 (HTTPError: 429 Client Error: Too Many Requests for url: https://algonquincollege.wd3.myworkdayjobs.com/wday/cxs/algonqui)
 - `workday/allstate.wd5/allstate_careers`: 4 failures, back on 2026-12-10 (HTTPError: 429 Client Error: Too Many Requests for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstat)
-- `workday/altera.wd1/altera`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs)
-- `workday/analogdevices.wd1/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevic)
-- `workday/aritzia.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://aritzia.wd3.myworkdayjobs.com/wday/cxs/aritzia/External/)
+- `workday/altera.wd1/altera`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs)
+- `workday/analogdevices.wd1/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevic)
+- `workday/aritzia.wd3/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://aritzia.wd3.myworkdayjobs.com/wday/cxs/aritzia/External/)
 - `workday/aviva.wd1/external`: 4 failures, back on 2026-12-09 (HTTPError: 429 Client Error: Too Many Requests for url: https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs)
 - `workday/bakerhughes.wd5/bakerhughes`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/b)
-- `workday/barclays.wd3/external_career_site_barclays`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/externa)
+- `workday/barclays.wd3/external_career_site_barclays`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/externa)
 - `workday/bdo.wd3/bdo`: 5 failures, back on 2027-01-03 (HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/bdo/jobs)
-- `workday/bestbuycanada.wd3/bestbuyca_career`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://bestbuycanada.wd3.myworkdayjobs.com/wday/cxs/bestbuycana)
-- `workday/blackrock.wd1/blackrock_professional`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/Black)
-- `workday/bmo.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs)
-- `workday/bmo.wd3/privileged`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/privileged/jobs)
-- `workday/boeing.wd1/external_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/external_ca)
-- `workday/boeing.wd1/external_subsidiary`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/external_su)
-- `workday/broadcom.wd1/external_career`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/Externa)
+- `workday/bestbuycanada.wd3/bestbuyca_career`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://bestbuycanada.wd3.myworkdayjobs.com/wday/cxs/bestbuycana)
+- `workday/blackrock.wd1/blackrock_professional`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/Black)
+- `workday/bmo.wd3/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs)
+- `workday/bmo.wd3/privileged`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/privileged/jobs)
+- `workday/boeing.wd1/external_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/external_ca)
+- `workday/boeing.wd1/external_subsidiary`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/external_su)
+- `workday/broadcom.wd1/external_career`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/Externa)
 - `workday/brookfield.wd5/brookfield`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/bro)
-- `workday/cae.wd3/career`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://cae.wd3.myworkdayjobs.com/wday/cxs/cae/career/jobs)
-- `workday/canadiantirecorporation.wd3/enterprise_external_careers_site`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://canadiantirecorporation.wd3.myworkdayjobs.com/wday/cxs/c)
-- `workday/canopygrowth.wd3/canopy_growth_external_career_site`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://canopygrowth.wd3.myworkdayjobs.com/wday/cxs/canopygrowth)
-- `workday/capitalone.wd12/capital_one`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/ca)
-- `workday/cenovus.wd3/careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://cenovus.wd3.myworkdayjobs.com/wday/cxs/cenovus/careers/j)
-- `workday/cibc.wd3/campus`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs)
-- `workday/cibc.wd3/search`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs)
+- `workday/cae.wd3/career`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://cae.wd3.myworkdayjobs.com/wday/cxs/cae/career/jobs)
+- `workday/canadiantirecorporation.wd3/enterprise_external_careers_site`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://canadiantirecorporation.wd3.myworkdayjobs.com/wday/cxs/c)
+- `workday/canopygrowth.wd3/canopy_growth_external_career_site`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://canopygrowth.wd3.myworkdayjobs.com/wday/cxs/canopygrowth)
+- `workday/cenovus.wd3/careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://cenovus.wd3.myworkdayjobs.com/wday/cxs/cenovus/careers/j)
+- `workday/cibc.wd3/campus`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs)
+- `workday/cibc.wd3/search`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs)
 - `workday/ciena.wd5/careers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs)
 - `workday/cisco.wd5/cisco_careers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers)
 - `workday/citi.wd5/2`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs)
-- `workday/clio.wd3/cliocareersite`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/)
-- `workday/corpay.wd103/ext_001`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://corpay.wd103.myworkdayjobs.com/wday/cxs/corpay/ext_001/j)
+- `workday/clio.wd3/cliocareersite`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://clio.wd3.myworkdayjobs.com/wday/cxs/clio/ClioCareerSite/)
+- `workday/corpay.wd103/ext_001`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://corpay.wd103.myworkdayjobs.com/wday/cxs/corpay/ext_001/j)
 - `workday/crowdstrike.wd5/crowdstrikecareers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/c)
-- `workday/enbridge.wd3/enbridge_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/enbridg)
+- `workday/enbridge.wd3/enbridge_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/enbridg)
 - `workday/enmax.wd3/enmaxcareers`: 4 failures, back on 2026-12-09 (HTTPError: 429 Client Error: Too Many Requests for url: https://enmax.wd3.myworkdayjobs.com/wday/cxs/enmax/ENMAXCareers/)
 - `workday/equifax.wd5/external`: 4 failures, back on 2026-12-13 (HTTPError: 429 Client Error: Too Many Requests for url: https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/External/)
-- `workday/equinix.wd1/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/external/)
-- `workday/fil.wd3/fidelitycanada`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jo)
+- `workday/equinix.wd1/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/external/)
+- `workday/fil.wd3/fidelitycanada`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jo)
 - `workday/fis.wd5/searchjobs`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs)
 - `workday/fiserv.wd5/ext`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs)
-- `workday/flir.wd1/flircareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job)
-- `workday/foresters.wd3/forestersfinancialcareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/Fores)
+- `workday/flir.wd1/flircareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://flir.wd1.myworkdayjobs.com/wday/cxs/flir/flircareers/job)
+- `workday/foresters.wd3/forestersfinancialcareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/Fores)
 - `workday/generac.wd5/external`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://generac.wd5.myworkdayjobs.com/wday/cxs/generac/external/)
 - `workday/generalmotors.wd5/careers_gm`: 4 failures, back on 2026-12-12 (HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmoto)
 - `workday/gevernova.wd5/vernova_externalsite`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/verno)
-- `workday/ghr.wd1/lateral-canada`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-canada/jo)
+- `workday/ghr.wd1/lateral-canada`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-canada/jo)
 - `workday/globalhr.wd5/rec_rtx_ext_gateway`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/rec_rtx)
-- `workday/hitachi.wd1/hitachi`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/j)
+- `workday/hitachi.wd1/hitachi`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/j)
 - `workday/homedepot.wd5/careerdepotcanada`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/Caree)
 - `workday/hp.wd5/externalcareersite`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/)
 - `workday/hp.wd5/exteu-ac-careersite`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/exteu-ac-careersite)
-- `workday/ia.wd3/professional`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs)
-- `workday/intactfc.wd3/intactfc`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactf)
-- `workday/intel.wd1/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs)
-- `workday/interac.wd3/interac`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/Interac/j)
-- `workday/jci.wd5/jci`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://jci.wd5.myworkdayjobs.com/wday/cxs/jci/jci/jobs)
-- `workday/jll.wd1/jllcareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs)
-- `workday/kiongroup.wd3/kion_scs`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongroup/kion_)
-- `workday/kiongroup.wd3/kiongroup`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongroup/kiong)
+- `workday/ia.wd3/professional`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs)
+- `workday/intactfc.wd3/intactfc`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactf)
+- `workday/intel.wd1/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs)
+- `workday/interac.wd3/interac`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/Interac/j)
+- `workday/jci.wd5/jci`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://jci.wd5.myworkdayjobs.com/wday/cxs/jci/jci/jobs)
+- `workday/jll.wd1/jllcareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs)
+- `workday/kiongroup.wd3/kion_scs`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongroup/kion_)
+- `workday/kiongroup.wd3/kiongroup`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongroup/kiong)
 - `workday/kyndryl.wd5/kyndrylearlycareers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylEa)
 - `workday/kyndryl.wd5/kyndrylprofessionalcareers`: 4 failures, back on 2026-12-19 (HTTPError: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylPr)
-- `workday/ledcor.wd3/ledcor_external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://ledcor.wd3.myworkdayjobs.com/wday/cxs/ledcor/ledcor_exte)
-- `workday/lifeworks.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://lifeworks.wd3.myworkdayjobs.com/wday/cxs/lifeworks/Exter)
-- `workday/manulife.wd3/mfcjh_adminjobs`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/mfcjh_a)
-- `workday/manulife.wd3/mfcjh_jobs`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_J)
-- `workday/mars.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://mars.wd3.myworkdayjobs.com/wday/cxs/mars/external/jobs)
-- `workday/mastercard.wd1/corporatecareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Cor)
-- `workday/mckesson.wd3/external_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/externa)
+- `workday/ledcor.wd3/ledcor_external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://ledcor.wd3.myworkdayjobs.com/wday/cxs/ledcor/ledcor_exte)
+- `workday/lifeworks.wd3/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://lifeworks.wd3.myworkdayjobs.com/wday/cxs/lifeworks/Exter)
+- `workday/manulife.wd3/mfcjh_adminjobs`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/mfcjh_a)
+- `workday/manulife.wd3/mfcjh_jobs`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_J)
+- `workday/mars.wd3/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://mars.wd3.myworkdayjobs.com/wday/cxs/mars/external/jobs)
+- `workday/mastercard.wd1/corporatecareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Cor)
+- `workday/mckesson.wd3/external_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/externa)
 - `workday/mitel.wd3/mitelcareers`: 4 failures, back on 2026-12-09 (HTTPError: 429 Client Error: Too Many Requests for url: https://mitel.wd3.myworkdayjobs.com/wday/cxs/mitel/mitelcareers/)
-- `workday/moneris.wd3/moneris`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/j)
-- `workday/myview.wd3/paradox_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://myview.wd3.myworkdayjobs.com/wday/cxs/myview/paradox_car)
+- `workday/moneris.wd3/moneris`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/j)
+- `workday/myview.wd3/paradox_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://myview.wd3.myworkdayjobs.com/wday/cxs/myview/paradox_car)
 - `workday/nvidia.wd5/nvidiaexternalcareersite`: 5 failures, back on 2027-01-01 (HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExter)
 - `workday/paloaltonetworks.wd5/panwexternalcareers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloalto)
-- `workday/paypal.wd1/jobs`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs)
-- `workday/petronascanada.wd3/petronascanada`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://petronascanada.wd3.myworkdayjobs.com/wday/cxs/petronasca)
-- `workday/procore.wd12/procore_external_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://procore.wd12.myworkdayjobs.com/wday/cxs/procore/Procore_)
-- `workday/pwc.wd3/nonpublic_postings`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/nonpublic_posting)
-- `workday/rbc.wd3/rbcglobal1`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCGLOBAL1/jobs)
+- `workday/paypal.wd1/jobs`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs)
+- `workday/petronascanada.wd3/petronascanada`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://petronascanada.wd3.myworkdayjobs.com/wday/cxs/petronasca)
+- `workday/pwc.wd3/nonpublic_postings`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/nonpublic_posting)
+- `workday/rbc.wd3/rbcglobal1`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCGLOBAL1/jobs)
 - `workday/redhat.wd5/jobs`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/Jobs/jobs)
-- `workday/roche.wd3/roche-ext`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/job)
-- `workday/rockwellautomation.wd1/external_rockwell_automation`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwe)
-- `workday/rogersbh.wd1/rbhcareer`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://rogersbh.wd1.myworkdayjobs.com/wday/cxs/rogersbh/RBHCare)
-- `workday/sanofi.wd3/sanoficareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/sanoficaree)
-- `workday/saputo.wd5/saputo_external_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://saputo.wd5.myworkdayjobs.com/wday/cxs/saputo/saputo_exte)
-- `workday/semtech.wd1/semtechcareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCa)
-- `workday/slihrms.wd3/careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/careers/j)
+- `workday/roche.wd3/roche-ext`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/job)
+- `workday/rockwellautomation.wd1/external_rockwell_automation`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwe)
+- `workday/rogersbh.wd1/rbhcareer`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://rogersbh.wd1.myworkdayjobs.com/wday/cxs/rogersbh/RBHCare)
+- `workday/sanofi.wd3/sanoficareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/sanoficaree)
+- `workday/saputo.wd5/saputo_external_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://saputo.wd5.myworkdayjobs.com/wday/cxs/saputo/saputo_exte)
+- `workday/semtech.wd1/semtechcareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCa)
+- `workday/slihrms.wd3/careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/careers/j)
 - `workday/soti.wd3/soti-next-gen`: 4 failures, back on 2026-12-09 (HTTPError: 429 Client Error: Too Many Requests for url: https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/soti-next-gen/j)
 - `workday/spgi.wd5/spgi_careers`: 3 failures, back on 2026-12-12 (HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jo)
-- `workday/sunlife.wd3/campus`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/campus/jo)
-- `workday/sunlife.wd3/experienced-jobs`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienc)
-- `workday/synechron.wd1/synechroncareers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/synec)
-- `workday/tcenergy.wd3/career_site_tc`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_)
-- `workday/td.wd3/td_bank_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job)
-- `workday/thales.wd3/careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/job)
+- `workday/sunlife.wd3/campus`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/campus/jo)
+- `workday/sunlife.wd3/experienced-jobs`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienc)
+- `workday/synechron.wd1/synechroncareers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/synec)
+- `workday/tcenergy.wd3/career_site_tc`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_)
+- `workday/td.wd3/td_bank_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/job)
+- `workday/thales.wd3/careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/job)
 - `workday/thermofisher.wd5/thermofishercareers`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher)
 - `workday/thomsonreuters.wd5/external_career_site`: 4 failures, back on 2026-12-10 (HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreu)
-- `workday/tilray.wd3/tilray`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://tilray.wd3.myworkdayjobs.com/wday/cxs/tilray/Tilray/jobs)
-- `workday/tmx.wd3/tmx_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs)
+- `workday/tilray.wd3/tilray`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://tilray.wd3.myworkdayjobs.com/wday/cxs/tilray/Tilray/jobs)
+- `workday/tmx.wd3/tmx_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs)
 - `workday/transunion.wd5/transunion`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/Tra)
 - `workday/trimble.wd1/trimblecareers`: 4 failures, back on 2026-12-10 (HTTPError: 429 Client Error: Too Many Requests for url: https://trimble.wd1.myworkdayjobs.com/wday/cxs/trimble/TrimbleCa)
-- `workday/uwaterloo.wd3/uw_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://uwaterloo.wd3.myworkdayjobs.com/wday/cxs/uwaterloo/uw_ca)
-- `workday/uwaterloo.wd3/uw_careers_tis`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://uwaterloo.wd3.myworkdayjobs.com/wday/cxs/uwaterloo/uw_ca)
-- `workday/vaderstad.wd3/external_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://vaderstad.wd3.myworkdayjobs.com/wday/cxs/vaderstad/exter)
+- `workday/uwaterloo.wd3/uw_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://uwaterloo.wd3.myworkdayjobs.com/wday/cxs/uwaterloo/uw_ca)
+- `workday/uwaterloo.wd3/uw_careers_tis`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://uwaterloo.wd3.myworkdayjobs.com/wday/cxs/uwaterloo/uw_ca)
+- `workday/vaderstad.wd3/external_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://vaderstad.wd3.myworkdayjobs.com/wday/cxs/vaderstad/exter)
 - `workday/workday.wd5/workday`: 5 failures, back on 2027-01-02 (HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/j)
-- `workday/zebra.wd501/zebra_careers`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/Zebra_caree)
-- `workday/zeissgroup.wd3/external`: 4 failures, back on 2026-12-08 (HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/ext)
+- `workday/zebra.wd501/zebra_careers`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/Zebra_caree)
+- `workday/zeissgroup.wd3/external`: 5 failures, back on 2027-01-05 (HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/ext)
 - `workday/zoom.wd5/zoom`: 4 failures, back on 2026-12-13 (HTTPError: 429 Client Error: Too Many Requests for url: https://zoom.wd5.myworkdayjobs.com/wday/cxs/zoom/Zoom/jobs)
 
 ## Candidates not added (223)
@@ -167,7 +167,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/autostore.wd3/autostore` autostore: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://autostore.wd3.myworkdayjobs.com/wday/cxs/autostore/autos
 - `workday/awg.wd3/broadbean_external` awg: dead after 3 probes
 - `workday/axalta.wd1/axalta` axalta: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://axalta.wd1.myworkdayjobs.com/wday/cxs/axalta/axalta/jobs
-- `workday/axiscapital.wd1/axiscareers` axiscapital: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://axiscapital.wd1.myworkdayjobs.com/wday/cxs/axiscapital/a
+- `workday/axiscapital.wd1/axiscareers` axiscapital: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://axiscapital.wd1.myworkdayjobs.com/wday/cxs/axiscapital/a
 - `workday/bah.wd1/bah_jobs` bah: dead after 3 probes
 - `workday/barr.wd1/barrcareers` barr: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://barr.wd1.myworkdayjobs.com/wday/cxs/barr/barrcareers/job
 - `workday/bb.wd3/blackberry` bb: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://bb.wd3.myworkdayjobs.com/wday/cxs/bb/blackberry/jobs
@@ -177,7 +177,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/caci.wd1/external` caci: dead after 3 probes HTTPError: 502 Server Error: Bad Gateway for url: https://caci.wd1.myworkdayjobs.com/wday/cxs/caci/external/jobs
 - `workday/cambiahealth.wd504/external` cambiahealth: dead after 3 probes
 - `workday/cambridgeassociates.wd5/cambridge_associates` cambridgeassociates: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cambridgeassociates.wd5.myworkdayjobs.com/wday/cxs/cambr
-- `workday/candescent.wd501/hiring` candescent: empty after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://candescent.wd501.myworkdayjobs.com/wday/cxs/candescent/h
+- `workday/candescent.wd501/hiring` candescent: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://candescent.wd501.myworkdayjobs.com/wday/cxs/candescent/h
 - `workday/capgroup.wd1/capitalgroupcareers` capgroup: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capital
 - `workday/cat.wd5/caterpillarcareers` cat: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/caterpillarcareer
 - `workday/cbrands.wd5/cbi_external_careers` cbrands: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://cbrands.wd5.myworkdayjobs.com/wday/cxs/cbrands/cbi_exter
@@ -221,8 +221,8 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/faithtechnologies.wd1/fti` faithtechnologies: dead after 3 probes HTTPError: 521 Server Error: <none> for url: https://faithtechnologies.wd1.myworkdayjobs.com/wday/cxs/faithtechnologies/
 - `workday/fca.wd3/fca_careers` fca: dead after 3 probes
 - `workday/firstam.wd1/firstamericancareers` firstam: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://firstam.wd1.myworkdayjobs.com/wday/cxs/firstam/firstamer
-- `workday/firstcentral.wd3/external` firstcentral: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://firstcentral.wd3.myworkdayjobs.com/wday/cxs/firstcentral
-- `workday/firstquality.wd5/firstquality` firstquality: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://firstquality.wd5.myworkdayjobs.com/wday/cxs/firstquality
+- `workday/firstcentral.wd3/external` firstcentral: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://firstcentral.wd3.myworkdayjobs.com/wday/cxs/firstcentral
+- `workday/firstquality.wd5/firstquality` firstquality: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://firstquality.wd5.myworkdayjobs.com/wday/cxs/firstquality
 - `workday/flcancer.wd1/flcancer_careers` flcancer: dead after 3 probes
 - `workday/flowserve.wd1/applied` flowserve: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://flowserve.wd1.myworkdayjobs.com/wday/cxs/flowserve/appli
 - `workday/flsmidth.wd3/fls_global` flsmidth: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/fls_glo
@@ -252,7 +252,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/hpe.wd5/wfmathpe` hpe: dead after 3 probes
 - `workday/huntington.wd12/hnbcareers` huntington: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://huntington.wd12.myworkdayjobs.com/wday/cxs/huntington/hn
 - `workday/hypertherm.wd503/hypertherm-careers` hypertherm: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://hypertherm.wd503.myworkdayjobs.com/wday/cxs/hypertherm/h
-- `workday/iko.wd3/iko_careers` iko: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://iko.wd3.myworkdayjobs.com/wday/cxs/iko/iko_careers/jobs
+- `workday/iko.wd3/iko_careers` iko: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://iko.wd3.myworkdayjobs.com/wday/cxs/iko/iko_careers/jobs
 - `workday/infios.wd502/infios` infios: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://infios.wd502.myworkdayjobs.com/wday/cxs/infios/infios/jo
 - `workday/ingrammicro.wd5/ingrammicro` ingrammicro: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/i
 - `workday/insperity.wd12/nsp` insperity: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://insperity.wd12.myworkdayjobs.com/wday/cxs/insperity/nsp/
@@ -273,10 +273,10 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/maxar.wd1/vantor` maxar: dead after 3 probes
 - `workday/mbda.wd3/mbda-uk` mbda: dead after 3 probes
 - `workday/mechanicsbank.wd5/mechanicsbank` mechanicsbank: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://mechanicsbank.wd5.myworkdayjobs.com/wday/cxs/mechanicsba
-- `workday/medaviehs.wd10/medavie_external` medaviehs: empty after 1 probes
 - `workday/micron.wd1/external` micron: dead after 3 probes
 - `workday/minnstate.wd115/minnesota_state_careers` minnstate: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://minnstate.wd115.myworkdayjobs.com/wday/cxs/minnstate/min
 - `workday/monolithicpower.wd12/mps_careers` monolithicpower: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://monolithicpower.wd12.myworkdayjobs.com/wday/cxs/monolith
+- `workday/montefiore.wd12/slch` montefiore: empty after 1 probes
 - `workday/morganlewis.wd5/morganlewis` morganlewis: dead after 3 probes
 - `workday/mpc.wd1/mpccareers` mpc: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://mpc.wd1.myworkdayjobs.com/wday/cxs/mpc/mpccareers/jobs
 - `workday/msd.wd5/searchjobs` msd: dead after 3 probes
@@ -287,7 +287,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/myview.wd3/holt_renfrew_external_career_site` myview: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://myview.wd3.myworkdayjobs.com/wday/cxs/myview/holt_renfre
 - `workday/nasdaq.wd1/global_external_site` nasdaq: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/global_exte
 - `workday/nbtbancorp.wd12/nbt-b` nbtbancorp: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://nbtbancorp.wd12.myworkdayjobs.com/wday/cxs/nbtbancorp/nb
-- `workday/ngc.wd1/northrop_grumman_external_site` ngc: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/northrop_grumman_
+- `workday/ngc.wd1/northrop_grumman_external_site` ngc: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/northrop_grumman_
 - `workday/nrel.wd5/nlr` nrel: dead after 3 probes
 - `workday/nttlimited.wd3/ntt_careers` nttlimited: dead after 3 probes
 - `workday/nztagovtnz.wd3/nztagovtnz` nztagovtnz: dead after 3 probes
@@ -320,7 +320,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/simmonsbank.wd5/simmonscareers` simmonsbank: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://simmonsbank.wd5.myworkdayjobs.com/wday/cxs/simmonsbank/s
 - `workday/slrconsulting.wd103/slrcareers` slrconsulting: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://slrconsulting.wd103.myworkdayjobs.com/wday/cxs/slrconsul
 - `workday/snapchat.wd1/snap` snapchat: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jo
-- `workday/snapchat.wd1/sourced` snapchat: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced
+- `workday/snapchat.wd1/sourced` snapchat: error after 2 probes HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced
 - `workday/solvenergy.wd1/solv_external_career` solvenergy: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://solvenergy.wd1.myworkdayjobs.com/wday/cxs/solvenergy/sol
 - `workday/soti.wd3/careers` soti: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/careers/jobs
 - `workday/sovereignnetworkgroup.wd103/sngexternal` sovereignnetworkgroup: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://sovereignnetworkgroup.wd103.myworkdayjobs.com/wday/cxs/s
@@ -332,7 +332,7 @@ A board is given up after 3 probes that find nothing to add.
 - `workday/suse.wd3/jobsatsuse` suse: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://suse.wd3.myworkdayjobs.com/wday/cxs/suse/jobsatsuse/jobs
 - `workday/swinerton.wd1/swinerton_external_career` swinerton: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://swinerton.wd1.myworkdayjobs.com/wday/cxs/swinerton/swine
 - `workday/swisscom.wd103/swisscomexternalcareers` swisscom: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://swisscom.wd103.myworkdayjobs.com/wday/cxs/swisscom/swiss
-- `workday/syneoshealth.wd12/syneos_health_external_site` syneoshealth: empty after 1 probes
+- `workday/syneoshealth.wd12/syneos_health_external_site` syneoshealth: empty after 2 probes
 - `workday/tempurpedic.wd108/tempur-sealy-careers` tempurpedic: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://tempurpedic.wd108.myworkdayjobs.com/wday/cxs/tempurpedic
 - `workday/terminix.wd1/steritech` terminix: dead after 3 probes
 - `workday/thehartford.wd5/careers_external` thehartford: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://thehartford.wd5.myworkdayjobs.com/wday/cxs/thehartford/c

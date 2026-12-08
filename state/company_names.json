@@ -303,6 +303,10 @@
   "name": "seoplus+",
   "checked": "2026-11-18"
  },
+ "BambooHR:signal1": {
+  "name": "Signal 1",
+  "checked": "2026-12-08"
+ },
  "BambooHR:solace": {
   "name": "Solace",
   "checked": "2026-11-12"

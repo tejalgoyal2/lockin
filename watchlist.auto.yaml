@@ -102,3 +102,6 @@ boards:
   - {ats: smartrecruiters, slug: Klick1, name: "Klick"}        # 59 Canadian postings when found, 2026-12-05
   - {ats: workday, slug: copart.wd12/copart, name: "copart"}        # 5 Canadian postings when found, 2026-12-05
   - {ats: greenhouse, slug: adyen, name: "adyen"}        # 4 Canadian postings when found, 2026-12-06
+  - {ats: workday, slug: medaviehs.wd10/medavie_external, name: "medaviehs"}        # 16 Canadian postings when found, 2026-12-08
+  - {ats: ashby, slug: technitask, name: "technitask"}        # 6 Canadian postings when found, 2026-12-08
+  - {ats: greenhouse, slug: airnorth, name: "airnorth"}        # 11 Canadian postings when found, 2026-12-08
