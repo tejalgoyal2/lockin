@@ -171,6 +171,15 @@
    "seen": 2,
    "status": "empty"
   },
+  "greenhouse/range": {
+   "canadian": 15,
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "name": "range",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "greenhouse/sonypicturesimageworks": {
    "canadian": 32,
    "first": "2026-11-18",
@@ -332,6 +341,15 @@
    "probes": 3,
    "seen": 2,
    "status": "dead"
+  },
+  "lever/pointclickcare": {
+   "canadian": 49,
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "name": "pointclickcare",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
   },
   "lever/servicerocket": {
    "canadian": 0,
@@ -748,11 +766,11 @@
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://axiscapital.wd1.myworkdayjobs.com/wday/cxs/axiscapital/a",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "axiscapital",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/bah.wd1/bah_jobs": {
    "canadian": 0,
@@ -1445,21 +1463,21 @@
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://firstcentral.wd3.myworkdayjobs.com/wday/cxs/firstcentral",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "firstcentral",
-   "probes": 2,
+   "probes": 3,
    "seen": 6,
-   "status": "error"
+   "status": "dead"
   },
   "workday/firstquality.wd5/firstquality": {
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://firstquality.wd5.myworkdayjobs.com/wday/cxs/firstquality",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "firstquality",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "error"
+   "status": "dead"
   },
   "workday/flcancer.wd1/flcancer_careers": {
    "canadian": 0,
@@ -1813,11 +1831,11 @@
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iko.wd3.myworkdayjobs.com/wday/cxs/iko/iko_careers/jobs",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "iko",
-   "probes": 2,
+   "probes": 3,
    "seen": 5,
-   "status": "error"
+   "status": "dead"
   },
   "workday/infios.wd502/infios": {
    "canadian": 0,
@@ -2145,9 +2163,9 @@
   "workday/montefiore.wd12/slch": {
    "canadian": 0,
    "first": "2026-12-08",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "montefiore",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "empty"
   },
@@ -2279,11 +2297,11 @@
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/northrop_grumman_",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "ngc",
-   "probes": 2,
+   "probes": 3,
    "seen": 3,
-   "status": "error"
+   "status": "dead"
   },
   "workday/nrel.wd5/nlr": {
    "canadian": 0,
@@ -2607,12 +2625,21 @@
    "seen": 2,
    "status": "dead"
   },
+  "workday/seamar.wd12/sea_mar": {
+   "canadian": 113,
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "name": "seamar",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "workday/sehinc.wd12/seh": {
    "canadian": 0,
    "first": "2026-12-07",
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "name": "sehinc",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "empty"
   },
@@ -2678,11 +2705,11 @@
    "canadian": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced",
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "snapchat",
-   "probes": 2,
+   "probes": 3,
    "seen": 4,
-   "status": "error"
+   "status": "dead"
   },
   "workday/solvenergy.wd1/solv_external_career": {
    "canadian": 0,
@@ -2841,11 +2868,11 @@
   "workday/syneoshealth.wd12/syneos_health_external_site": {
    "canadian": 0,
    "first": "2026-12-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "name": "syneoshealth",
-   "probes": 2,
+   "probes": 3,
    "seen": 3,
-   "status": "empty"
+   "status": "dead"
   },
   "workday/tempurpedic.wd108/tempur-sealy-careers": {
    "canadian": 0,
@@ -3072,7 +3099,7 @@
  "health": {
   "successfactors/careers.celestica.com": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/3m.wd1/search": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
@@ -3164,11 +3191,8 @@
    "next_try": "2027-01-05"
   },
   "workday/aviva.wd1/external": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/External/jobs",
-   "fails": 4,
-   "last_fail": "2026-11-25",
-   "last_ok": "2026-11-17",
-   "next_try": "2026-12-09"
+   "fails": 0,
+   "last_ok": "2026-12-09"
   },
   "workday/bakerhughes.wd5/bakerhughes": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/b",
@@ -3203,7 +3227,7 @@
   },
   "workday/blgllp.wd10/blg-external": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/bmo.wd3/external": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs",
@@ -3264,11 +3288,11 @@
   },
   "workday/capitalone.wd12/capital_one": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/capitalpower.wd10/external": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/cenovus.wd3/careers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cenovus.wd3.myworkdayjobs.com/wday/cxs/cenovus/careers/j",
@@ -3320,7 +3344,7 @@
   },
   "workday/cppib.wd10/cppinvestments": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/crowdstrike.wd5/crowdstrikecareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/c",
@@ -3336,10 +3360,10 @@
   },
   "workday/enmax.wd3/enmaxcareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://enmax.wd3.myworkdayjobs.com/wday/cxs/enmax/ENMAXCareers/",
-   "fails": 4,
-   "last_fail": "2026-11-25",
+   "fails": 5,
+   "last_fail": "2026-12-09",
    "last_ok": "2026-11-17",
-   "next_try": "2026-12-09"
+   "next_try": "2027-01-06"
   },
   "workday/equifax.wd5/external": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/External/",
@@ -3483,7 +3507,7 @@
   },
   "workday/keyera.wd10/keyera_careers": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/kiongroup.wd3/kion_scs": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongroup/kion_",
@@ -3535,10 +3559,8 @@
    "next_try": "2027-01-05"
   },
   "workday/marmon.wd501/marmon_careers": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://marmon.wd501.myworkdayjobs.com/wday/cxs/marmon/marmon_ca",
-   "fails": 1,
-   "last_fail": "2026-12-08",
-   "last_ok": "2026-12-07"
+   "fails": 0,
+   "last_ok": "2026-12-09"
   },
   "workday/mars.wd3/external": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mars.wd3.myworkdayjobs.com/wday/cxs/mars/external/jobs",
@@ -3561,10 +3583,10 @@
   },
   "workday/mitel.wd3/mitelcareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mitel.wd3.myworkdayjobs.com/wday/cxs/mitel/mitelcareers/",
-   "fails": 4,
-   "last_fail": "2026-11-25",
+   "fails": 5,
+   "last_fail": "2026-12-09",
    "last_ok": "2026-11-17",
-   "next_try": "2026-12-09"
+   "next_try": "2027-01-06"
   },
   "workday/moneris.wd3/moneris": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/j",
@@ -3580,7 +3602,7 @@
   },
   "workday/navcanada.wd10/nav_careers": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/nvidia.wd5/nvidiaexternalcareersite": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExter",
@@ -3590,7 +3612,7 @@
   },
   "workday/openlane.wd115/openlane_careers": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/paloaltonetworks.wd5/panwexternalcareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloalto",
@@ -3613,7 +3635,7 @@
   },
   "workday/procore.wd12/procore_external_careers": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/pwc.wd3/nonpublic_postings": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/nonpublic_posting",
@@ -3655,7 +3677,7 @@
   },
   "workday/salesforce.wd12/external_career_site": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/sanofi.wd3/sanoficareers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/sanoficaree",
@@ -3684,10 +3706,10 @@
   },
   "workday/soti.wd3/soti-next-gen": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/soti-next-gen/j",
-   "fails": 4,
-   "last_fail": "2026-11-25",
+   "fails": 5,
+   "last_fail": "2026-12-09",
    "last_ok": "2026-11-17",
-   "next_try": "2026-12-09"
+   "next_try": "2027-01-06"
   },
   "workday/spgi.wd5/spgi_careers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/spgi_careers/jo",
@@ -3760,7 +3782,7 @@
   },
   "workday/toyota.wd503/toyota_ca": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/transunion.wd5/transunion": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/Tra",
@@ -3777,11 +3799,11 @@
   },
   "workday/ubc.wd10/ubcfacultyjobs": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/ubc.wd10/ubcstaffjobs": {
    "fails": 0,
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "workday/uwaterloo.wd3/uw_careers": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://uwaterloo.wd3.myworkdayjobs.com/wday/cxs/uwaterloo/uw_ca",

@@ -317,7 +317,7 @@
  },
  "BambooHR:tantalussystems": {
   "name": "Tantalus",
-  "checked": "2026-11-04"
+  "checked": "2026-12-09"
  },
  "BambooHR:teldio": {
   "name": "Teldio",
@@ -586,6 +586,10 @@
  "Workday:fugro.wd3.myworkdayjobs.com/careers": {
   "name": "Fugro",
   "checked": "2026-11-14"
+ },
+ "Workday:geisinger.wd5.myworkdayjobs.com/geisingerexternal": {
+  "name": "",
+  "checked": "2026-12-09"
  },
  "Workday:genesys.wd1.myworkdayjobs.com/genesys": {
   "name": "Genesys",

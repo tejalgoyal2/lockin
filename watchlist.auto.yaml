@@ -105,3 +105,6 @@ boards:
   - {ats: workday, slug: medaviehs.wd10/medavie_external, name: "medaviehs"}        # 16 Canadian postings when found, 2026-12-08
   - {ats: ashby, slug: technitask, name: "technitask"}        # 6 Canadian postings when found, 2026-12-08
   - {ats: greenhouse, slug: airnorth, name: "airnorth"}        # 11 Canadian postings when found, 2026-12-08
+  - {ats: lever, slug: pointclickcare, name: "pointclickcare"}        # 49 Canadian postings when found, 2026-12-09
+  - {ats: greenhouse, slug: range, name: "range"}        # 15 Canadian postings when found, 2026-12-09
+  - {ats: workday, slug: seamar.wd12/sea_mar, name: "seamar"}        # 113 Canadian postings when found, 2026-12-09
