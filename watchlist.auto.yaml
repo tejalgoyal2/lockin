@@ -110,3 +110,4 @@ boards:
   - {ats: workday, slug: seamar.wd12/sea_mar, name: "seamar"}        # 113 Canadian postings when found, 2026-12-09
   - {ats: greenhouse, slug: tailscale, name: "tailscale"}        # 40 Canadian postings when found, 2026-12-11
   - {ats: greenhouse, slug: guidepoint, name: "guidepoint"}        # 8 Canadian postings when found, 2026-12-11
+  - {ats: workday, slug: bdx.wd1/external_career_site_canada, name: "bdx"}        # 10 Canadian postings when found, 2026-12-12
