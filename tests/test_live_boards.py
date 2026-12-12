@@ -194,3 +194,14 @@ def test_one_workday_requisition_under_three_site_names_is_one_pending_job():
                 url=base.format("experienced", "").replace("129490", "999999"), source="Workday", first_seen=NOW,
                 sources={"Workday"}, location_pending=True)
     assert len(dedupe([jobs[0], other])[0]) == 2             # a different requisition is a different job
+
+
+def test_the_workday_sweep_stops_at_its_time_budget_and_hands_back_the_rest(monkeypatch):
+    clock = iter(range(0, 10_000, 50))                   # each look at the clock is 50 s later
+    monkeypatch.setattr(wl.time, "monotonic", lambda: next(clock))
+    monkeypatch.setattr(wl, "fetch_board", lambda b, *a, **k: [{"title": b.slug}])
+    days = [Board("workday", f"t{i}.wd1/site", f"T{i}") for i in range(6)]
+    skipped = []
+    records, failed = wl.fetch_all(days + [Board("lever", "acme")], object(), workday_seconds=120, skipped=skipped)
+    assert not failed and {r["title"] for r in records} >= {"acme", "t0.wd1/site"}
+    assert skipped and all(b.ats == "workday" for b in skipped) and len(records) + len(skipped) == 7

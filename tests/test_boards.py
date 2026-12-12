@@ -74,10 +74,11 @@ def test_a_board_is_retried_three_times_then_rests_a_week_then_two_and_works_aga
     assert store.due(b, TODAY + timedelta(days=23)) and store.dormant(TODAY + timedelta(days=24)) == []
 
 
-def test_a_board_that_always_works_leaves_no_trace(tmp_path):
+def test_a_board_that_works_records_only_when_it_was_read(tmp_path):
     store = boards.BoardStore(tmp_path / "b.json")
     store.record_read(Board("lever", "fine"), "", TODAY)
-    assert store.health == {}
+    assert store.health == {"lever/fine": {"fails": 0, "last_ok": TODAY.isoformat()}}
+    assert store.last_read(Board("lever", "fine")) == TODAY.isoformat() and store.last_read(Board("lever", "new")) == ""
 
 
 def test_the_backoff_stops_at_four_weeks():

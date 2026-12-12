@@ -98,8 +98,7 @@ class BoardStore:
         """Called once per board per run: `error` is "" when it was read."""
         k = key(board)
         if not error:
-            if k in self.health:
-                self.health[k] = {"fails": 0, "last_ok": today.isoformat()}
+            self.health[k] = {"fails": 0, "last_ok": today.isoformat()}
             return
         if "429" in error:              # rate-limited: our pace, not the board. Retried next run, never rested
             return
@@ -109,6 +108,10 @@ class BoardStore:
         if h["fails"] >= MAX_FAILS:
             days = min(MAX_BACKOFF_DAYS, 7 * 2 ** (h["fails"] - MAX_FAILS))
             h["next_try"] = (today + timedelta(days=days)).isoformat()
+
+    def last_read(self, board: Board) -> str:
+        """The date the board was last read ("" when never): the Workday sweep reads the longest-unread first."""
+        return (self.health.get(key(board)) or {}).get("last_ok", "")
 
     def dormant(self, today: date) -> list[tuple[str, dict]]:
         return sorted((k, h) for k, h in self.health.items()

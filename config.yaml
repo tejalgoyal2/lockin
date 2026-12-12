@@ -59,6 +59,8 @@ sources:
     path: watchlist.yaml
     extra_paths: [watchlist.auto.yaml]   # boards the scanner found by itself (read after watchlist.yaml, which wins on a repeat)
     workers: 6             # boards fetched at once; the client still paces requests per host
+    workday_minutes: 25    # time budget for the Workday boards (one shared lane, one request a second): the longest-unread
+                           # go first and the rest are read first on the next run, so every board comes round within a day
     auto:                  # board discovery (scanner/boards.py): Canadian postings link to their employer's board; the busiest
       enabled: true        # boards not on the watchlist are read once and, if they list Canadian jobs, added to the first extra path
       per_run: 12          # boards read per run

@@ -68,11 +68,18 @@ def collect(cfg, args, filters, now, since, store=None):
             boards = [b for b in boards if b not in resting]
             print(f"Watchlist: {len(resting)} boards resting after {boards_mod.MAX_FAILS} failed reads in a row "
                   f"(retried later; see reports/boards.md)")
+        if store:                       # the Workday sweep has a time budget: the boards read longest ago go first
+            boards.sort(key=lambda b: (b.ats == "workday" and store.last_read(b)) or "")
+        skipped: list = []
         records, failed = watchlist.fetch_all(
-            boards, client_from_config(cfg["jd"]),
+            boards, client_from_config(cfg["jd"]), workday_seconds=60 * wl.get("workday_minutes", 25), skipped=skipped,
             workers=wl.get("workers", 6), now=now, seed_ashby=ats.seed_ashby_board,
             want=lambda t, where: (bool(filters.title_tier(t)) and filters.title_not_excluded(t)
                                    and (not where or filters.location_status(where)[0] != "not_canada")))
+        if skipped:
+            print(f"Watchlist: Workday time budget spent; {len(skipped)} boards left for the next run (read first then)")
+            left = {boards_mod.key(b) for b in skipped}
+            boards = [b for b in boards if boards_mod.key(b) not in left]
         if store:
             failed_by = {boards_mod.key(b): err for b, err in failed}
             for b in boards:
