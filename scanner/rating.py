@@ -19,7 +19,8 @@ Score = role + skills + level, cut down by what makes an application unlikely to
   employer 1 a notable employer (config employers.notable: big tech, well-funded product companies)
 
   5 points -> 5, 4 -> 4, 3 -> 3, 2 -> 2, fewer -> 1. Then the caps: a posting that asks for 2 years is at most a 2,
-  one with no readable description at most a 2 (nothing confirms the fit), a talent pool at most a 2, and one that
+  one with no readable description at most a 2 (nothing confirms the fit; a 4 when the title is a core role that says
+  it is entry level, "Software Developer I"), a talent pool at most a 2, and one that
   requires a P.Eng licence is a 1. An intern / co-op role is at most a 3 unless it says graduates may apply.
 """
 from scanner.models import Job
@@ -34,6 +35,7 @@ PENG = "needs P.Eng"
 POOL = "talent pool"             # evergreen posting, no current opening
 NO_JD = "no description"         # the posting could not be read
 THIN = "thin description"        # read, but it names almost no tech: the fit cannot be measured
+ENTRY_TITLE = "entry-level title"  # the title itself says new grad / junior / associate / "I"
 
 ROLE_POINTS = {"core": 2, "adjacent": 1, "generic": 0}
 STRONG_FIT, STRONG_SKILLS = 0.60, 4
@@ -70,7 +72,11 @@ def score(job: Job) -> int:
     value = max(1, min(5, role + skills + (1 if job.exp == 1 else 0) + (1 if job.notable else 0)))
     if PENG in job.notes:
         return 1
-    if job.exp == 3 or NO_JD in job.notes or POOL in job.notes:
+    if NO_JD in job.notes:
+        # Nothing confirms the fit. A core role whose title says who it is for ("Software Developer I", "Data Engineer,
+        # New Grad") is still clear evidence on its own; anything vaguer is a long shot.
+        value = min(value, 4 if job.role == "core" and ENTRY_TITLE in job.notes else 2)
+    if job.exp == 3 or POOL in job.notes:
         value = min(value, 2)
     if INTERN in job.notes and GRADS_OK not in job.notes:
         value = min(value, 3)          # a student role that does not say graduates may apply

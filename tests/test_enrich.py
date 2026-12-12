@@ -197,3 +197,13 @@ def test_a_board_that_is_rate_limited_never_rests():
 
 
 LONG_FILLER = "We are a friendly team that values collaboration, ownership and clear communication in everything we do. " * 8
+
+
+def test_an_ats_that_refuses_automated_reads_is_never_asked():
+    class Boom(FakeClient):
+        def get_json(self, *a, **k):
+            raise AssertionError("asked Workday")
+        post_json = get = get_json
+    wd = job(url="https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Ottawa/Software-Developer-I_2028166", source="Workday")
+    r = E.fetch_job(wd, Boom({}), NOCACHE, skip_ats=("Workday",))
+    assert (r.status, r.detail) == ("unsupported", "the ATS refuses automated reads")

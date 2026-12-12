@@ -124,7 +124,10 @@ def test_score(title, jd, score):
 def test_no_description_is_kept_as_a_low_score_unless_the_title_is_generic_and_plainly_not_tech():
     reason, job = rate("Software Developer", status="error")
     assert reason is None and job.rating == 2 and R.NO_JD in job.notes
-    assert rate("Junior Software Developer", status="error")[1].rating == 2        # nothing confirms the fit
+    assert rate("Junior Software Developer", status="error")[1].rating == 3        # the title says who it is for
+    reason, cisco = rate("Software Developer I", status="error", company_name="Cisco")
+    assert cisco.rating == 4 and R.ENTRY_TITLE in cisco.notes                       # ... at a notable employer
+    assert rate("Data Analyst", status="error")[1].rating <= 2
     assert rate("Business Analyst", status="error")[1].rating == 1
     assert rate("Warehouse Specialist", status="error")[0] == E.R_NO_JD_GENERIC
 

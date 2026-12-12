@@ -62,6 +62,8 @@ def collect(cfg, args, filters, now, since, store=None):
             boards = watchlist.load_boards(wl["path"], *wl.get("extra_paths", []))
         except watchlist.WatchlistError as exc:
             raise UsageError(str(exc)) from None
+        if not wl.get("workday", True):         # Workday refuses automated reads from the runners (README, "Workday")
+            boards = [b for b in boards if b.ats != "workday"]
         today = now.date()
         resting = [b for b in boards if store and not store.due(b, today)]
         if resting:
@@ -131,6 +133,7 @@ def boards_step(cfg, store, filters, now, *, dry_run: bool) -> None:
         added = boards_mod.promote(store, client_from_config(cfg["jd"]), filters, now, auto_path=wl["extra_paths"][0],
                                    limit=auto.get("per_run", 12), auto_max=auto.get("max_boards", 150), dry_run=dry_run,
                                    min_candidates=auto.get("min_candidates", 2),
+                                   skip_ats=() if wl.get("workday", True) else ("workday",),
                                    skip=re.compile(auto["skip_pattern"], re.IGNORECASE) if auto.get("skip_pattern") else None)
     verb = "would add" if dry_run else "added"
     print(f"Boards: {verb} {len(added)} new employer boards to {wl['extra_paths'][0] if wl.get('extra_paths') else 'nothing'}"

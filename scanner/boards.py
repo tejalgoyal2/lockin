@@ -199,7 +199,7 @@ def known_keys(boards: list[Board]) -> set[str]:
 
 
 def promote(store: BoardStore, client, filters, now, *, auto_path, limit: int, auto_max: int, dry_run: bool = False,
-            workers: int = 6, min_candidates: int = 2, skip: re.Pattern | None = None):
+            workers: int = 6, min_candidates: int = 2, skip: re.Pattern | None = None, skip_ats=()):
     """Read the busiest boards met this run that are not on the watchlist; the ones that list Canadian postings with a
     title the filters accept go to `auto_path`. Returns [(Found, Hit)] for the boards added (or that a dry run would add)."""
     from scanner import discover
@@ -216,7 +216,7 @@ def promote(store: BoardStore, client, filters, now, *, auto_path, limit: int, a
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         picked = [c for c in store.candidates(store.watched, today, limit * 3)
-                  if not (skip and (skip.search(c.board.slug) or skip.search(c.name)))][:limit]
+                  if c.board.ats not in skip_ats and not (skip and (skip.search(c.board.slug) or skip.search(c.name)))][:limit]
         results = list(pool.map(read, picked))
     for found, records, error in results:
         if len(added) >= room:

@@ -59,6 +59,10 @@ sources:
     path: watchlist.yaml
     extra_paths: [watchlist.auto.yaml]   # boards the scanner found by itself (read after watchlist.yaml, which wins on a repeat)
     workers: 6             # boards fetched at once; the client still paces requests per host
+    workday: false         # Workday answers GitHub's runners with 429s and bot pages (Dec 2026, even at one request a
+                           # second): its boards and job pages are not read. Workday jobs still come through the Feashliaa
+                           # dataset, the new-grad lists, Jobhive and Google Jobs, judged by title when no description is
+                           # handed over. true reads them again (with the lane and budget below)
     workday_minutes: 25    # time budget for the Workday boards (one shared lane, one request a second): the longest-unread
                            # go first and the rest are read first on the next run, so every board comes round within a day
     auto:                  # board discovery (scanner/boards.py): Canadian postings link to their employer's board; the busiest
