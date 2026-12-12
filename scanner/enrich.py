@@ -115,8 +115,12 @@ def _may_be_canadian(job: Job, filters: Filters) -> bool:
     return filters.location_status(where)[0] in ("ok", "quebec_only")
 
 
-def fetch_job(job: Job, client, cache: JDCache, filters: Filters | None = None) -> FetchResult:
-    """The job's own page first; when that cannot be read, the description its source handed over (Google for Jobs)."""
+def fetch_job(job: Job, client, cache: JDCache, filters: Filters | None = None, skip_ats=()) -> FetchResult:
+    """The job's own page first; when that cannot be read, the description its source handed over (Google for Jobs).
+    A posting on an ATS in `skip_ats` (one that refuses automated reads) is not asked for at all."""
+    if skip_ats and ats.detect_ats(job.url) in skip_ats:
+        text = supplied.get(job.url)
+        return FetchResult("ok", text) if text else FetchResult("unsupported", detail="the ATS refuses automated reads")
     r = _fetch_job(job, client, cache, filters)
     if r.status != "ok":
         text = supplied.get(job.url)
@@ -181,23 +185,28 @@ def fetch_one(job: Job, client, cache: JDCache) -> tuple[str, str, str]:
     return r.status, r.text, r.detail
 
 
-def fetch_all(jobs: list[Job], client, cache: JDCache, workers: int, filters: Filters | None = None) -> None:
+def fetch_all(jobs: list[Job], client, cache: JDCache, workers: int, filters: Filters | None = None, skip_ats=()) -> None:
     def work(job: Job):
-        r = fetch_job(job, client, cache, filters)
+        r = fetch_job(job, client, cache, filters, skip_ats)
         job.jd_status, job.jd, job.jd_error = r.status, r.text, r.detail
         job.jd_locations, job.relocation = r.locations, r.relocation
         if r.live_url:
             job.url = r.live_url
         job.company_name = job.company_name or r.company_name
 
-    # A host that asks for slow requests (Job Bank: 5 s apart) gets a lane of its own. In the shared pool its jobs would each
-    # hold a worker while waiting for the host's turn, and a few hundred of them would leave no worker for anyone else.
-    slow_hosts = {h for h, d in (getattr(client, "host_delays", None) or {}).items() if d >= 1}
-    slow = [j for j in jobs if urlsplit(j.url).netloc in slow_hosts]
-    slow_ids = {id(j) for j in slow}
-    fast = [j for j in jobs if id(j) not in slow_ids]
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, ThreadPoolExecutor(max_workers=1) as lane:
-        lane_futures = [lane.submit(work, j) for j in slow]
+    # A slow lane (Workday: one request a second across every tenant) gets a thread of its own per lane. In the shared pool
+    # its jobs would each hold a worker while waiting for the lane's turn, and a few hundred of them would leave no worker
+    # for anyone else.
+    lane_of = getattr(client, "lane", lambda host: host)
+    gaps = {**(getattr(client, "host_delays", None) or {}), **(getattr(client, "group_delays", None) or {})}
+    slow: dict[str, list[Job]] = {}
+    fast: list[Job] = []
+    for j in jobs:
+        lane = lane_of(urlsplit(j.url).netloc)
+        (slow.setdefault(lane, []) if gaps.get(lane, 0) >= 1 else fast).append(j)
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, \
+            ThreadPoolExecutor(max_workers=max(1, len(slow))) as lanes:
+        lane_futures = [lanes.submit(lambda js: [work(j) for j in js], js) for js in slow.values()]
         list(pool.map(work, fast))
         for fut in lane_futures:
             fut.result()
@@ -327,6 +336,7 @@ def apply_rules(job: Job, cfg: dict, filters: Filters, scorer: Scorer) -> str | 
     if not job.provinces:                    # a Workday "N Locations" row resolved in phase 2, or a bare "Canada"
         job.provinces = filters.provinces(job.location, job.title) or ["Canada"]
     job.role = filters.role_tier(job.title) or "generic"
+    job.notable = filters.notable_employer(job.company, job.company_name)
     jdcfg = cfg["jd"]
     notes = [rating.INTERN] if job.student else []
     if job.jd_status == "ok":
@@ -377,6 +387,8 @@ def apply_rules(job: Job, cfg: dict, filters: Filters, scorer: Scorer) -> str | 
         if jd_rules.junior_level(job.title, ""):
             notes.append(rating.JUNIOR)
         notes.append(rating.NO_JD)
+    if jd_rules.entry_title(job.title):
+        notes.append(rating.ENTRY_TITLE)
     job.notes = notes
     job.exp = rating.exp_range(job.min_years, notes, jd_rules.entry_title(job.title))
     job.rating = rating.score(job)
@@ -391,7 +403,8 @@ def enrich(candidates: list[Job], cfg: dict, filters: Filters, scorer: Scorer,
     cache = cache or JDCache(jdcfg.get("cache_dir"), jdcfg.get("cache_ttl_days", 7))
     res = EnrichResult(held_total=sum(1 for j in candidates if j.student))
     progress(f"fetching JDs for {len(candidates)} candidates ({res.held_total} intern / co-op titles)")
-    fetch_all(candidates, client, cache, jdcfg["workers"], filters)
+    skip_ats = () if ((cfg.get("sources") or {}).get("watchlist") or {}).get("workday", True) else ("Workday",)
+    fetch_all(candidates, client, cache, jdcfg["workers"], filters, skip_ats)
     for job in candidates:
         res.fetch[f"{job.source}:{job.jd_status}"] += 1
         if job.jd_error == "http 403":

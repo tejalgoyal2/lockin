@@ -28,6 +28,7 @@ boards:
   - {ats: ashby,      slug: 1password,      name: 1Password}          # remote across Canada
   - {ats: lever,      slug: geocomply-2,    name: GeoComply}          # Vancouver; graduate rotational program
   - {ats: greenhouse, slug: hootsuite,      name: Hootsuite}          # Vancouver
+  - {ats: greenhouse, slug: doordashcanada, name: DoorDash}           # Toronto; Canada's postings are not on doordashusa
   - {ats: ashby,      slug: thinkific,      name: Thinkific}          # Vancouver, remote; not in the dataset
   - {ats: ashby,      slug: visier,         name: Visier}             # Vancouver; not in the dataset
   - {ats: ashby,      slug: trulioo,        name: Trulioo}            # Vancouver

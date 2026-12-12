@@ -16,10 +16,10 @@ _YEARS = re.compile(
     r"(?:years?|yrs?)\b",
     re.IGNORECASE,
 )
-# "6 months of experience", and Job Bank's "7 months to less than 1 year"
+# "6 months of experience", "7 months to less than 1 year"
 _MONTHS = re.compile(r"(?<![\d.,$])(\d{1,2})\s*\+?\s*months?['’]?\s+(?:(?:of\s+)?(?:[\w-]+\s+){0,3}?experience|to\s+less\s+than\s+1\s+year)",
                      re.IGNORECASE)
-# The posting says no experience is needed. "Experience an asset" and "Will train" are Job Bank's wording for it.
+# The posting says no experience is needed. "Experience an asset" and "Will train" say it too.
 _NO_EXPERIENCE = re.compile(
     r"no\s+(?:prior\s+|previous\s+)?(?:work\s+)?experience\s+(?:is\s+)?(?:required|necessary|needed)"
     r"|^\s*(?:experience\s+an\s+asset|will\s+train)\s*$", re.IGNORECASE | re.MULTILINE)

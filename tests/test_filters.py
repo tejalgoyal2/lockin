@@ -54,7 +54,7 @@ def test_non_tech_titles_do_not_match(filters, title):
 
 
 @pytest.mark.parametrize("title", [
-    "Facilities Engineer", "Engineering Project Coordinator", "Marketing Specialist, Events",
+    "Facilities Engineer", "Engineering Project Coordinator", "Marketing Specialist, Events", "#51167 Data Annotator", "Security Coordinator (Airport)", "Programmer, Aquatics", "Geomatics Data Technician", "Journalist, Data",
     "Production Supervisor", "Superviseur de production", "Production Team Leader",
     "Administrative Assistant, Data Entry", "Technical Recruiter",
     "ASSISTANT VICE-PRESIDENT, DATA & AI", "Vice President, Engineering", "Vice-President Data Science",
@@ -160,7 +160,8 @@ def test_the_place_shown_is_the_first_in_the_owners_order(filters):
 
 @pytest.mark.parametrize("title, tier", [
     ("Software Developer", "core"), ("Data Scientist", "core"), ("Marketing Data Analyst", "core"),
-    ("IT Analyst", "adjacent"), ("Junior Systems Analyst", "adjacent"), ("QA Engineer", "adjacent"),
+    ("QA Analyst", "adjacent"), ("Junior Systems Analyst", "adjacent"), ("QA Engineer", "adjacent"),
+    ("IT Support Analyst", "generic"), ("Help Desk Technician", None), ("Network Administrator", None),
     ("Treasury Analyst", "generic"), ("Solutions Engineer", "generic"), ("2027 Graduate Program, Enterprise Solutions", "generic"),
     ("Registered Nurse", None),
 ])
@@ -171,3 +172,8 @@ def test_role_tier(filters, title, tier):
 def test_a_german_posting_relabelled_as_canadian_is_not_kept(filters):
     assert not filters.title_location_ok("9499 | Full Stack Developer (m/w/d)")
     assert filters.title_location_ok("Full Stack Developer")
+
+
+def test_a_french_title_with_an_english_gloss_is_french(filters):
+    assert not filters.language_ok("Concepteur de solutions de sécurité (Security Solutions Design)")
+    assert filters.language_ok("Software Developer")

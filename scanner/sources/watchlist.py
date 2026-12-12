@@ -30,11 +30,13 @@ LABEL = {"greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby", "workda
          "smartrecruiters": "SmartRecruiters", "phenom": "Phenom", "successfactors": "SuccessFactors",
          "icims": "iCIMS"}
 WORKDAY_PAGE = 20          # Workday's maximum page size
+_STALE = re.compile(r"Posted 30\+ Days Ago", re.IGNORECASE)
 WORKDAY_MAX_PAGES = 100    # 1,000 postings per tenant (TD lists ~950 Canadian ones)
-WORKDAY_MAX_PAGES_FULL = 50  # no country facet: read up to 1,000 postings (~20 s at the polite pace)
+WORKDAY_MAX_PAGES_FULL = 10  # no country facet (a global board: NVIDIA, Intel): the newest 200 postings only. The
+                             # Feashliaa dataset reads these tenants in full every day; the board read is for freshness
 SR_PAGE = 100
 SR_MAX_PAGES = 5
-BOARD_SECONDS = 300        # one board never holds the run longer than this: a big tenant is read newest first, so the
+BOARD_SECONDS = 120        # one board never holds the run longer than this: a big tenant is read newest first, so the
                            # postings that matter are in the pages already read (the rest is logged, not waited for)
 
 
@@ -305,6 +307,8 @@ def _fetch_workday(board: Board, client, now: datetime, budget: float = BOARD_SE
         postings += got
         if len(got) < WORKDAY_PAGE:
             break
+        if all(_STALE.fullmatch((j.get("postedOn") or "").strip()) for j in got):
+            break                         # newest first: a page of postings all 30+ days old ends what any window needs
     if postings and not any(j.get("postedOn") for j in postings):
         _date_undated_workday(board, postings, client, want, started, budget)
     return parse_workday(board, postings, now, canada=found is not None)
@@ -351,9 +355,14 @@ def _fetch_board(board: Board, client, *, now: datetime | None = None, seed_ashb
 
 
 def fetch_all(boards: Iterable[Board], client, *, workers: int = 6, now: datetime | None = None,
-              seed_ashby: Callable[[str, dict], None] | None = None, want=None) -> tuple[list[dict], list[tuple[Board, str]]]:
+              seed_ashby: Callable[[str, dict], None] | None = None, want=None, workday_seconds: float | None = None,
+              skipped: list | None = None) -> tuple[list[dict], list[tuple[Board, str]]]:
     """Every board's records, plus (board, reason) for each board that could not be read. One dead board (renamed,
-    closed, a 5xx) never stops the others."""
+    closed, a 5xx) never stops the others.
+
+    Workday boards share one slow lane, so they get a time budget (`workday_seconds`): they are read in the order given
+    (the caller puts the longest-unread first) until it is spent, and the ones left are appended to `skipped`, to be
+    read first on the next run. Without a budget every board is read."""
     boards = list(boards)
 
     def one(board: Board):
@@ -367,8 +376,22 @@ def fetch_all(boards: Iterable[Board], client, *, workers: int = 6, now: datetim
                 log.warning("watchlist: %s/%s took %d s", board.ats, board.slug, time.monotonic() - started)
 
     records, failed = [], []
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        for board, recs, err in pool.map(one, boards):
+    # Every Workday tenant shares one rate limit (the client's Workday lane): its boards are read one after another by a
+    # worker of their own, so a board's time budget is spent on its own requests, not on waiting for the others' turn.
+    workday = [b for b in boards if b.ats == "workday"]
+    rest = [b for b in boards if b.ats != "workday"]
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, ThreadPoolExecutor(max_workers=1) as lane:
+        def sweep():
+            started, out = time.monotonic(), []
+            for i, b in enumerate(workday):
+                if workday_seconds is not None and time.monotonic() - started > workday_seconds:
+                    if skipped is not None:
+                        skipped.extend(workday[i:])
+                    break
+                out.append(one(b))
+            return out
+        lane_done = lane.submit(sweep)
+        for board, recs, err in [*pool.map(one, rest), *lane_done.result()]:
             if err:
                 failed.append((board, err))
             records += recs

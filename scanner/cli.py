@@ -22,8 +22,7 @@ from scanner.filters import Filters
 from scanner.net import client_from_config
 from scanner.pipeline import run_stream
 from scanner.score import Scorer
-from scanner.sources import (ats, baystreet, bcgov, builtin, feashliaa, googlejobs, hn, jobbank, jobhive, jobicy, listing,
-                             simplify, sitesearch, supplied, watchlist, yc)
+from scanner.sources import ats, builtin, feashliaa, googlejobs, jobhive, jobicy, listing, simplify, supplied, watchlist
 from scanner.state import GapsStore, SeenStore
 
 log = logging.getLogger("scanner")
@@ -49,7 +48,7 @@ def collect(cfg, args, filters, now, since, store=None):
         blocks["Feashliaa"] = stages
     if src["simplify"]["enabled"]:
         listings = (simplify.load_file(Path(args.simplify_file)) if args.simplify_file
-                    else simplify.fetch(src["simplify"]))
+                    else simplify.fetch(src["simplify"], since))
         cats = src["simplify"]["categories"]
         found, stages, hold = run_stream(
             simplify.iter_raw(listings), simplify.raw_fields, filters, now, since,
@@ -63,17 +62,26 @@ def collect(cfg, args, filters, now, since, store=None):
             boards = watchlist.load_boards(wl["path"], *wl.get("extra_paths", []))
         except watchlist.WatchlistError as exc:
             raise UsageError(str(exc)) from None
+        if not wl.get("workday", True):         # Workday refuses automated reads from the runners (README, "Workday")
+            boards = [b for b in boards if b.ats != "workday"]
         today = now.date()
         resting = [b for b in boards if store and not store.due(b, today)]
         if resting:
             boards = [b for b in boards if b not in resting]
             print(f"Watchlist: {len(resting)} boards resting after {boards_mod.MAX_FAILS} failed reads in a row "
                   f"(retried later; see reports/boards.md)")
+        if store:                       # the Workday sweep has a time budget: the boards read longest ago go first
+            boards.sort(key=lambda b: (b.ats == "workday" and store.last_read(b)) or "")
+        skipped: list = []
         records, failed = watchlist.fetch_all(
-            boards, client_from_config(cfg["jd"]),
+            boards, client_from_config(cfg["jd"]), workday_seconds=60 * wl.get("workday_minutes", 25), skipped=skipped,
             workers=wl.get("workers", 6), now=now, seed_ashby=ats.seed_ashby_board,
             want=lambda t, where: (bool(filters.title_tier(t)) and filters.title_not_excluded(t)
                                    and (not where or filters.location_status(where)[0] != "not_canada")))
+        if skipped:
+            print(f"Watchlist: Workday time budget spent; {len(skipped)} boards left for the next run (read first then)")
+            left = {boards_mod.key(b) for b in skipped}
+            boards = [b for b in boards if boards_mod.key(b) not in left]
         if store:
             failed_by = {boards_mod.key(b): err for b, err in failed}
             for b in boards:
@@ -88,27 +96,12 @@ def collect(cfg, args, filters, now, since, store=None):
         blocks["Watchlist"] = stages
     http = client_from_config(cfg["jd"])
     sites = [      # (label, config key, reader(config) -> records, pre-stages)
-        ("YC", "yc", lambda c: yc.fetch(c["pages"], http, now),
-         (("experience_ok", lambda r: yc.experience_ok(r, cfg["jd"]["max_years"] + 1)),)),
         ("Built In", "builtin", lambda c: builtin.fetch(c["base_url"], c["paths"], c["max_pages"], http, now, since), ()),
-        ("Bay Street Oracle", "baystreet",
-         lambda c: baystreet.fetch(c["sitemap_url"], http, now, lambda words: filters.title_tier(words) is not None,
-                                   lambda url: ats.detect_ats(url) in ats.SUPPORTED), ()),
-        ("HN", "hn", lambda c: hn.fetch(http, now), ()),
-        ("Job Bank", "jobbank",
-         lambda c: jobbank.fetch(http, c.get("nocs", []), c.get("terms", []),
-                                 since if getattr(args, "since", None) is not None else min(since, c.get("max_days", 3)),
-                                 max_pages=c.get("max_pages", jobbank.MAX_PAGES),
-                                 max_queries=c.get("max_queries", jobbank.MAX_QUERIES)), ()),
-        ("BC Gov", "bcgov", lambda c: bcgov.fetch(http), ()),
         ("Jobicy", "jobicy", lambda c: jobicy.fetch(http, now), ()),
         ("Google Jobs", "googlejobs",
          lambda c: googlejobs.fetch(http, c.get("terms", []), c.get("location", "Canada"), now,
                                     per_run=c.get("queries_per_run", googlejobs.QUERIES_PER_RUN),
                                     prefer=lambda url: ats.detect_ats(url) in ats.SUPPORTED and ats.detect_ats(url) not in ats.SITES), ()),
-        ("Site Search", "sitesearch",
-         lambda c: sitesearch.fetch(http, c.get("hosts", []), c.get("titles", []), c.get("where", ""), now,
-                                    brave_per_run=c.get("brave_per_run", 15), serpapi_per_run=c.get("serpapi_per_run", 2)), ()),
         ("Jobhive", "jobhive", lambda c: jobhive.fetch(c.get("systems") or jobhive.SYSTEMS, since, now), ()),
     ]
     for label, key, read, pre_stages in sites:
@@ -140,6 +133,7 @@ def boards_step(cfg, store, filters, now, *, dry_run: bool) -> None:
         added = boards_mod.promote(store, client_from_config(cfg["jd"]), filters, now, auto_path=wl["extra_paths"][0],
                                    limit=auto.get("per_run", 12), auto_max=auto.get("max_boards", 150), dry_run=dry_run,
                                    min_candidates=auto.get("min_candidates", 2),
+                                   skip_ats=() if wl.get("workday", True) else ("workday",),
                                    skip=re.compile(auto["skip_pattern"], re.IGNORECASE) if auto.get("skip_pattern") else None)
     verb = "would add" if dry_run else "added"
     print(f"Boards: {verb} {len(added)} new employer boards to {wl['extra_paths'][0] if wl.get('extra_paths') else 'nothing'}"
@@ -218,7 +212,12 @@ def notion_step(cfg, args, client, feed, final, seen, overrides, now):
     if client:
         rows = notion_feed.list_rows(client, feed)
         feed_links = {r.link for r in rows if r.link}
-    candidates = final[:args.top] if args.top else final          # `final` is best first
+    floor = ncfg.get("min_score", 1)
+    below = sum(1 for j in final if j.rating < floor)
+    candidates = [j for j in final if j.rating >= floor]
+    candidates = candidates[:args.top] if args.top else candidates          # `final` is best first
+    if below:
+        print(f"Notion: {below} jobs below Score {floor} kept out of the Feed (listed in reports/latest.md)")
     if not args.dry_run:
         remembered = [j for j in notion_feed.already_in_feed(candidates, feed_links) if j.key not in seen.seen]
         for job in remembered:

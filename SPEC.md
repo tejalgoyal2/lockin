@@ -23,15 +23,19 @@ secret `APPLIED_KEY`).
 |---|---|---|
 | Dataset | Feashliaa/job-board-data: Workday, Greenhouse, Lever, Ashby, BambooHR, iCIMS, Paylocity | daily |
 | Dataset | Jobhive (ats-scrapers): 24 hiring systems lockin has no reader for, plus every board on the ones it has | daily |
-| Lists | SimplifyJobs new-grad and internship lists | hours |
+| Lists | SimplifyJobs new-grad and internship lists, vanshb03/New-Grad-2027 (short links resolved to the ATS) | hours |
 | Live boards | `watchlist.yaml` + `watchlist.auto.yaml`: 220+ employers on Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Phenom, SuccessFactors, iCIMS | live |
-| Sites | Job Bank, BC Public Service, YC, Built In Vancouver, Bay Street Oracle, HN "Who is hiring", Jobicy | live |
-| Search APIs | Google Jobs (SerpApi), Site Search on 9 ATS hosts (Brave or SerpApi) | live, a few queries a run |
+| Sites | Built In Vancouver, Jobicy | live |
+| Search API | Google Jobs (SerpApi), 4 queries a run | live |
 
 The watchlist grows by itself: every Canadian posting links to its employer's board; the busiest boards not yet
 listed are read once and added when they list Canadian jobs that pass the title filters (`scanner/boards.py`). A
-board that fails three reads in a row rests for 1, 2, then 4 weeks. Sites that answer programs with a bot challenge
-are not read at all.
+board that fails three reads in a row rests for 1, 2, then 4 weeks; a 429 is never counted as a failure, because it
+means lockin was too fast. Workday refuses automated reads from GitHub's runners (429s and bot pages, Dec 2026, even at
+one request a second), so with `sources.watchlist.workday: false` neither its boards nor its job pages are asked for;
+its jobs come through the Feashliaa dataset and the lists, judged by title. With `true`, every Workday tenant shares one
+lane (one request a second, `jd.group_delays`) and the boards get a 25-minute budget, longest-unread first. Sites that answer programs with a bot challenge
+are not read at all. Staffing agencies and reposters are on the company blocklist.
 
 ## 3. Phase 1: title and location (no network)
 
@@ -95,20 +99,22 @@ posting a 1); 2 = 1-2 years, or no number; 3 = 2 years.
 | role | core 2, adjacent 1, generic 0 (1 when skills = 2: the description is plainly his work) |
 | skills | 2: 4+ tools matched and Fit >= 60 %. 1: 2+ tools and Fit >= 40 %; or a core title whose description names at most 2 tech terms (no stack stated, so nothing to hold against it). 0 otherwise |
 | level | 1 when Exp = 1 |
+| employer | 1 when the company is on `employers.notable` (whole word in its name, or the start of an ATS slug of 5+ letters) |
 
-Caps: Exp 3, no description, or a talent pool: at most 2. P.Eng required: 1. An intern / co-op role: at most 3 unless
+Caps: Exp 3 or a talent pool: at most 2. No description: at most 2, or 4 for a core role whose title says it is
+entry level ("Software Developer I"). P.Eng required: 1. An intern / co-op role: at most 3 unless
 it says graduates may apply.
 
-Checked against a week of real postings (1,628 candidates, 2026-11-15): 237 kept, down from 383 under the old rules,
-the difference being generic titles whose descriptions named none or one of his tools; of the jobs he had applied to
-that week and that were in the set, all but one scored 3 or more, most 4 or 5. `reports/feedback.md` keeps checking:
-it counts reviewed and picked rows per Score, and the pick rate should rise with the Score.
+Checked against 14 days of real postings on GitHub's runners (1,891 candidates, 2026-12-12): 438 kept, 82 of them
+Score 4-5 (about 3 a scan). Over the four weeks before, the Feed received 1,657 rows, 63 % of them Score 1-2 and 30 %
+from Job Bank. `reports/feedback.md` keeps checking: it counts reviewed and picked rows per Score, and the pick rate
+should rise with the Score.
 
 ## 7. Notion
 
 Feed columns: Name, Company, Score, Exp, Province (multi-select), Posted, Link, JD, and the owner's A / I / done-del.
 The scanner validates the schema before scanning, never writes the three checkboxes, writes the best jobs first
-(Score, then Exp, then newest) up to `notion.daily_cap`, and reads one long JD back to verify it. Rows with `done-del`
+(Score, then Exp, then newest) among those scoring at least `notion.min_score` (4), up to `notion.daily_cap`, and reads one long JD back to verify it. Rows with `done-del`
 ticked are counted in `state/feedback.json` and trashed at the start of the next run; `seen.json` keeps them from
 returning. Notion IDs and the token never appear in logs or the repo.
 
@@ -120,7 +126,8 @@ keyed by tenant + requisition id until its real location is read.
 
 ## 9. Schedule
 
-Slots at 15:00 and 23:00 UTC (08:00 and 16:00 in BC, UTC-7 all year). The workflow's cron fires every two hours;
+Slots at 14:00 and 22:00 UTC (07:00 and 15:00 in BC, UTC-7 all year). The workflow's cron fires every hour (GitHub
+drops most of them), one gate waits at a time;
 `scanner/schedule.py` turns a trigger into "wait for the next slot" (when it is at most 5.5 h away and not yet
 scanned), "run now" (a slot missed by up to 4 h) or "nothing to do". The scan job is serialized, checks
 `state/last_slot` again after its checkout, and records the slot only after a scan that worked, so a failed scan is

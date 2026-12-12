@@ -48,18 +48,8 @@ def detect_ats(url: str) -> str | None:
         return "BambooHR"
     if host.endswith("smartrecruiters.com"):
         return "SmartRecruiters"
-    if host == "news.ycombinator.com":
-        return "HN"
-    if host.endswith("ycombinator.com"):
-        return "YC"
     if host.endswith("builtinvancouver.org"):
         return "Built In"
-    if host.endswith("baystreetoracle.ca"):
-        return "Bay Street Oracle"
-    if host.endswith("jobbank.gc.ca"):
-        return "Job Bank"
-    if host.endswith("bcpublicservice.hua.hrsmart.com"):
-        return "BC Gov"
     if host.endswith("jobicy.com"):
         return "Jobicy"
     if icims.is_job_url(url):
@@ -141,12 +131,7 @@ def _smartrecruiters(url: str) -> AtsRef | None:
 
 
 def _site(ats: str, url: str) -> AtsRef | None:
-    """A job-site posting: the page itself is fetched (HN: the comment through the Algolia item API)."""
-    if ats == "HN":
-        item = (parse_qs(urlsplit(url).query).get("id") or [""])[0]
-        return AtsRef(ats, f"https://hn.algolia.com/api/v1/items/{item}") if item.isdigit() else None
-    if ats == "YC" and "/jobs/" not in urlsplit(url).path:
-        return None                                  # a company or listing page, not a posting
+    """A job-site posting: the page itself is fetched."""
     return AtsRef(ats, url)
 
 
@@ -299,29 +284,15 @@ def _get_workday(ref: AtsRef, client) -> dict:
 
 
 def _fetch_site(ref: AtsRef, client) -> Detail:
-    """Description, company and locations of a job-site posting (readers import ats for Detail's sake only)."""
-    from scanner.sources import baystreet, bcgov, builtin, hn, jobbank, jobicy, yc
-    if ref.ats == "HN":
-        data = client.get_json(ref.api_url, ref.ats)
-        text = INVISIBLE.sub("", hn.comment_text(data))
-        company = re.split(r"\s*\|\s*", text.split("\n", 1)[0])[0].strip()[:60]
-        return Detail(text, company, [])
+    """Description of a job-site posting (Built In, Jobicy). Postings handed over with their text (Google Jobs,
+    Jobhive) never come here: scanner.sources.supplied holds them."""
+    from scanner.sources import builtin, jobicy
     page = client.get(ref.api_url, ref.ats).text
-    if ref.ats == "YC":
-        text, company, where = yc.parse_detail(page)
-        return Detail(INVISIBLE.sub("", text), company, where)
     if ref.ats == "Built In":
         return Detail(INVISIBLE.sub("", builtin.parse_detail(page, builtin.job_id(ref.api_url))), "", [])
-    if ref.ats == "Job Bank":
-        return Detail(INVISIBLE.sub("", jobbank.parse_detail(page)), "", [])
-    if ref.ats == "BC Gov":
-        return Detail(INVISIBLE.sub("", bcgov.parse_detail(page)), "", [])
     if ref.ats == "Jobicy":
         return Detail(INVISIBLE.sub("", jobicy.parse_detail(page)), "", [])
-    rec = baystreet.parse_detail(page, None)
-    if rec is None:
-        raise NotFound(ref.api_url)
-    return Detail(INVISIBLE.sub("", rec["description"]), rec["company_name"], [rec["location"]])
+    raise NotFound(ref.api_url)
 
 
 def fetch_full(ref: AtsRef, client) -> Detail:

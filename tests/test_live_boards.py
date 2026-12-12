@@ -7,7 +7,7 @@ from scanner.config import load_config
 from scanner.discover import explain, slug_guesses
 from scanner.filters import Filters
 from scanner.models import Job
-from scanner.sources import ats, hn
+from scanner.sources import ats
 from scanner.sources import watchlist as wl
 from scanner.sources.watchlist import Board
 
@@ -69,6 +69,15 @@ def test_workday_reads_only_canada_through_a_top_level_country_facet():
     r = recs[0]
     assert r["url"].startswith("https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/")
     assert (r["source"], r["company"], r["first_seen"]) == ("Workday", "generalmotors", TODAY - timedelta(days=2))
+
+
+def test_workday_stops_at_a_page_of_postings_all_older_than_30_days():
+    facets = [{"facetParameter": "Location_Country", "values": [{"descriptor": "Canada", "id": "ca1"}]}]
+    fresh = [posting("Software Engineer", n=i) for i in range(30)]
+    stale = [posting("Software Engineer", posted="Posted 30+ Days Ago", n=100 + i) for i in range(70)]
+    client = WorkdayClient(facets, fresh + stale)
+    wl.fetch_board(GM, client, now=NOW)
+    assert [c["offset"] for c in client.calls[1:]] == [0, 20, 40]     # the page at 40 is all stale: no more pages
 
 
 def test_workday_finds_a_country_facet_nested_in_a_group():
@@ -148,39 +157,6 @@ def test_smartrecruiters_jd_and_locations():
     assert ats._sr_locations(data) == ["Toronto, ON, CA"]
 
 
-# --- HN ---------------------------------------------------------------------------------------
-
-def comment(text, created="2026-11-02T10:00:00Z", oid="1"):
-    return {"comment_text": text, "created_at": created, "objectID": oid}
-
-
-def test_hn_posting_counts_as_first_seen_now_not_when_the_comment_was_written():
-    c = comment("Acme | Software Engineer | Toronto, ON | Full-time<p>We build things")
-    assert hn.parse_comment(c)["first_seen"].day == 2
-    assert hn.parse_comment(c, NOW)["first_seen"] == NOW      # a 3-day window used to drop the whole thread
-
-
-def test_hn_header_with_a_canadian_place_but_no_role_reads_the_comment():
-    c = comment("Strello Health | Toronto (hybrid)<p>We are hiring a software developer to join our team")
-    rec = hn.parse_comment(c, NOW)
-    assert rec and rec["title"] == "Engineer" and rec["location"].startswith("Toronto")
-    assert hn.parse_comment(comment("Credit Genie | NYC | Toronto<p>Marketing and sales roles"), NOW) is None
-
-
-class HnClient:
-    def __init__(self, thread_created):
-        self.thread_created = thread_created
-
-    def get_json(self, url, label):
-        if "story,author_whoishiring" in url or "tags=story," in url:
-            return {"hits": [{"title": "Ask HN: Who is hiring? (November 2026)", "objectID": "9", "created_at": self.thread_created}]}
-        return {"hits": [], "nbPages": 0}
-
-
-def test_hn_ignores_a_stale_thread():
-    assert hn.fetch(HnClient("2026-08-01T00:00:00Z"), NOW) == []
-
-
 # --- discover / why ---------------------------------------------------------------------------
 
 def test_slug_guesses():
@@ -218,3 +194,14 @@ def test_one_workday_requisition_under_three_site_names_is_one_pending_job():
                 url=base.format("experienced", "").replace("129490", "999999"), source="Workday", first_seen=NOW,
                 sources={"Workday"}, location_pending=True)
     assert len(dedupe([jobs[0], other])[0]) == 2             # a different requisition is a different job
+
+
+def test_the_workday_sweep_stops_at_its_time_budget_and_hands_back_the_rest(monkeypatch):
+    clock = iter(range(0, 10_000, 50))                   # each look at the clock is 50 s later
+    monkeypatch.setattr(wl.time, "monotonic", lambda: next(clock))
+    monkeypatch.setattr(wl, "fetch_board", lambda b, *a, **k: [{"title": b.slug}])
+    days = [Board("workday", f"t{i}.wd1/site", f"T{i}") for i in range(6)]
+    skipped = []
+    records, failed = wl.fetch_all(days + [Board("lever", "acme")], object(), workday_seconds=120, skipped=skipped)
+    assert not failed and {r["title"] for r in records} >= {"acme", "t0.wd1/site"}
+    assert skipped and all(b.ats == "workday" for b in skipped) and len(records) + len(skipped) == 7

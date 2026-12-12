@@ -2,12 +2,12 @@ name: scan
 
 on:
   schedule:
-    # Two scans a day, at 08:00 and 16:00 in British Columbia (UTC-7 all year: 15:00 and 23:00 UTC).
-    # GitHub starts a scheduled run hours after its cron time on this repo (2.5 to 6.5 h, measured), so a cron set to the
-    # wanted hour lands in the afternoon. The workflow is triggered every two hours instead; the `gate` job makes the
-    # first trigger to reach a slot wait for it and scan on time, and the triggers behind it stop in seconds
-    # (scanner/schedule.py, state/last_slot). A trigger that arrives up to 4 h after a slot nobody ran still runs it.
-    - cron: "23 7,9,11,13,15,17,19,21 * * *"
+    # Two scans a day, at 07:00 and 15:00 in British Columbia (UTC-7 all year: 14:00 and 22:00 UTC).
+    # GitHub starts a scheduled run late and fires only some of its crons (one or two of eight a day, measured), so the
+    # workflow is triggered every hour; the `gate` job makes the first trigger before a slot wait for it and scan on time
+    # (scanner/schedule.py, state/last_slot). Only one gate waits at a time (concurrency group `gate`): a later trigger
+    # queues behind it and then finds the slot done. A slot no trigger reached in time still runs up to 4 h late.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -30,6 +30,9 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 345
+    concurrency:                 # one waiting gate at a time; a newer trigger queues (a pending one is replaced)
+      group: gate
+      cancel-in-progress: false
     permissions:
       contents: read
     outputs:
@@ -95,8 +98,7 @@ jobs:
           SLOT: ${{ needs.gate.outputs.slot }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_FEED_DATA_SOURCE_ID: ${{ secrets.NOTION_FEED_DATA_SOURCE_ID }}
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}            # optional: Google for Jobs and Site Search (skipped without it)
-          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}   # optional: Site Search, more searches a run
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}            # optional: Google for Jobs (skipped without it)
           APPLIED_KEY: ${{ secrets.APPLIED_KEY }}     # decrypts state/applied.json.enc in memory; optional
           # Inputs go through env vars, never straight into the script.
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}

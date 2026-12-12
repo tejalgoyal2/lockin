@@ -22,12 +22,12 @@ def test_is_report_day_only_on_monday():
 
 def test_records_every_fetched_job_once_even_if_dropped_later(tmp_path):
     store = GapsStore(tmp_path / "g.json")
-    jobs = [job(1, "Java and Kafka"), job(2, "Java and Go: Golang", status="ok"),
+    jobs = [job(1, "Kotlin and Kafka"), job(2, "Kotlin and Go: Golang", status="ok"),
             job(3, "", status="error"), job(4, "", status="unsupported")]
     assert gr.record_gaps(store, jobs, SCORER, TODAY, {}) == 2
     assert set(store.jobs) == {"k1", "k2"}                      # no JD, no entry
     assert gr.record_gaps(store, jobs, SCORER, TODAY, {}) == 0   # a second run counts nothing twice
-    assert store.jobs["k1"]["gaps"] == ["Java", "Kafka"]
+    assert store.jobs["k1"]["gaps"] == ["Kafka", "Kotlin"]
 
 
 def test_only_gap_terms_are_recorded_not_matched_skills(tmp_path):
