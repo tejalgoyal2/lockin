@@ -34,10 +34,12 @@ the same number):
   40 %+. A tool in the job title counts double ("Java Developer" is a Java job). A targeted role whose posting names
   no stack at all gets 1.
 - **level**: 1 if it is entry level (Exp = 1).
+- **employer**: 1 if the company is on `employers.notable` in `config.yaml` (big tech and well-funded product companies:
+  the names a recruiter recognises on a first job). Edit the list to taste.
 
 | Score | Read it as |
 |---|---|
-| **5** | apply today: a role you target, your stack, entry level |
+| **5** | apply today: a role you target, your stack, entry level (or a notable employer) |
 | **4** | a strong match; the level is not stated or it asks for 1-2 years |
 | **3** | a fair match: part of your stack, or a neighbouring role that uses it |
 | **2** | a long shot or an unknown: asks for 2 years, or the posting could not be read, or it is a talent pool |
@@ -52,15 +54,19 @@ row, and `state/seen.json` makes sure the job never comes back to haunt you.
 ## What a run does
 
 1. Read [Feashliaa/job-board-data](https://github.com/Feashliaa/job-board-data) (1.4 M ATS postings, refreshed daily),
-   the [SimplifyJobs](https://github.com/SimplifyJobs/New-Grad-Positions) new-grad and internship lists, the 220+
-   employer boards in `watchlist.yaml` / `watchlist.auto.yaml` (read live) and the job sites below.
+   the [SimplifyJobs](https://github.com/SimplifyJobs/New-Grad-Positions) new-grad and internship lists and
+   [vanshb03/New-Grad-2027](https://github.com/vanshb03/New-Grad-2027), the 220+ employer boards in `watchlist.yaml` /
+   `watchlist.auto.yaml` (read live) and the job sites below.
 2. Filter by freshness (7 days), Canadian location (BC, Alberta, Ontario, remote; not Quebec-only), company
-   blocklist, language, title and seniority (`config.yaml`). "Senior", "Staff", "Principal" and "Director of Vibes" do
+   blocklist (staffing agencies and reposters included), language, title and seniority (`config.yaml`). Titles must
+   name your kind of work (software, AI / ML, data, cloud, security, QA); IT operations (help desk, sysadmin, network
+   admin) is not read. "Senior", "Staff", "Principal" and "Director of Vibes" do
    not make it through.
 3. Fetch each description and apply the JD rules: dropped if it asks for more than 2 years ("2-5 years", "3+"; "1-5
    years" passes), requires French, a security clearance or current enrollment, or does not show a tech job (the less
    the title says, the more of your tools the description must name).
-4. Rate what is left (Score, Exp, Province) and write the new jobs to the Feed, best first, skipping anything in
+4. Rate what is left (Score, Exp, Province) and write the new jobs scoring 4 or 5 (`notion.min_score`) to the Feed,
+   best first, skipping anything in
    `state/seen.json`, already in the Feed by Link, or on the encrypted list of jobs you applied to. Rows whose
    `done-del` box is ticked are trashed first; no other row is ever trashed by a run.
 5. Commit `state/` and `reports/` back to the repo: `reports/latest.md` (every kept job with what its Score was built
@@ -83,7 +89,7 @@ the 7-day window covers anything worse.
 |---|---|---|
 | `dry_run` | ticked | scan and report without touching Notion or `state/seen.json`. **Untick it for a real run** |
 | `since_days` | `7` | widen the net: `14` or `30` after a break. `state/seen.json` keeps a job from being written twice |
-| `max_rows` | `500` | how many new rows this run may write (best first) |
+| `max_rows` | `60` | how many new rows this run may write (best first) |
 
 ```bash
 gh workflow run scan.yml -f dry_run=true  -f since_days=14                 # look first
@@ -195,42 +201,38 @@ changing a filter, or when a job you wanted never showed up.
 
 | Source | What is read |
 |---|---|
-| YC | Y Combinator's job pages for Canada, Toronto and Vancouver |
 | Built In | Built In Vancouver's entry-level cards for engineering and data |
-| Bay Street Oracle | capital-markets jobs whose URL names a tech title |
-| HN | the monthly "Ask HN: Who is hiring?" thread: comments that name a Canadian place and a role |
 | Jobicy | remote jobs open to Canada (public JSON API) |
-| Google Jobs | Google's job panel (LinkedIn, Indeed, Glassdoor, company sites) through SerpApi: 2 of 24 searches a run, for British Columbia. Needs `SERPAPI_KEY` |
-| Site Search | the recruiter's Boolean trick on 9 ATS sites (`site:jobs.ashbyhq.com ("software engineer" OR ...) (Vancouver OR Canada)`), past week, through Brave Search (`BRAVE_SEARCH_API_KEY`, 15 searches a run) or SerpApi |
+| Google Jobs | Google's job panel (LinkedIn, Indeed, Glassdoor, company sites) through SerpApi: 4 of 24 searches a run, for British Columbia. Needs `SERPAPI_KEY` |
 | Jobhive | [ats-scrapers](https://github.com/kalil0321/ats-scrapers)' open dataset (MIT): the hiring systems lockin has no reader for (Oracle, Eightfold, Dayforce, UKG, Rippling ...) and every Greenhouse, Lever, Ashby, BambooHR and iCIMS board, not just the watchlist's |
-| Job Bank | the federal Job Bank: each tech occupation (NOC code) and a few keywords, newest first; it also carries CivicJobs.ca (municipal) and other partner sites' postings |
-| BC Gov | the BC Public Service's own board |
 
 All of them read only what the sites publish to any visitor, at a polite pace, under the scanner's own name. A site
 that is down or has changed prints `WARNING <site>: not read (...)` and the run goes on. A job a site shares with an
 ATS board is kept once, with the ATS link. Turn one off with `enabled: false` under `sources.<name>` in `config.yaml`.
-A site that answers programs with a bot challenge (CivicJobs, LinkedIn, Indeed) is saying no, so lockin does not go
-there: their jobs arrive through Job Bank, Google Jobs and the employers' own boards.
+A site that answers programs with a bot challenge (LinkedIn, Indeed) is saying no, so lockin does not go there: their
+jobs arrive through Google Jobs and the employers' own boards.
 
-## Keys and secrets (all optional, all free)
+**Removed after four weeks of results (Nov 15 - Dec 12):** Job Bank (502 rows, 348 of them one reposter, almost all
+Score 1-2), BC Gov, Bay Street Oracle, HN, YC and Site Search (12 rows, one worth reading).
 
-Every source below is skipped, with a note in the log, until its secret exists. A secret is added the same way each time:
-GitHub, the `lockin` repo, **Settings**, **Secrets and variables**, **Actions**, **New repository secret**, then the name
-exactly as written and the value. Never paste a key into a file, an issue or a chat: only into that box.
+**Workday** counts requests per client address across every employer's tenant. lockin reads all Workday tenants in one
+lane, one request a second, and waits out a 429 for as long as Workday asks. Read faster, it was answered 429 and 107
+boards (BMO, CIBC, Cisco, Citi, Ciena ...) were set aside for weeks.
+
+## Keys and secrets (optional, free)
+
+A secret is added at GitHub, the `lockin` repo, **Settings**, **Secrets and variables**, **Actions**, **New repository
+secret**. Never paste a key into a file, an issue or a chat.
 
 | Secret | Turns on | Where to get it |
 |---|---|---|
-| `BRAVE_SEARCH_API_KEY` | Site Search, 15 searches a run | api-dashboard.search.brave.com: sign up, confirm the email, on the **Search** plan pick **Free** ($5 of credit every month, about 1,000 searches) and click **Activate**, **API Keys**, **Add API key**, copy it |
-| `SERPAPI_KEY` | Google Jobs (2 searches a run), and Site Search when there is no Brave key | serpapi.com: **Register** (free plan, 250 searches a month), confirm the email, **Api Key** in the dashboard, copy it |
-
-To check: Actions, **scan**, **Run workflow** with *Dry run* ticked. The log shows `Site Search: 15 of 45 searches this run,
-through Brave`, `Google Jobs: N postings` instead of "skipped".
+| `SERPAPI_KEY` | Google Jobs, 4 searches a run (skipped without it) | serpapi.com: **Register** (free plan, 250 searches a month), confirm the email, **Api Key** in the dashboard |
 
 ## What you edit
 
 | File | Purpose |
 |---|---|
-| `config.yaml` | every filter, the experience limit, the relevance rule, the Feed's property names |
+| `config.yaml` | every filter, the experience limit, the relevance rule, the notable employers, the Score floor, the Feed's property names |
 | `skills.yaml` | your skills and their aliases (the tools a posting is matched against) |
 | `gaps.yaml` | common tech terms you do not have yet (they count against the fit) |
 | `company_names.yaml` | display names for the Feed's Company column (`rbc: RBC`) |

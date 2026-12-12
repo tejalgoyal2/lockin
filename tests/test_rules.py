@@ -67,10 +67,10 @@ def test_generic_title_needs_two_of_the_owners_tools_in_a_full_description():
 
 
 def test_adjacent_title_needs_one_tool_or_technology():
-    assert rate("IT Support Analyst", FILLER + "Troubleshooting for our users.")[0] == E.R_NOT_TECH
-    assert rate("IT Support Analyst", FILLER + "Support Intune and Okta.")[0] is None
+    assert rate("QA Analyst", FILLER + "Troubleshooting for our users.")[0] == E.R_NOT_TECH
+    assert rate("QA Analyst", FILLER + "Test with Playwright and Postman.")[0] is None
     assert rate("Systems Analyst", FILLER + "Experience with SAP.")[0] is None        # a gap is still technology
-    assert rate("IT Support Analyst", "Help our users.")[0] is None                   # too short to rule it out
+    assert rate("QA Analyst", "Help our users.")[0] is None                   # too short to rule it out
 
 
 def test_core_title_is_doubted_only_when_it_is_ambiguous_and_the_description_has_no_tech_word():
@@ -107,9 +107,9 @@ def test_an_internship_is_kept_unless_it_requires_enrollment_and_scores_at_most_
     ("Junior Software Developer", STACK, 5),                                   # core 2 + skills 2 + entry 1
     ("Software Developer", STACK, 4),                                          # no level stated
     ("Software Developer", "Requirements:\n- Python and SQL\n- Java and Kafka\n", 3),        # 2 tools, 40 % of the stack
-    ("Java Developer", "Requirements:\n- Python and SQL\n- Java, Spring, Kafka and Go\n", 2),  # the title's stack is a gap
+    ("Kotlin Developer", "Requirements:\n- Python and SQL\n- Kotlin, Ktor, Kafka and Go\n", 2),  # the title's stack is a gap
     ("Software Developer", FILLER, 3),                                         # names no stack: not held against it
-    ("IT Administrator", STACK, 3),                                            # adjacent 1 + skills 2
+    ("QA Engineer", STACK, 3),                                                 # adjacent 1 + skills 2
     ("Solutions Engineer", STACK, 3),                                          # generic, but the description is his work
     ("Operations Analyst", FILLER + "SQL and Power BI dashboards.", 1),        # generic, half vouched for
     ("Software Developer", STACK + "2+ years of experience.", 2),              # 2 years: a long shot, whatever the fit
@@ -140,5 +140,27 @@ def test_the_postings_own_places_decide_the_province_tags():
 
 
 def test_kept_jobs_come_best_first():
-    a, b, c = rate("Software Developer")[1], rate("Junior Software Developer")[1], rate("IT Administrator")[1]
+    a, b, c = rate("Software Developer")[1], rate("Junior Software Developer")[1], rate("QA Engineer")[1]
     assert [j.rating for j in sorted([a, c, b], key=E.rank_key)] == [5, 4, 3]
+
+
+# --- employer ---------------------------------------------------------------------------------------------
+
+@pytest.mark.parametrize("name, notable", [
+    ("DoorDash", True), ("doordashcanada", True), ("Cisco Systems", True), ("Shopify Inc.", True),
+    ("Applied Materials", False), ("Metalogics", False), ("Acme", False),
+])
+def test_notable_employer(name, notable):
+    assert FILTERS.notable_employer(name) is notable
+
+
+def test_a_notable_employer_adds_one_point_but_never_lifts_a_capped_job():
+    def at(company, jd):
+        job = Job(company=company, title="Software Developer", location="Toronto, ON",
+                  url="https://boards.greenhouse.io/x/jobs/1", source="Greenhouse", first_seen=T, sources={"Greenhouse"},
+                  jd=jd, jd_status="ok")
+        assert E.apply_rules(job, CFG, FILTERS, SCORER) is None
+        return job.rating
+    partial = "Requirements:\n- Python and SQL\n- Kotlin and Kafka\n"
+    assert (at("acme", partial), at("doordashcanada", partial)) == (3, 4)
+    assert at("doordashcanada", STACK + "2+ years of experience.") == 2          # Exp 3 caps at 2

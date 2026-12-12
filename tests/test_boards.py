@@ -34,7 +34,7 @@ def test_board_from_a_posting_link(url, expected):
 @pytest.mark.parametrize("url", [
     "", "https://www.example.com/careers/1", "https://pinterestcareers.com/jobs/?gh_jid=123",
     "https://acme.wd5.myworkdayjobs.com/en-US/Careers",                  # the board's home, not a posting
-    "https://jobs.lever.co/acme", "https://boards.greenhouse.io/acme", "https://www.jobbank.gc.ca/jobsearch/jobposting/1",
+    "https://jobs.lever.co/acme", "https://boards.greenhouse.io/acme", "https://jobicy.com/jobs/1",
 ])
 def test_links_that_name_no_board_give_none(url):
     assert boards.board_from_url(url) is None

@@ -190,14 +190,19 @@ def fetch_all(jobs: list[Job], client, cache: JDCache, workers: int, filters: Fi
             job.url = r.live_url
         job.company_name = job.company_name or r.company_name
 
-    # A host that asks for slow requests (Job Bank: 5 s apart) gets a lane of its own. In the shared pool its jobs would each
-    # hold a worker while waiting for the host's turn, and a few hundred of them would leave no worker for anyone else.
-    slow_hosts = {h for h, d in (getattr(client, "host_delays", None) or {}).items() if d >= 1}
-    slow = [j for j in jobs if urlsplit(j.url).netloc in slow_hosts]
-    slow_ids = {id(j) for j in slow}
-    fast = [j for j in jobs if id(j) not in slow_ids]
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, ThreadPoolExecutor(max_workers=1) as lane:
-        lane_futures = [lane.submit(work, j) for j in slow]
+    # A slow lane (Workday: one request a second across every tenant) gets a thread of its own per lane. In the shared pool
+    # its jobs would each hold a worker while waiting for the lane's turn, and a few hundred of them would leave no worker
+    # for anyone else.
+    lane_of = getattr(client, "lane", lambda host: host)
+    gaps = {**(getattr(client, "host_delays", None) or {}), **(getattr(client, "group_delays", None) or {})}
+    slow: dict[str, list[Job]] = {}
+    fast: list[Job] = []
+    for j in jobs:
+        lane = lane_of(urlsplit(j.url).netloc)
+        (slow.setdefault(lane, []) if gaps.get(lane, 0) >= 1 else fast).append(j)
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, \
+            ThreadPoolExecutor(max_workers=max(1, len(slow))) as lanes:
+        lane_futures = [lanes.submit(lambda js: [work(j) for j in js], js) for js in slow.values()]
         list(pool.map(work, fast))
         for fut in lane_futures:
             fut.result()
@@ -327,6 +332,7 @@ def apply_rules(job: Job, cfg: dict, filters: Filters, scorer: Scorer) -> str | 
     if not job.provinces:                    # a Workday "N Locations" row resolved in phase 2, or a bare "Canada"
         job.provinces = filters.provinces(job.location, job.title) or ["Canada"]
     job.role = filters.role_tier(job.title) or "generic"
+    job.notable = filters.notable_employer(job.company, job.company_name)
     jdcfg = cfg["jd"]
     notes = [rating.INTERN] if job.student else []
     if job.jd_status == "ok":

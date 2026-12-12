@@ -11,7 +11,7 @@ SCORER = Scorer.load()
 POOL = [
     # Languages
     "Python", "SQL", "T-SQL", "JavaScript", "TypeScript", "C#", "Rust", "C/C++", "PowerShell", "Bash", "R",
-    "Power Fx", "HTML/CSS",
+    "HTML/CSS", "Java", "Spring Boot", "Angular",
     # Frontend
     "React", "Next.js", "Tailwind CSS", "Vite", "Canvas API", "Cytoscape.js", "Framer Motion", "Recharts",
     "responsive design", "SSR",
@@ -36,8 +36,7 @@ POOL = [
     "GitHub", "Bitbucket", "Linux", "Cloudflare Workers", "Cloudflare Pages", "Vercel", "Playwright",
     "test automation", "automated testing", "regression testing", "GitHub Copilot",
     # Process / tools
-    "Agile", "Scrum", "Kanban", "Jira", "Confluence", "ServiceNow", "Power Apps", "Power Automate", "Appian",
-    "MuleSoft", "code review", "debugging", "troubleshooting", "root cause analysis", "technical documentation",
+    "Agile", "Scrum", "Kanban", "Jira", "Confluence", "ServiceNow", "code review", "debugging", "troubleshooting", "root cause analysis", "technical documentation",
     "requirements gathering", "UAT",
     # Security
     "CrowdStrike Falcon", "LogScale", "SIEM", "EDR", "detection engineering", "incident response", "MITRE ATT&CK",

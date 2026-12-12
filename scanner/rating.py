@@ -16,6 +16,7 @@ Score = role + skills + level, cut down by what makes an application unlikely to
           0  anything else
   level   1  entry level: asks for under a year, or says new grad / junior / intern
           0  asks for 1-2 years, or states nothing
+  employer 1 a notable employer (config employers.notable: big tech, well-funded product companies)
 
   5 points -> 5, 4 -> 4, 3 -> 3, 2 -> 2, fewer -> 1. Then the caps: a posting that asks for 2 years is at most a 2,
   one with no readable description at most a 2 (nothing confirms the fit), a talent pool at most a 2, and one that
@@ -66,7 +67,7 @@ def score(job: Job) -> int:
     role = ROLE_POINTS.get(job.role, 0)
     if job.role == "generic" and skills == 2:
         role = 1
-    value = max(1, min(5, role + skills + (1 if job.exp == 1 else 0)))
+    value = max(1, min(5, role + skills + (1 if job.exp == 1 else 0) + (1 if job.notable else 0)))
     if PENG in job.notes:
         return 1
     if job.exp == 3 or NO_JD in job.notes or POOL in job.notes:

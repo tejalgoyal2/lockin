@@ -63,6 +63,7 @@ class Filters:
     other_area: list = field(default_factory=list)  # patterns for a province the owner does not want
     drop_other_areas: bool = False
     title_generic: list = field(default_factory=list)   # the generic part of title_weak (engineer, analyst, specialist ...)
+    notable: list = field(default_factory=list)         # employers.notable: (letters only, whole-word pattern)
 
     @classmethod
     def from_config(cls, cfg: dict) -> "Filters":
@@ -76,6 +77,8 @@ class Filters:
             title_weak=(_prefix(title["weak"]) + _words(title.get("weak_words")) + _words(title.get("weak_words_cs"), 0)
                         + _prefix(title.get("generic"))),
             title_generic=_prefix(title.get("generic")),
+            notable=[(re.sub(r"[^a-z0-9]", "", fold(n)), re.compile(r"\b" + re.escape(fold(n)) + r"\b"))
+                     for n in (cfg.get("employers") or {}).get("notable") or []],
             title_exclude=(
                 _prefix(title["exclude"])
                 + _words(title.get("exclude_words"))
@@ -211,6 +214,17 @@ class Filters:
         if _any(self.title_strong, title):
             return "strong"
         return "weak" if _any(self.title_weak, title) else None
+
+    def notable_employer(self, *names: str) -> bool:
+        """The company is on employers.notable: as a whole word in a readable name ("DoorDash Canada", "Cisco Systems"),
+        or, for a name of 5+ letters, at the start of an ATS slug ("doordashcanada"). "Applied Materials" is not Apple."""
+        for name in names:
+            text = fold(re.sub(r"[-_.]+", " ", name or ""))
+            slug = re.sub(r"[^a-z0-9]", "", text)
+            for word, pat in self.notable:
+                if pat.search(text) or (len(word) >= 5 and slug.startswith(word)):
+                    return True
+        return False
 
     def role_tier(self, title: str) -> str | None:
         """How close the title is to the roles the owner targets: "core" (software, data, ML, cloud, security ...),

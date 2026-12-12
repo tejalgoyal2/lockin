@@ -101,6 +101,8 @@ class BoardStore:
             if k in self.health:
                 self.health[k] = {"fails": 0, "last_ok": today.isoformat()}
             return
+        if "429" in error:              # rate-limited: our pace, not the board. Retried next run, never rested
+            return
         h = self.health.setdefault(k, {"fails": 0})
         h["fails"] = h.get("fails", 0) + 1
         h["last_fail"], h["error"] = today.isoformat(), error[:120]

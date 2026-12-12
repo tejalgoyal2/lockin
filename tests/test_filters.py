@@ -160,7 +160,8 @@ def test_the_place_shown_is_the_first_in_the_owners_order(filters):
 
 @pytest.mark.parametrize("title, tier", [
     ("Software Developer", "core"), ("Data Scientist", "core"), ("Marketing Data Analyst", "core"),
-    ("IT Analyst", "adjacent"), ("Junior Systems Analyst", "adjacent"), ("QA Engineer", "adjacent"),
+    ("QA Analyst", "adjacent"), ("Junior Systems Analyst", "adjacent"), ("QA Engineer", "adjacent"),
+    ("IT Support Analyst", "generic"), ("Help Desk Technician", None), ("Network Administrator", None),
     ("Treasury Analyst", "generic"), ("Solutions Engineer", "generic"), ("2027 Graduate Program, Enterprise Solutions", "generic"),
     ("Registered Nurse", None),
 ])

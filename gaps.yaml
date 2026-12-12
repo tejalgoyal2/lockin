@@ -2,7 +2,6 @@
 # Same entry format as skills.yaml. Move a term to skills.yaml once you have it: a term must never be both
 # (tests/test_skill_matching.py checks that no gap or context alias matches a skill).
 terms:
-  - {name: Java, aliases: [Java]}
   # Plain "Go" is also an English word, so it only counts in a language list ("such as Go, Python, or Java").
   - name: Go
     aliases: [Golang, Go/Golang, Go programming]
@@ -10,13 +9,10 @@ terms:
             '[,/(]\s*Go(?![A-Za-z])(?!\s+(?:to|beyond|ahead|live|above|the|for)\b)']
   - {name: Kotlin, aliases: [Kotlin]}
   - {name: Scala, aliases: [Scala]}
-  - {name: Swift, aliases: [Swift], cs: true}
   - {name: Ruby, aliases: [Ruby, Ruby on Rails, Rails], cs: true}
   - {name: PHP, aliases: [PHP]}
-  - {name: Angular, aliases: [Angular, AngularJS]}
   - {name: Vue, aliases: [Vue, Vue.js, VueJS]}
   - {name: Django, aliases: [Django]}
-  - {name: Spring, aliases: [Spring Boot, Spring Framework]}
   - {name: MySQL, aliases: [MySQL]}
   - {name: Oracle, aliases: [Oracle], cs: true}
   - {name: Elasticsearch, aliases: [Elasticsearch, OpenSearch]}
@@ -24,7 +20,6 @@ terms:
   - {name: Cassandra, aliases: [Cassandra]}
   - {name: GCP, aliases: [GCP, Google Cloud]}
   - {name: microservices, aliases: [microservices, microservice]}
-  - {name: distributed systems, aliases: [distributed systems, distributed system]}
   - {name: Kafka, aliases: [Kafka]}
   - {name: RabbitMQ, aliases: [RabbitMQ]}
   - {name: gRPC, aliases: [gRPC]}
@@ -46,8 +41,6 @@ terms:
   - {name: Selenium, aliases: [Selenium]}
   - {name: Cypress, aliases: [Cypress]}
   - {name: JUnit, aliases: [JUnit]}
-  - {name: unit testing, aliases: [unit testing, unit tests, unit test]}
-  - {name: integration testing, aliases: [integration testing, integration tests]}
   - {name: VBA, aliases: [VBA], cs: true}
   - {name: SAS, aliases: [SAS], cs: true}
   # --- added after the first live run ---
@@ -112,5 +105,4 @@ context:
   - {name: SDLC, aliases: [SDLC, software development life cycle, software development lifecycle]}
   - {name: feature engineering, aliases: [feature engineering]}
   - {name: exploratory data analysis, aliases: [exploratory data analysis, EDA], cs: false}
-  - {name: AI agents, aliases: [AI agents, agentic, agent orchestration, multi-agent]}
   - {name: cybersecurity, aliases: [cybersecurity, cyber security, information security, AI security]}

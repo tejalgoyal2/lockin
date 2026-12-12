@@ -30,6 +30,7 @@ LABEL = {"greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby", "workda
          "smartrecruiters": "SmartRecruiters", "phenom": "Phenom", "successfactors": "SuccessFactors",
          "icims": "iCIMS"}
 WORKDAY_PAGE = 20          # Workday's maximum page size
+_STALE = re.compile(r"Posted 30\+ Days Ago", re.IGNORECASE)
 WORKDAY_MAX_PAGES = 100    # 1,000 postings per tenant (TD lists ~950 Canadian ones)
 WORKDAY_MAX_PAGES_FULL = 50  # no country facet: read up to 1,000 postings (~20 s at the polite pace)
 SR_PAGE = 100
@@ -305,6 +306,8 @@ def _fetch_workday(board: Board, client, now: datetime, budget: float = BOARD_SE
         postings += got
         if len(got) < WORKDAY_PAGE:
             break
+        if all(_STALE.fullmatch((j.get("postedOn") or "").strip()) for j in got):
+            break                         # newest first: a page of postings all 30+ days old ends what any window needs
     if postings and not any(j.get("postedOn") for j in postings):
         _date_undated_workday(board, postings, client, want, started, budget)
     return parse_workday(board, postings, now, canada=found is not None)
@@ -367,8 +370,13 @@ def fetch_all(boards: Iterable[Board], client, *, workers: int = 6, now: datetim
                 log.warning("watchlist: %s/%s took %d s", board.ats, board.slug, time.monotonic() - started)
 
     records, failed = [], []
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        for board, recs, err in pool.map(one, boards):
+    # Every Workday tenant shares one rate limit (the client's Workday lane): its boards are read one after another by a
+    # worker of their own, so a board's time budget is spent on its own requests, not on waiting for the others' turn.
+    workday = [b for b in boards if b.ats == "workday"]
+    rest = [b for b in boards if b.ats != "workday"]
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool, ThreadPoolExecutor(max_workers=1) as lane:
+        lane_done = lane.submit(lambda: [one(b) for b in workday])
+        for board, recs, err in [*pool.map(one, rest), *lane_done.result()]:
             if err:
                 failed.append((board, err))
             records += recs

@@ -20,99 +20,32 @@ sources:
     # Simplify's internship list (same format; about 450 open Canadian internships and co-ops). Its rows are tagged
     # Internship, never "new grad". Remove the line to read the new-grad list only.
     internships_url: https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json
+    newgrad_lists:          # lists in the same format, every row a new-grad role (rows tagged new grad, no category filter)
+      - https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/.github/scripts/listings.json
     categories:             # Simplify has used a few spellings for the same buckets
       - Software
       - Software Engineering
       - AI/ML/Data
       - Data Science, AI & Machine Learning
 
-  yc:                      # Y Combinator's job pages (ycombinator.com/jobs); postings asking 3+ years are skipped up front
-    enabled: true
-    pages: [canada, toronto, vancouver]     # /jobs/location/<page>
   builtin:                 # Built In Vancouver: entry-level cards by category (builtinvancouver.org)
     enabled: true
     base_url: https://builtinvancouver.org
     paths: [/jobs/dev-engineering/entry-level, /jobs/data-analytics/entry-level, /jobs/entry-level]
     max_pages: 3           # per path; a page with nothing inside the freshness window ends the walk earlier
-  baystreet:               # Bay Street Oracle: capital-markets jobs (a few quant / data / software roles among them)
-    enabled: true
-    sitemap_url: https://www.baystreetoracle.ca/jobs/sitemap.xml
-  hn:                      # the monthly "Ask HN: Who is hiring?" thread (Algolia HN API)
-    enabled: true
-  jobbank:                 # Job Bank (jobbank.gc.ca): the federal job board; its results also carry the partner sites' postings,
-                           # CivicJobs.ca (municipal jobs) among them. Each occupation and keyword is paged 25 at a time, newest first
-    enabled: true
-    max_days: 5            # a normal run asks for the last 5 days only (runs are 8 h apart; seen.json remembers the rest, and 5 days survives a dropped run or two).
-                           # --since N / the Actions input since_days asks for the full N days instead
-    max_pages: 12          # results pages per search (300 postings)
-    max_queries: 200       # requests per run, 5 s apart (17 minutes at the very most)
-    nocs:                  # NOC 2021 occupation codes
-      - "21211"            # data scientists
-      - "21210"            # mathematicians, statisticians and actuaries
-      - "21220"            # cybersecurity specialists
-      - "21221"            # business systems specialists
-      - "21222"            # information systems specialists
-      - "21223"            # database analysts and data administrators
-      - "21230"            # computer systems developers and programmers
-      - "21231"            # software engineers and designers
-      - "21232"            # software developers and programmers
-      - "21233"            # web designers
-      - "21234"            # web developers and programmers
-      - "22220"            # computer network and web technicians
-      - "22221"            # user support technicians
-      - "22222"            # information systems testing technicians
-      - "21311"            # computer engineers (except software engineers and designers)
-    terms:                 # keywords for roles filed under other occupations
-      - data analyst
-      - business intelligence
-      - devops
-      - cloud
-      - machine learning
-      - qa analyst
-      - gis analyst
-      - technical analyst
-      - application
-      - programmer analyst
-      - software
-      - programmer
-      - web developer
-      - database
-      - network administrator
-      - cybersecurity
-      - it support
-      - help desk
-      - quality assurance
-      - embedded
-      - python
-      - java
   jobicy:                  # Jobicy: remote jobs open to Canada (public JSON API, no key; one request an hour per query is its limit)
     enabled: true
   googlejobs:              # Google for Jobs through SerpApi: LinkedIn, Indeed, Glassdoor and company-site postings, each with its full
                            # description. Free key (serpapi.com, 250 searches a month) -> secret SERPAPI_KEY; skipped without it
     enabled: true
     location: British Columbia, Canada     # Google's place for the search (remote jobs open to it come too)
-    queries_per_run: 2     # SerpApi's free 250 a month is shared with Site Search: (2 + 2) x 2 runs a day x 30 days = 240
+    queries_per_run: 4     # SerpApi's free 250 a month: 4 x 2 runs a day x 30 days = 240
     terms: [junior software developer, software engineer new grad, entry level software engineer, junior data analyst,
             data engineer, junior python developer, full stack developer, cybersecurity analyst, IT support analyst,
             machine learning engineer, devops engineer, QA automation engineer, business intelligence analyst,
             junior web developer, cloud engineer, software developer co-op new graduate, systems analyst, AI engineer,
             technical support engineer, application support analyst, data scientist, junior backend developer,
             database administrator, network engineer]
-  sitesearch:              # the recruiter's Boolean trick on the ATS sites (site:jobs.ashbyhq.com ("software engineer" OR ...) Canada),
-                           # run through a search API: Brave (BRAVE_SEARCH_API_KEY, ~1,000 free searches a month) or SerpApi
-                           # (SERPAPI_KEY, shared with Google Jobs). Skipped without either key
-    enabled: true
-    brave_per_run: 15      # 15 x 2 runs a day x 30 days = 900 of Brave's ~1,000 free a month
-    serpapi_per_run: 2     # only when there is no Brave key
-    hosts: [jobs.ashbyhq.com, jobs.lever.co, job-boards.greenhouse.io, boards.greenhouse.io, apply.workable.com,
-            myworkdayjobs.com, bamboohr.com, jobs.smartrecruiters.com, icims.com]
-    titles:
-      - '("software engineer" OR "software developer" OR "full stack" OR "backend" OR "frontend")'
-      - '("junior" OR "new grad" OR "entry level" OR "graduate" OR "associate") (developer OR engineer OR analyst)'
-      - '("data analyst" OR "data engineer" OR "data scientist" OR "machine learning" OR "AI engineer")'
-      - '("IT support" OR "IT analyst" OR "systems administrator" OR "help desk" OR "technical support")'
-      - '("security analyst" OR "cybersecurity" OR "devops" OR "cloud engineer" OR "QA" OR "automation")'
-    where: '(Vancouver OR "British Columbia" OR Burnaby OR Victoria OR "Remote Canada" OR Canada)'
   jobhive:                 # ats-scrapers' open dataset (MIT, free, no key): daily snapshots of the hiring systems lockin has no reader
                            # for. Each snapshot is downloaded, its Canadian rows inside the window kept, the description used as the JD.
                            # Greenhouse, Lever, Ashby, BambooHR and iCIMS are read too: the dataset covers every board on them, not
@@ -121,8 +54,6 @@ sources:
     enabled: true
     systems: [oracle, smartrecruiters, eightfold, dayforce, ukg, rippling, jazzhr, breezy, cornerstone, phenom, jobvite,
               recruitee, teamtailor, taleo, adp, workable, gem, greenhouse, lever, ashby, bamboohr, icims, uber, apple]
-  bcgov:                   # BC Public Service: the provincial government's own job board (one table, about 80 postings)
-    enabled: true
   watchlist:               # employers read directly on every run (watchlist.yaml); see scanner/sources/watchlist.py
     enabled: true
     path: watchlist.yaml
@@ -266,45 +197,26 @@ title:
     - new grad
     - rotational
     - early career
-  weak:
+  weak:                  # another tech role next to the owner's: kept when the description names a tool or technology
     - test
     - technical
-    - technology           # "Graduate Rotational Program (Technology)": a weak word, so the JD must show a skill fit
-    - network              # "Network Administrator" / "Network Operations": entry-level IT the audit showed was lost
-    - systems
-    - sysadmin
-    - help desk
-    - helpdesk
-    - service desk
-    - desktop support
-    - information technology
+    - technology           # "Graduate Rotational Program (Technology)"
+    - systems              # "Systems Analyst", "Systems Engineer"
     - information systems
     - computer
-    - informatics
     - firmware
     - embedded
-    - hardware
-    - robotics
-    - system administrator
-    - systems administrator
-    - network administrator
-    - server administrator
-    - linux administrator
-    - windows administrator
     - integration
   weak_words:
     - QA
-    - web                  # "Web Designer", "CMS and Web Administrator" (whole word: not "Webber")
-  weak_words_cs:         # short acronyms, upper case only ("IT Support", not "it")
-    - IT
+    - web                  # "Web Designer" (whole word: not "Webber")
+  weak_words_cs:         # short acronyms, upper case only
     - SQL
     - API
     - ETL
-    - DBA
-    - UX
-    - UI
     - SDET
-    - NOC
+  # IT operations (help desk, service desk, desktop support, system / network administration, NOC) is not on the owner's
+  # path (larp-resume: software, AI, data engineering): those titles name no tier above and are not read at all.
   exclude:
     - senior
     - supervisor
@@ -433,6 +345,35 @@ company:
     - mthree                 # train-and-place program, every variant ("mthree Recruiting Portal", ...)
     - liftedsolutions        # AI-training gig work
     - liftedanupworkcompany  # same company under its SmartRecruiters slug
+    # staffing agencies and reposters: the same job is on the employer's own board, or it is a placement pool
+    - actalent
+    - teksystems
+    - inabia
+    - apexsystems
+    - roberthalf
+    - insightglobal
+    - randstad
+    - adecco
+    - procom
+    - kforce
+    - hays
+    - mercor                 # AI-training gig work
+    - workada                # reposted Job Bank listings
+    - crossover
+
+employers:
+  # Employers whose entry-level jobs are worth a look even when the description matches only part of your stack: big tech,
+  # well-funded product companies, the names a recruiter recognises on a first job. One point on the Score (scanner/
+  # rating.py); the caps still apply. Matched as a word inside the company name, case and punctuation ignored. Edit freely.
+  notable: [google, microsoft, amazon, aws, meta, apple, nvidia, amd, intel, qualcomm, ibm, oracle, salesforce, sap, adobe,
+            cisco, hp, dell, snapchat, ericsson, nokia, ciena, opentext, shopify, doordash, uber, lyft, airbnb, stripe, square,
+            atlassian, databricks, snowflake, cohere, wealthsimple, coinbase, robinhood, affirm, instacart, pinterest, reddit,
+            quora, spotify, netflix, bloomberg, electronic arts, ubisoft, clio, hootsuite, visier, 1password, faire,
+            thinkific, trulioo, canva, figma, notion, gitlab, github, cloudflare, datadog, twilio, okta, crowdstrike,
+            palo alto networks, fortinet, zscaler, autodesk, workday, servicenow, intuit, paypal, ebay, expedia, booking,
+            tesla, waymo, anthropic, openai, deepmind, mistral, scale ai, huggingface, arista, samsung, sony,
+            tenstorrent, kinaxis, d2l, lightspeed, nuvei, dapper labs, benevity, absorb, neo financial, top hat,
+            wattpad, cisco meraki, fireworks ai, perplexity, ramp, brex, plaid, vercel, supabase, canonical, red hat]
 
 language:
   drop_french_titles: true
@@ -452,8 +393,9 @@ jd:
   enabled: true
   workers: 8                 # thread pool; the client still enforces per-host/per-ATS limits
   request_delay: 0.3         # seconds between requests to one host
-  host_delays:               # hosts that ask for more: Job Bank's robots.txt has Crawl-delay 5
-    www.jobbank.gc.ca: 5
+  group_delays:              # hosts behind one shared rate limit: one lane, this many seconds between requests
+    myworkdayjobs.com: 1.0   # Workday counts requests per client address across every tenant; faster than this it
+                             # answers 429 and the boards that fail three runs in a row rest for weeks
   max_per_ats: 5
   cache_dir: .cache/jd       # successful fetches are cached by URL
   cache_ttl_days: 10         # longer than the freshness window: a job still in the window is not downloaded again
@@ -464,7 +406,7 @@ jd:
     generic_min_skills: 2    # a generic title (Analyst, Engineer, Specialist) is kept only when a full description names this many
                              # of the tools in skills.yaml (process words such as Agile do not count); one for a short description
     core_always: '\b(?:software|developer|programmer|devops|sre|full[\s-]?stack|back[\s-]?end|front[\s-]?end|cyber\w*|machine learning|database)\b'
-                             # titles that are a tech job whatever the description says (Job Bank postings name no tools)
+                             # titles that are a tech job whatever the description says (some postings name no tools)
   no_jd_title_exclude:       # a generic title whose description could not be read is kept as a low score, except these
     - warehouse              # words: they name a field that is plainly not tech
     - retail
@@ -482,7 +424,8 @@ jd:
 
 notion:
   api_version: "2026-03-11"   # Notion-Version header; 2026-03-11 renamed `archived` to `in_trash`
-  daily_cap: 500              # at most this many rows written per run, best Score first: a safety valve, not a filter
+  min_score: 4                # only jobs scoring at least this reach the Feed; the rest stay in reports/latest.md
+  daily_cap: 60               # at most this many rows written per run, best first: a safety valve
   verify_readback_min_chars: 4000   # after writing, read back a JD at least this long and compare lengths
   # Property names exactly as they appear in the Feed (every one is required; README "Setup" has the types). The
   # scanner never writes `interested` / `apply` / `done_del`. At the start of each run it trashes the rows whose

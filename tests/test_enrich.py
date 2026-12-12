@@ -126,18 +126,21 @@ def test_simplify_name_wins_over_the_ats_name():
     assert j.company_name == "Simplify Name"
 
 
-def test_a_slow_host_gets_its_own_lane_and_does_not_hold_up_the_others():
+def test_every_workday_tenant_shares_one_slow_lane_and_does_not_hold_up_the_others():
     import threading
     import time as _time
+    from scanner.net import PoliteClient
     started = []
+    lanes = PoliteClient(group_delays={"myworkdayjobs.com": 1.0})
 
     class Slow(FakeClient):
-        host_delays = {"www.jobbank.gc.ca": 5}
+        group_delays = lanes.group_delays
+        lane = staticmethod(lanes.lane)
 
         def _hit(self, url):
             started.append((threading.current_thread().name, url, _time.monotonic()))
-            if "jobbank" in url:
-                _time.sleep(0.2)                                   # the host's turn
+            if "myworkdayjobs" in url:
+                _time.sleep(0.2)                                   # the lane's turn
             raise requests.HTTPError(response=type("R", (), {"status_code": 500})())
 
         def get(self, url, ats_name, **kw):
@@ -146,13 +149,51 @@ def test_a_slow_host_gets_its_own_lane_and_does_not_hold_up_the_others():
         def get_json(self, url, ats_name, **kw):
             self._hit(url)
 
-    jobs = [job(url=f"https://www.jobbank.gc.ca/jobsearch/jobposting/{i}", source="Job Bank") for i in range(5)]
+        def post_json(self, url, ats_name, **kw):
+            self._hit(url)
+
+    jobs = [job(url=f"https://{t}.wd3.myworkdayjobs.com/ext/job/Toronto/Dev_R{i}", source="Workday")
+            for i, t in enumerate(["acme", "bmo", "td", "rbc"])]
     jobs += [gh(i) for i in range(20, 26)]
     t0 = _time.monotonic()
     E.fetch_all(jobs, Slow({}), NOCACHE, workers=4)
-    fast_done = max(t for _, u, t in started if "jobbank" not in u) - t0
-    slow_threads = {n for n, u, _ in started if "jobbank" in u}
-    assert len(slow_threads) == 1 and fast_done < 0.5            # one lane for Job Bank; the Greenhouse jobs did not wait for it
+    fast_done = max(t for _, u, t in started if "myworkdayjobs" not in u) - t0
+    slow_threads = {n for n, u, _ in started if "myworkdayjobs" in u}
+    assert len(slow_threads) == 1 and fast_done < 0.5           # four tenants, one lane; Greenhouse did not wait
+
+
+def test_a_429_waits_and_retries_in_the_shared_lane(monkeypatch):
+    from scanner import net
+    calls, slept = [], []
+    monkeypatch.setattr(net.time, "sleep", slept.append)
+
+    class R:
+        def __init__(self, code, headers=None):
+            self.status_code, self.headers = code, headers or {}
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise requests.HTTPError(response=self)
+
+        def json(self):
+            return {"ok": True}
+
+    answers = [R(429, {"Retry-After": "7"}), R(429), R(200)]
+    monkeypatch.setattr(net.requests, "post", lambda *a, **k: (calls.append(a[0]), answers.pop(0))[1])
+    c = net.PoliteClient(delay=0, group_delays={"myworkdayjobs.com": 0})
+    assert c.post_json("https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs", "Workday") == {"ok": True}
+    assert len(calls) == 3 and slept == [7.0, 30.0]                 # Retry-After, then 15 s doubled for the second try
+
+
+def test_a_board_that_is_rate_limited_never_rests():
+    from datetime import date
+    from scanner.boards import BoardStore
+    from scanner.sources.watchlist import Board
+    store = BoardStore("/nonexistent/boards.json")
+    b = Board("workday", "bmo.wd3/External")
+    for _ in range(5):
+        store.record_read(b, "HTTPError: 429 Client Error: Too Many Requests", date(2026, 12, 1))
+    assert store.due(b, date(2026, 12, 2)) and not store.health
 
 
 LONG_FILLER = "We are a friendly team that values collaboration, ownership and clear communication in everything we do. " * 8

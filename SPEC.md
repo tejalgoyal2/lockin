@@ -23,15 +23,17 @@ secret `APPLIED_KEY`).
 |---|---|---|
 | Dataset | Feashliaa/job-board-data: Workday, Greenhouse, Lever, Ashby, BambooHR, iCIMS, Paylocity | daily |
 | Dataset | Jobhive (ats-scrapers): 24 hiring systems lockin has no reader for, plus every board on the ones it has | daily |
-| Lists | SimplifyJobs new-grad and internship lists | hours |
+| Lists | SimplifyJobs new-grad and internship lists, vanshb03/New-Grad-2027 (short links resolved to the ATS) | hours |
 | Live boards | `watchlist.yaml` + `watchlist.auto.yaml`: 220+ employers on Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Phenom, SuccessFactors, iCIMS | live |
-| Sites | Job Bank, BC Public Service, YC, Built In Vancouver, Bay Street Oracle, HN "Who is hiring", Jobicy | live |
-| Search APIs | Google Jobs (SerpApi), Site Search on 9 ATS hosts (Brave or SerpApi) | live, a few queries a run |
+| Sites | Built In Vancouver, Jobicy | live |
+| Search API | Google Jobs (SerpApi), 4 queries a run | live |
 
 The watchlist grows by itself: every Canadian posting links to its employer's board; the busiest boards not yet
 listed are read once and added when they list Canadian jobs that pass the title filters (`scanner/boards.py`). A
-board that fails three reads in a row rests for 1, 2, then 4 weeks. Sites that answer programs with a bot challenge
-are not read at all.
+board that fails three reads in a row rests for 1, 2, then 4 weeks; a 429 is never counted as a failure, because it
+means lockin was too fast. Every Workday tenant sits behind one rate limit, so all of them share one lane (one request a
+second, `jd.group_delays`) and their boards are read one after another. Sites that answer programs with a bot challenge
+are not read at all. Staffing agencies and reposters are on the company blocklist.
 
 ## 3. Phase 1: title and location (no network)
 
@@ -95,6 +97,7 @@ posting a 1); 2 = 1-2 years, or no number; 3 = 2 years.
 | role | core 2, adjacent 1, generic 0 (1 when skills = 2: the description is plainly his work) |
 | skills | 2: 4+ tools matched and Fit >= 60 %. 1: 2+ tools and Fit >= 40 %; or a core title whose description names at most 2 tech terms (no stack stated, so nothing to hold against it). 0 otherwise |
 | level | 1 when Exp = 1 |
+| employer | 1 when the company is on `employers.notable` (whole word in its name, or the start of an ATS slug of 5+ letters) |
 
 Caps: Exp 3, no description, or a talent pool: at most 2. P.Eng required: 1. An intern / co-op role: at most 3 unless
 it says graduates may apply.
@@ -108,7 +111,7 @@ it counts reviewed and picked rows per Score, and the pick rate should rise with
 
 Feed columns: Name, Company, Score, Exp, Province (multi-select), Posted, Link, JD, and the owner's A / I / done-del.
 The scanner validates the schema before scanning, never writes the three checkboxes, writes the best jobs first
-(Score, then Exp, then newest) up to `notion.daily_cap`, and reads one long JD back to verify it. Rows with `done-del`
+(Score, then Exp, then newest) among those scoring at least `notion.min_score` (4), up to `notion.daily_cap`, and reads one long JD back to verify it. Rows with `done-del`
 ticked are counted in `state/feedback.json` and trashed at the start of the next run; `seen.json` keeps them from
 returning. Notion IDs and the token never appear in logs or the repo.
 

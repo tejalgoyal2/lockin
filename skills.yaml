@@ -31,7 +31,6 @@ clusters:
       regex: ['(?<![\w&/-])R(?=\s*(?:,|/|\band\b|\bor\b)\s*(?:Python|SQL|SAS|Stata|SPSS|MATLAB|Julia|Scala|Java|Excel|Power BI|Tableau|Spark|PySpark)\b)',
               '\b(?:Python|SQL|SAS|Stata|SPSS|MATLAB|Julia|Scala|Java|Excel|Power BI|Tableau|Spark|PySpark)\s*(?:,|/|\band\b|\bor\b)\s*R(?![\w&''’/-])(?!\.\w)',
               '\b(?i:in|using|with|such as|like|including)\s+R(?=\s*(?:[,;)]|\.(?:\s|$)|\s+(?:or|and|to|for|programming|language|Shiny)\b|$))']
-    - {name: Power Fx, aliases: [Power Fx, PowerFx]}
     - {name: HTML/CSS, aliases: [HTML, HTML5, CSS, CSS3, "HTML/CSS", SCSS, Sass], cs: true}
     # --- frontend
     - name: React
@@ -84,11 +83,17 @@ clusters:
     - {name: regression testing, aliases: [regression testing, regression tests, regression test suite]}
     - {name: GitHub Copilot, aliases: [GitHub Copilot]}     # not Microsoft (365) Copilot
     - {name: Streamlit, aliases: [Streamlit]}
-    # --- low-code / integration platforms (full weight)
-    - {name: Power Apps, aliases: [Power Apps, PowerApps, Power Platform]}
-    - {name: Power Automate, aliases: [Power Automate, Microsoft Flow]}
-    - {name: Appian, aliases: [Appian]}
-    - {name: MuleSoft, aliases: [MuleSoft]}
+    # --- from the larp-resume skills inventory (Clearance: Java / Spring Boot / Angular; Nib: Swift)
+    - {name: Java, aliases: [Java]}
+    - {name: Spring Boot, aliases: [Spring Boot, Spring Framework]}
+    - {name: Angular, aliases: [Angular, AngularJS]}
+    - {name: Swift, aliases: [Swift], cs: true}
+    - {name: Flyway, aliases: [Flyway]}
+    - {name: three.js, aliases: [three.js, threejs, Three.js, WebGL]}
+    - {name: unit testing, aliases: [unit testing, unit tests, unit test]}
+    - {name: integration testing, aliases: [integration testing, integration tests, end-to-end testing, E2E testing, end-to-end tests]}
+    - {name: distributed systems, aliases: [distributed systems, distributed system]}
+    - {name: OpenAI API, aliases: [OpenAI API, OpenAI]}
   data:
     - {name: SQL, aliases: [SQL]}
     - {name: T-SQL, aliases: [T-SQL, TSQL, Transact-SQL]}
@@ -161,6 +166,8 @@ clusters:
     - {name: OCR, aliases: [Tesseract, OCR, optical character recognition]}
     - {name: model quantization, aliases: [model quantization, quantization]}
     - {name: CUDA, aliases: [CUDA]}
+    - {name: LightGBM, aliases: [LightGBM, XGBoost, gradient boosting]}
+    - {name: agentic AI, aliases: [agentic AI, AI agents, multi-agent, multi-agent systems, agent orchestration, agentic workflows]}
   security:
     - {name: CrowdStrike, aliases: [CrowdStrike, CrowdStrike Falcon]}
     - {name: LogScale, aliases: [LogScale, Humio]}
@@ -174,6 +181,10 @@ clusters:
     - {name: RBAC, aliases: [RBAC, role-based access control, role based access control]}
     - {name: MFA, aliases: [multi-factor authentication, multifactor authentication, 2FA], regex: ['\bMFA\b']}
     - {name: zero trust, aliases: [zero trust, zero-trust]}
+    - {name: Google SecOps, aliases: [Google SecOps, Chronicle SIEM, Google Chronicle]}
+    - {name: Tenable, aliases: [Tenable, Nessus]}
+    - {name: SAML / OAuth, aliases: [SAML, OAuth, OIDC, OpenID Connect, single sign-on, SSO]}
+    - {name: Active Directory, aliases: [Active Directory]}
   # Ways of working: half weight in Fit (PROCESS_WEIGHT), never counted as a tool.
   process:
     - {name: Agile, aliases: [Agile, Scrum, Kanban, sprint, sprints]}

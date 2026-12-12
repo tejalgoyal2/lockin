@@ -33,7 +33,7 @@ def test_alias_matching(scorer, jd, skill):
 def test_word_boundaries_do_not_leak(scorer):
     fit = scorer.evaluate("JavaScript only. Also MySQL and PostgreSQL.")
     assert "JavaScript" in fit.matched
-    assert "Java" in scorer.evaluate("Java developer").gaps
+    assert "Java" in scorer.evaluate("Java developer").matched
     assert "Java" not in fit.gaps          # JavaScript is not Java
     assert "SQL" not in fit.matched        # MySQL / PostgreSQL do not count as bare SQL
     assert "MySQL" in fit.gaps
@@ -49,15 +49,15 @@ def test_case_sensitive_words(scorer):
 
 
 def test_fit_percent_and_gaps(scorer):
-    fit = scorer.evaluate("Python, SQL, Docker. Java and Kafka a plus.")
-    assert fit.matched == ["Docker", "Python", "SQL"] and fit.gaps == ["Java", "Kafka"]
+    fit = scorer.evaluate("Python, SQL, Docker. Kotlin and Kafka a plus.")
+    assert fit.matched == ["Docker", "Python", "SQL"] and fit.gaps == ["Kafka", "Kotlin"]
     assert fit.fit == 0.5   # matched / (matched + gaps + 1) = 3 / (3 + 2 + 1)
 
 
 def test_section_weights(scorer):
-    jd = "About us\nWe use Java.\n\nRequirements:\n- Python\n- SQL\n\nNice to have\n- Kubernetes\n"
+    jd = "About us\nWe use Kotlin.\n\nRequirements:\n- Python\n- SQL\n\nNice to have\n- Kubernetes\n"
     fit = scorer.evaluate(jd)
-    assert fit.weights == {"Python": 1.0, "SQL": 1.0, "Kubernetes": 0.5, "Java": 0.5}
+    assert fit.weights == {"Python": 1.0, "SQL": 1.0, "Kubernetes": 0.5, "Kotlin": 0.5}
     assert fit.fit == pytest.approx(0.625, abs=0.001)                    # (1 + 1 + 0.5) / (2.5 + 0.5 + 1)
 
 
@@ -69,8 +69,8 @@ def test_same_terms_score_the_same_with_or_without_a_requirements_heading(scorer
 
 
 def test_a_term_only_in_nice_to_have_counts_half_even_without_a_requirements_heading(scorer):
-    fit = scorer.evaluate("Build services in Python and SQL.\n\nNice to have\n- Kafka\n- Java\n")
-    assert fit.weights == {"Python": 1.0, "SQL": 1.0, "Kafka": 0.5, "Java": 0.5}
+    fit = scorer.evaluate("Build services in Python and SQL.\n\nNice to have\n- Kafka\n- Kotlin\n")
+    assert fit.weights == {"Python": 1.0, "SQL": 1.0, "Kafka": 0.5, "Kotlin": 0.5}
     assert fit.fit == pytest.approx(0.500, abs=0.001)                    # 2 / (2 + 1 + 1)
 
 
@@ -103,8 +103,8 @@ def test_the_hiring_companys_own_product_is_not_a_term(scorer):
     ("Requirements:\n- Familiarity with PowerBI and/or Tableau\n", []),
     ("Requirements:\n- Data visualization tools (e.g., Looker, Tableau, Power BI)\n", []),
     ("Requirements:\n- Familiarity with Matlab/C++/Python\n", []),
-    ("Requirements:\n- Experience with Java and Kafka\n- Python\n", ["Java", "Kafka"]),   # "and": both asked for
-    ("Requirements:\n- Python, SQL and Spring Boot\n", ["Spring"]),
+    ("Requirements:\n- Experience with Kotlin and Kafka\n- Python\n", ["Kafka", "Kotlin"]),   # "and": both asked for
+    ("Requirements:\n- Python, SQL and Django\n", ["Django"]),
 ])
 def test_alternatives_the_owner_has_one_of_are_not_gaps(scorer, jd, gaps):
     assert scorer.evaluate(jd).gaps == gaps
@@ -144,8 +144,8 @@ def test_process_tools_count_half(scorer):
 
 
 def test_a_term_in_the_job_title_counts_double(scorer):
-    jd = "Requirements:\n- Python and SQL\n- Java\n"
+    jd = "Requirements:\n- Python and SQL\n- Kotlin\n"
     assert scorer.evaluate(jd).fit == 0.5                                            # 2 / (2 + 1 + 1)
-    assert scorer.evaluate(jd, title="Java Developer").fit == 0.4                    # the gap is the stack: 2 / (2 + 2 + 1)
+    assert scorer.evaluate(jd, title="Kotlin Developer").fit == 0.4                    # the gap is the stack: 2 / (2 + 2 + 1)
     assert scorer.evaluate(jd, title="Python Developer").fit == 0.6                  # 3 / (3 + 1 + 1)
     assert scorer.evaluate("Build things.", title="Power BI Analyst").matched == ["Power BI"]
