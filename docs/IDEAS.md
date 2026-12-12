@@ -11,7 +11,7 @@ front of a person sooner?
 
 ## 2. Already in place
 
-- Two scans a day at 08:00 and 16:00 BC time, on time (GitHub's own scheduler ran them 3-6 hours late; see README
+- Two scans a day at 07:00 and 15:00 BC time, on time (GitHub's own scheduler ran them 3-6 hours late; see README
   "Schedule"), a 7-day window, best jobs first.
 - Sources: a dataset of ~1.4 M ATS postings refreshed daily (Feashliaa), 220+ employer boards read live (banks, telcos,
   BC Crown corporations, cities, Vancouver tech), Jobhive (the hiring systems lockin cannot read itself), Built In

@@ -1,18 +1,18 @@
 """When a scheduled run should scan (the `gate` job of .github/workflows/scan.yml).
 
-GitHub starts a scheduled workflow hours after its cron time on this repo (2.5 to 6.5 h, measured Nov 2026), so a cron
-set to the wanted hour lands in the afternoon. Instead the workflow is triggered every two hours and this module turns
-each trigger into "wait until the next slot, then scan" or "nothing to do". The first trigger to reach a slot runs it;
-state/last_slot remembers the slot, so the triggers behind it stop at once.
+GitHub starts a scheduled workflow late on this repo and fires only one or two of eight daily crons (measured Nov-Dec
+2026), so a cron set to the wanted hour rarely lands on it. Instead the workflow is triggered every hour and this module turns
+each trigger into "wait until the next slot, then scan" or "nothing to do". Only one trigger waits at a time (the
+workflow's gate concurrency group); state/last_slot remembers the slot, so the triggers behind it stop at once.
 
-Slots are 08:00 and 16:00 in British Columbia, which stays on UTC-7 all year since March 2026: 15:00 and 23:00 UTC.
+Slots are 07:00 and 15:00 in British Columbia, which stays on UTC-7 all year since March 2026: 14:00 and 22:00 UTC.
 Standard library only: the gate job runs this before any package is installed.
 """
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SLOT_HOURS_UTC = (15, 23)
+SLOT_HOURS_UTC = (14, 22)
 GRACE = timedelta(hours=4)             # a trigger arriving this late after a slot nobody ran still runs it
 MAX_WAIT = timedelta(hours=5, minutes=30)   # a job may run 6 h; a trigger further from its slot leaves it to the next one
 STATE = Path("state/last_slot")

@@ -382,6 +382,7 @@ company:
     - mercor                 # AI-training gig work
     - workada                # reposted Job Bank listings
     - crossover
+    - affirm                 # the owner's call
 
 employers:
   # Employers whose entry-level jobs are worth a look even when the description matches only part of your stack: big tech,
@@ -389,7 +390,7 @@ employers:
   # rating.py); the caps still apply. Matched as a word inside the company name, case and punctuation ignored. Edit freely.
   notable: [google, microsoft, amazon, aws, meta, apple, nvidia, amd, intel, qualcomm, ibm, oracle, salesforce, sap, adobe,
             cisco, hp, dell, snapchat, ericsson, nokia, ciena, opentext, shopify, doordash, uber, lyft, airbnb, stripe, square,
-            atlassian, databricks, snowflake, cohere, wealthsimple, coinbase, robinhood, affirm, instacart, pinterest, reddit,
+            atlassian, databricks, snowflake, cohere, wealthsimple, coinbase, robinhood, instacart, pinterest, reddit,
             quora, spotify, netflix, bloomberg, electronic arts, ubisoft, clio, hootsuite, visier, 1password, faire,
             thinkific, trulioo, canva, figma, notion, gitlab, github, cloudflare, datadog, twilio, okta, crowdstrike,
             palo alto networks, fortinet, zscaler, autodesk, workday, servicenow, intuit, paypal, ebay, expedia, booking,

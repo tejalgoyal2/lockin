@@ -75,9 +75,9 @@ row, and `state/seen.json` makes sure the job never comes back to haunt you.
    postings ask for that you do not list) and `reports/feedback.md` (what you pick, by Score: if the pick rate does not
    rise with the Score, the rules in `scanner/rating.py` need work).
 
-**Schedule.** Scans run at **08:00 and 16:00 in British Columbia** (UTC-7 all year), in time to apply the same day.
-GitHub starts scheduled workflows hours late on this repo (2.5 to 6.5 h, measured), so the workflow is triggered
-every two hours and the first trigger to reach a slot waits for it, scans on time and records the slot in
+**Schedule.** Scans run at **07:00 and 15:00 in British Columbia** (UTC-7 all year), in time to apply the same day.
+GitHub starts scheduled workflows late on this repo and fires only one or two of eight daily crons (measured), so the
+workflow is triggered every hour and the first trigger before a slot waits for it (one at a time), scans on time and records the slot in
 `state/last_slot`; the triggers behind it stop in seconds. A slot nobody reached is still run up to 4 hours late, and
 the 7-day window covers anything worse.
 
