@@ -297,7 +297,7 @@ title:
     - data annotation
     - data labeling
     - ai trainer
-    # non-tech roles that leaked into the Feed (SPEC §11 #67)
+    # non-tech roles that leaked into the Feed
     - business developer
     - business development
     - distinguished
@@ -317,6 +317,22 @@ title:
     - account specialist
     - customer success
     - talent acquisition
+    # roles the trial of Dec 12 showed passing on "data", "security" or "programmer" alone (physical security, trades,
+    # annotation, journalism, design)
+    - data annotator
+    - annotator
+    - journalist
+    - designer
+    - technician
+    - assistant
+    - security systems
+    - security license
+    - security coordinator
+    - security guard
+    - aquatics
+    - weld
+    - cnc
+    - carbon credit
   exclude_words_cs:      # roman-numeral levels, case-sensitive
     - II
     - III
@@ -383,7 +399,7 @@ employers:
 
 language:
   drop_french_titles: true
-  french_pattern: 'analyste|ing[ée]nieur|d[ée]veloppeur|conseill|scientifique|sp[ée]cialiste'
+  french_pattern: 'analyste|ing[ée]nieur|d[ée]veloppeur|conseill|scientifique|sp[ée]cialiste|concepteur|conceptrice|technicien|programmeur'
   # A title that also has one of these English role words is bilingual, not French-only.
   english_role_words: [engineer, developer, analyst, scientist, specialist, consultant, programmer, architect]
   # "Développeur de logiciels / Software Developer": when the part before " / " is French the job is

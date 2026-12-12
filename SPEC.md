@@ -31,8 +31,10 @@ secret `APPLIED_KEY`).
 The watchlist grows by itself: every Canadian posting links to its employer's board; the busiest boards not yet
 listed are read once and added when they list Canadian jobs that pass the title filters (`scanner/boards.py`). A
 board that fails three reads in a row rests for 1, 2, then 4 weeks; a 429 is never counted as a failure, because it
-means lockin was too fast. Every Workday tenant sits behind one rate limit, so all of them share one lane (one request a
-second, `jd.group_delays`) and their boards are read one after another. Sites that answer programs with a bot challenge
+means lockin was too fast. Workday refuses automated reads from GitHub's runners (429s and bot pages, Dec 2026, even at
+one request a second), so with `sources.watchlist.workday: false` neither its boards nor its job pages are asked for;
+its jobs come through the Feashliaa dataset and the lists, judged by title. With `true`, every Workday tenant shares one
+lane (one request a second, `jd.group_delays`) and the boards get a 25-minute budget, longest-unread first. Sites that answer programs with a bot challenge
 are not read at all. Staffing agencies and reposters are on the company blocklist.
 
 ## 3. Phase 1: title and location (no network)
@@ -99,13 +101,14 @@ posting a 1); 2 = 1-2 years, or no number; 3 = 2 years.
 | level | 1 when Exp = 1 |
 | employer | 1 when the company is on `employers.notable` (whole word in its name, or the start of an ATS slug of 5+ letters) |
 
-Caps: Exp 3, no description, or a talent pool: at most 2. P.Eng required: 1. An intern / co-op role: at most 3 unless
+Caps: Exp 3 or a talent pool: at most 2. No description: at most 2, or 4 for a core role whose title says it is
+entry level ("Software Developer I"). P.Eng required: 1. An intern / co-op role: at most 3 unless
 it says graduates may apply.
 
-Checked against a week of real postings (1,628 candidates, 2026-11-15): 237 kept, down from 383 under the old rules,
-the difference being generic titles whose descriptions named none or one of his tools; of the jobs he had applied to
-that week and that were in the set, all but one scored 3 or more, most 4 or 5. `reports/feedback.md` keeps checking:
-it counts reviewed and picked rows per Score, and the pick rate should rise with the Score.
+Checked against 14 days of real postings on GitHub's runners (1,891 candidates, 2026-12-12): 438 kept, 82 of them
+Score 4-5 (about 3 a scan). Over the four weeks before, the Feed received 1,657 rows, 63 % of them Score 1-2 and 30 %
+from Job Bank. `reports/feedback.md` keeps checking: it counts reviewed and picked rows per Score, and the pick rate
+should rise with the Score.
 
 ## 7. Notion
 

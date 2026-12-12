@@ -215,9 +215,12 @@ jobs arrive through Google Jobs and the employers' own boards.
 **Removed after four weeks of results (Nov 15 - Dec 12):** Job Bank (502 rows, 348 of them one reposter, almost all
 Score 1-2), BC Gov, Bay Street Oracle, HN, YC and Site Search (12 rows, one worth reading).
 
-**Workday** counts requests per client address across every employer's tenant. lockin reads all Workday tenants in one
-lane, one request a second, and waits out a 429 for as long as Workday asks. Read faster, it was answered 429 and 107
-boards (BMO, CIBC, Cisco, Citi, Ciena ...) were set aside for weeks.
+**Workday** (the hiring system of most banks and big employers) refuses automated reads from GitHub's runners: in
+December 2026 it answered 429 Too Many Requests or a bot page even at one request a second, so its boards and job pages
+are not read (`sources.watchlist.workday: false`). Workday jobs still arrive through the Feashliaa dataset, the
+new-grad lists, Jobhive and Google Jobs. Without a description, a job is judged by its title: a core role whose title
+says it is entry level ("Software Developer I", "Data Engineer, New Grad") can reach Score 4; anything vaguer stays at
+2. Setting `workday: true` reads them again, one request a second in one shared lane, with a 25-minute budget per run.
 
 ## Keys and secrets (optional, free)
 

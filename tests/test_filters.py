@@ -54,7 +54,7 @@ def test_non_tech_titles_do_not_match(filters, title):
 
 
 @pytest.mark.parametrize("title", [
-    "Facilities Engineer", "Engineering Project Coordinator", "Marketing Specialist, Events",
+    "Facilities Engineer", "Engineering Project Coordinator", "Marketing Specialist, Events", "#51167 Data Annotator", "Security Coordinator (Airport)", "Programmer, Aquatics", "Geomatics Data Technician", "Journalist, Data",
     "Production Supervisor", "Superviseur de production", "Production Team Leader",
     "Administrative Assistant, Data Entry", "Technical Recruiter",
     "ASSISTANT VICE-PRESIDENT, DATA & AI", "Vice President, Engineering", "Vice-President Data Science",
@@ -172,3 +172,8 @@ def test_role_tier(filters, title, tier):
 def test_a_german_posting_relabelled_as_canadian_is_not_kept(filters):
     assert not filters.title_location_ok("9499 | Full Stack Developer (m/w/d)")
     assert filters.title_location_ok("Full Stack Developer")
+
+
+def test_a_french_title_with_an_english_gloss_is_french(filters):
+    assert not filters.language_ok("Concepteur de solutions de sécurité (Security Solutions Design)")
+    assert filters.language_ok("Software Developer")
