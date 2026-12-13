@@ -43,7 +43,7 @@ class Job:
     hard: int = 0                  # matched skills that are tools or techniques (not process words such as Agile)
     notes: list[str] = field(default_factory=list)     # what the rules noticed: "new grad", "asks 2 years", "no description" ...
     min_years: float | None = None   # years of experience the JD asks for; None: it states none
-    role: str = ""                 # "core" | "adjacent" | "generic" (scanner.rating.role_tier)
+    role: str = ""                 # "core" | "support" | "adjacent" | "generic" (Filters.role_tier)
     exp: int = 0                   # the Feed's Exp column: 1 = 0-1 years, 2 = 1-2 years or not stated, 3 = 2 years
     rating: int = 0                # the Feed's Score column, 1-5
     notable: bool = False          # the employer is on config employers.notable

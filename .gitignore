@@ -5,3 +5,5 @@ __pycache__/
 .venv/
 # the application list is private: only the encrypted copy is committed
 state/applied.json
+.wrangler/
+node_modules/

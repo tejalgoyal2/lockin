@@ -4,6 +4,8 @@ GitHub starts a scheduled workflow late on this repo and fires only one or two o
 2026), so a cron set to the wanted hour rarely lands on it. Instead the workflow is triggered every hour and this module turns
 each trigger into "wait until the next slot, then scan" or "nothing to do". Only one trigger waits at a time (the
 workflow's gate concurrency group); state/last_slot remembers the slot, so the triggers behind it stop at once.
+The on-time trigger is a Cloudflare Worker (cloudflare/trigger) that dispatches the workflow at 13:58 and 21:58 UTC, with a
+backup at 14:40 / 22:40; the hourly GitHub cron stays as the fallback.
 
 Slots are 07:00 and 15:00 in British Columbia, which stays on UTC-7 all year since March 2026: 14:00 and 22:00 UTC.
 Standard library only: the gate job runs this before any package is installed.

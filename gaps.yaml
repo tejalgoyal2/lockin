@@ -77,6 +77,18 @@ terms:
   - {name: Cisco, aliases: [Cisco, CCNA, CCNP, Juniper, JNCIA, Cisco IOS]}
   - {name: routing protocols, aliases: [BGP, OSPF, MPLS, EIGRP, IS-IS, routing and switching], cs: true}
   - {name: VLANs, aliases: [VLAN, VLANs, VXLAN], cs: true}
+  # --- IT service desk track: what Canadian help desk / IT support / SOC postings ask for that the owner has not shown
+  #     (zil00/it-skills-map, ~1,600 LinkedIn postings Oct-Nov 2026). The certifications are the cheapest gaps to close.
+  #     Everyday desk work (printers, VPN, DNS, Exchange, SharePoint, macOS) is in `context` below: learned on the job, it
+  #     shows a posting is IT work without counting against the fit.
+  - {name: CompTIA A+, aliases: [CompTIA A+, A+ certification, A+ certified]}
+  - {name: CompTIA Network+, aliases: [Network+, CompTIA Network+]}
+  - {name: CompTIA Security+, aliases: [Security+, CompTIA Security+, Sec+]}
+  - {name: ITIL, aliases: [ITIL, ITIL v4, ITIL 4, ITIL Foundation]}
+  - {name: CISSP / GIAC, aliases: [CISSP, GIAC, GSEC, GCIH, CISM, CEH]}
+  - {name: SCCM / MECM, aliases: [SCCM, MECM, Configuration Manager, Endpoint Configuration Manager]}
+  - {name: Microsoft Sentinel / Defender, aliases: [Microsoft Sentinel, Azure Sentinel, Microsoft Defender, Defender for Endpoint]}
+  - {name: firewalls, aliases: [firewall, firewalls, Palo Alto, Fortinet, FortiGate]}
 
 # Generic engineering vocabulary. These terms show a JD is technical, so they count towards the "at
 # least N distinct terms" threshold for reporting Fit % (see scoring.min_terms_for_fit), but they are
@@ -106,3 +118,6 @@ context:
   - {name: feature engineering, aliases: [feature engineering]}
   - {name: exploratory data analysis, aliases: [exploratory data analysis, EDA], cs: false}
   - {name: cybersecurity, aliases: [cybersecurity, cyber security, information security, AI security]}
+  - {name: desk support, aliases: [hardware troubleshooting, printers, printer, peripherals, Exchange Online, Microsoft Exchange,
+                                  SharePoint, Jamf, macOS, Mac OS, Tier 1, Tier 2, password resets, end user support]}
+  - {name: DNS / DHCP / VPN, aliases: [DNS, DHCP, VPN, VPNs, LAN, WAN], cs: true}

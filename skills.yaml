@@ -185,6 +185,14 @@ clusters:
     - {name: Tenable, aliases: [Tenable, Nessus]}
     - {name: SAML / OAuth, aliases: [SAML, OAuth, OIDC, OpenID Connect, single sign-on, SSO]}
     - {name: Active Directory, aliases: [Active Directory]}
+    # --- IT service desk track (Dec 13; larp-resume big-resume.md: security alert triage on Google SecOps / CrowdStrike /
+    #     Tenable, Okta SSO for 10+ apps, a networking test lab, NIST control mapping, PowerShell, 100+ production issues)
+    - {name: vulnerability management, aliases: [vulnerability management, vulnerability scanning, vulnerability assessment, vulnerability assessments]}
+    - {name: NIST, aliases: [NIST, NIST CSF, NIST Cybersecurity Framework], cs: true}
+    - {name: log analysis, aliases: [log analysis, log review, security alerts, alert triage]}
+    - {name: Windows, aliases: [Windows 10, Windows 11, Windows OS, Microsoft Windows, Windows Server, Windows operating system],
+       regex: ['\bWindows\b(?!\s+(?:of|to|for)\b)']}    # capital W: "maintenance windows" is not the OS
+    - {name: Microsoft 365, aliases: [Microsoft 365, Office 365, M365, O365, Microsoft Office 365]}
   # Ways of working: half weight in Fit (PROCESS_WEIGHT), never counted as a tool.
   process:
     - {name: Agile, aliases: [Agile, Scrum, Kanban, sprint, sprints]}
@@ -192,6 +200,7 @@ clusters:
     - {name: Jira, aliases: [Jira]}
     - {name: Confluence, aliases: [Confluence], cs: true}
     - {name: ServiceNow, aliases: [ServiceNow]}
+    - {name: ticketing, aliases: [ticketing system, ticketing systems, ticketing tool, ticketing tools, ITSM, IT service management, incident management]}
     - {name: code review, aliases: [code review, code reviews]}
     - {name: troubleshooting, aliases: [troubleshooting, troubleshoot, root cause analysis, root-cause analysis], regex: ['\bRCA\b']}
     - {name: technical documentation, aliases: [technical documentation, technical docs]}

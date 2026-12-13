@@ -45,7 +45,8 @@ sources:
             machine learning engineer, devops engineer, QA automation engineer, business intelligence analyst,
             junior web developer, cloud engineer, software developer co-op new graduate, systems analyst, AI engineer,
             technical support engineer, application support analyst, data scientist, junior backend developer,
-            database administrator, network engineer]
+            database administrator, network engineer, IT service desk analyst, help desk analyst, desktop support analyst,
+            junior SOC analyst, IAM analyst, junior systems administrator]
   jobhive:                 # ats-scrapers' open dataset (MIT, free, no key): daily snapshots of the hiring systems lockin has no reader
                            # for. Each snapshot is downloaded, its Canadian rows inside the window kept, the description used as the JD.
                            # Greenhouse, Lever, Ashby, BambooHR and iCIMS are read too: the dataset covers every board on them, not
@@ -221,8 +222,41 @@ title:
     - API
     - ETL
     - SDET
-  # IT operations (help desk, service desk, desktop support, system / network administration, NOC) is not on the owner's
-  # path (larp-resume: software, AI, data engineering): those titles name no tier above and are not read at all.
+  # IT service desk track (Dec 13): the owner wants help desk / service desk / desktop support, IT support, junior sysadmin,
+  # SOC and identity roles as the way into cyber security. These titles are a role of their own ("support", scanner/rating.py
+  # scores it like a core role); the description must still name a tool or technology (scanner/enrich.py relevance_reason).
+  support:               # word-start, case-insensitive
+    - service desk
+    - help desk
+    - helpdesk
+    - desktop support
+    - deskside
+    - end user support
+    - end-user support
+    - user support
+    - IT support
+    - technical support
+    - tech support
+    - application support
+    - production support
+    - systems administrator
+    - system administrator
+    - sysadmin
+    - network administrator
+    - identity and access
+    - identity & access
+    - access management
+    - workplace technology
+    - client technology
+    - information technology
+  support_words_cs:      # upper case only, whole word: "IT Analyst", "SOC Analyst", "NOC Technician", "IAM Analyst"
+    - IT
+    - SOC
+    - NOC
+    - IAM
+  support_allow:         # exclude_phrases a support title is exempt from: "Desktop Support Technician", "IT Assistant"
+    - technician
+    - assistant
   exclude:
     - senior
     - supervisor
@@ -328,6 +362,8 @@ title:
     - security systems
     - security license
     - security coordinator
+    - procurement          # "IT Procurement Specialist": the IT support track lets "IT" titles in
+    - buyer
     - security guard
     - aquatics
     - weld

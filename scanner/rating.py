@@ -6,7 +6,8 @@ numbers and every number can be explained from the three things it is built on.
 
 Score = role + skills + level, cut down by what makes an application unlikely to pay off:
 
-  role    2  the title names a role the owner targets (software, data, ML / AI, cloud, security ...)
+  role    2  the title names a role the owner targets (software, data, ML / AI, cloud, security ...), or one on the
+             IT service desk track (help desk, service desk, desktop / IT support, sysadmin, SOC, IAM)
           1  a neighbouring tech role (IT, systems, QA, technical support, embedded ...), or a generic title whose
              description is plainly the owner's kind of work (skills = 2)
           0  a generic title (Analyst, Engineer, Specialist) that the description only half vouches for
@@ -37,7 +38,8 @@ NO_JD = "no description"         # the posting could not be read
 THIN = "thin description"        # read, but it names almost no tech: the fit cannot be measured
 ENTRY_TITLE = "entry-level title"  # the title itself says new grad / junior / associate / "I"
 
-ROLE_POINTS = {"core": 2, "adjacent": 1, "generic": 0}
+ROLE_POINTS = {"core": 2, "support": 2, "adjacent": 1, "generic": 0}
+TARGETED = ("core", "support")   # a role the owner aims for: software / data / security, or the IT service desk track
 STRONG_FIT, STRONG_SKILLS = 0.60, 4
 SOME_FIT, SOME_SKILLS = 0.40, 2
 THIN_TERMS = 2                   # a description naming this many skill / gap terms or fewer is thin
@@ -57,7 +59,7 @@ def exp_range(min_years: float | None, notes, entry_title: bool = False) -> int:
 
 def skill_points(job: Job) -> int:
     if THIN in job.notes or job.fit is None:
-        return 1 if job.role == "core" and NO_JD not in job.notes else 0
+        return 1 if job.role in TARGETED and NO_JD not in job.notes else 0
     if job.fit >= STRONG_FIT and job.hard >= STRONG_SKILLS:
         return 2
     return 1 if job.fit >= SOME_FIT and job.hard >= SOME_SKILLS else 0
@@ -75,7 +77,7 @@ def score(job: Job) -> int:
     if NO_JD in job.notes:
         # Nothing confirms the fit. A core role whose title says who it is for ("Software Developer I", "Data Engineer,
         # New Grad") is still clear evidence on its own; anything vaguer is a long shot.
-        value = min(value, 4 if job.role == "core" and ENTRY_TITLE in job.notes else 2)
+        value = min(value, 4 if job.role in TARGETED and ENTRY_TITLE in job.notes else 2)
     if job.exp == 3 or POOL in job.notes:
         value = min(value, 2)
     if INTERN in job.notes and GRADS_OK not in job.notes:

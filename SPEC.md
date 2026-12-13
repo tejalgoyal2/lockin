@@ -47,7 +47,8 @@ In order, each counted in `reports/latest.md`:
 3. **Not Quebec-only**, and in **BC, Alberta, Ontario, remote, or "Canada"** (`location.areas`).
 4. **Company** not on the blocklist; **title** not French-only.
 5. **Title tier** (`Filters.role_tier`): `core` (a `title.strong` word: software, developer, data, cloud, security,
-   ML ...), `adjacent` (a `title.weak` word: IT, systems, QA, technical, embedded ...), `generic` (`title.generic`:
+   ML ...), `support` (`title.support`: help desk, service desk, desktop / IT support, sysadmin, SOC, IAM; scored like
+   core, the description must name one tool), `adjacent` (a `title.weak` word: systems, QA, technical, embedded ...), `generic` (`title.generic`:
    engineer, analyst, specialist, scientist, graduate program). No word: dropped.
 6. **Not senior / not another field** (`title.exclude*`): senior, staff, lead, manager, II / III, mechanical, sales ...
    Domain words such as `coordinator` or `marketing` exclude only a non-core title ("Marketing Data Analyst" stays).
@@ -96,7 +97,7 @@ posting a 1); 2 = 1-2 years, or no number; 3 = 2 years.
 
 | Part | Points |
 |---|---|
-| role | core 2, adjacent 1, generic 0 (1 when skills = 2: the description is plainly his work) |
+| role | core 2, support 2, adjacent 1, generic 0 (1 when skills = 2: the description is plainly his work) |
 | skills | 2: 4+ tools matched and Fit >= 60 %. 1: 2+ tools and Fit >= 40 %; or a core title whose description names at most 2 tech terms (no stack stated, so nothing to hold against it). 0 otherwise |
 | level | 1 when Exp = 1 |
 | employer | 1 when the company is on `employers.notable` (whole word in its name, or the start of an ATS slug of 5+ letters) |
