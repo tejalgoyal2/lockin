@@ -111,3 +111,6 @@ boards:
   - {ats: greenhouse, slug: tailscale, name: "tailscale"}        # 40 Canadian postings when found, 2026-12-11
   - {ats: greenhouse, slug: guidepoint, name: "guidepoint"}        # 8 Canadian postings when found, 2026-12-11
   - {ats: workday, slug: bdx.wd1/external_career_site_canada, name: "bdx"}        # 10 Canadian postings when found, 2026-12-12
+  - {ats: greenhouse, slug: motus, name: "motus"}        # 9 Canadian postings when found, 2026-12-13
+  - {ats: ashby, slug: remarcable-inc, name: "Remarcable"}        # 11 Canadian postings when found, 2026-12-13
+  - {ats: lever, slug: chargelab-inc, name: "chargelab-inc"}        # 4 Canadian postings when found, 2026-12-13
