@@ -47,14 +47,14 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Full-Stack Software Engineer 4 (Bank Technology)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-Stack-Software-Engineer-4--Bank-Technology-_R1005814-1) | capitalone | 2 Locations | 2026-12-12
 - [Cloud Operations Engineer](https://candescent.wd501.myworkdayjobs.com/hiring/job/IN---Bengaluru---Office/Cloud-Operations-Engineer_R0002531) | candescent | 2 Locations | 2026-12-12
 
-## not_a_tech_job: 244
+## not_a_tech_job: 242
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
 - [IT Support Analyst - Contract](https://www.nexxt.com/jobs/it-support-analyst-contract-delta-bc-ca-3491551398-job.html?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Martin Brower | Delta, BC | 2026-12-13 (generic title, 1 of your tools in the description (needs 2))
+- [P&C Product Business Analyst](https://builtinvancouver.org/job/p-c-product-business-analyst/12433706) | iA Financial Group | Vancouver, BC, CAN | 2026-12-12 (generic title, 1 of your tools in the description (needs 2))
 - [WRPS Business Analyst (Permanent FT)](https://careers.regionofwaterloo.ca/WRPS/job/CAMBRIDGE-WRPS-Business-Analyst-%28Permanent-FT%29-ON/607997717/) | Region of Waterloo | Location CAMBRIDGE, ON, CA | 2026-12-12 (generic title, 1 of your tools in the description (needs 2))
 - [CA - Specialist](https://jobs.apple.com/en-us/details/114438004/ca-specialist) | Apple | Canada | 2026-12-12 (generic title, 0 of your tools in the description (needs 2))
-- [P&C Product Business Analyst](https://builtinvancouver.org/job/p-c-product-business-analyst/12433706) | iA Financial Group | Vancouver, BC, CAN | 2026-12-12 (generic title, 1 of your tools in the description (needs 2))
 - [Agriculture Specialist, Commercial Banking - New Liskeard, Peterborough, Kingston, Brockville area](https://jobs.scotiabank.com/job/Kingston-Agriculture-Specialist%2C-Commercial-Banking-New-Liskeard%2C-Peterborough%2C-Kingston%2C-Brockville-area-ON-L4M1G6/606159917/) | Scotiabank | Kingston, ON, CA, L4M1G6 | 2026-12-12 (generic title, 0 of your tools in the description (needs 2))
 - [Copy of Copy of Copy of Technical Support](https://jobs.smartrecruiters.com/jobsforhumanity/744000166750095) | Jobs for Humanity | Toronto, ON, ca | 2026-12-11 (no tool or technology named in the description)
 - [Vietnamese QA Proofreader](https://apply.workable.com/j/C762DDDE6B) | Keywords Studios | Ottawa, ON, CA | 2026-12-11 (no tool or technology named in the description)
@@ -92,14 +92,15 @@ _the description does not show a tech job: the less the title says, the more of 
 - [Mortgage Specialist - Downtown Toronto](https://jobs.scotiabank.com/job/Toronto-Mortgage-Specialist-Downtown-Toronto-ON/601831917/) | Scotiabank | Toronto, ON, CA | 2026-12-11 (generic title, 0 of your tools in the description (needs 2))
 - [Data Business Analyst](https://jobs.scotiabank.com/job/Toronto-Data-Business-Analyst-ON-M5H-1A1/608890617/) | Scotiabank | Toronto, ON, CA, M5H 1A1 | 2026-12-11 (no tech term in the description)
 
-## experience_too_high: 220
+## experience_too_high: 222
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
-- [AI Platform & Machine Learning Engineer](https://ca.jooble.org/jdp/6754338998758483677?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Xyz Reality | Calgary, AB | 2026-12-13 (asks 3+ years)
 - [Platform or DevOps Engineer](https://ca.linkedin.com/jobs/view/platform-or-devops-engineer-at-entos-4436166992?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | entOS | British Columbia | 2026-12-13 (asks 5+ years)
 - [Software Quality Assurance Analyst - FTT](https://ca.indeed.com/viewjob?jk=9d659f0ffddf66ae&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | TransLink | British Columbia | 2026-12-13 (asks 3+ years)
 - [Desktop Support Analyst](https://bebee.com/ca/jobs/desktop-support-analyst-the-university-of-northern-british-columbia-prince-george-bc--t7xk-900673808?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | The University of Northern British Columbia | Prince George, BC | 2026-12-13 (asks 3+ years)
+- [Applied Scientist, Pro Growth](https://jobicy.com/jobs/155122-applied-scientist-pro-growth) | Thumbtack | Remote, Canada | 2026-12-13 (asks 3+ years)
+- [Software Engineer, Global Payments Technology (Backend Java Developer)](https://jobs.scotiabank.com/job/Toronto-Software-Engineer%2C-Global-Payments-Technology-%28Backend-Java-Developer%29-ON/604531517/) | Scotiabank | Toronto, ON, CA | 2026-12-13 (asks 5+ years)
 - [Technical Writer](https://www.okta.com/company/careers/job-listing/?gh_jid=8250518) | Okta | Toronto | 2026-12-12 (asks 4+ years)
 - [Desktop Support Analyst - Tier 3](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03e232f7-4ad2-44ca-9e5d-fa35c31b335a&ccId=19000101_000001&lang=en_CA&jobId=9200901837586_2&source=CC2) | Western Forest Products | Vancouver, BC, CA | 2026-12-12 (asks 3+ years)
 - [AI Security Engineer](https://careers.celestica.com/job/Toronto-AI-Security-Engineer-ON/1387460133/) | Celestica | Toronto, ON, CA | 2026-12-12 (asks 10+ years)
@@ -135,13 +136,11 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Payroll & Accounting Specialist (AI First)](https://job-boards.greenhouse.io/unbounce/jobs/5507856008) | Unbounce | Remote, Canada & US | 2026-12-11 (asks 4+ years)
 - [Software Engineer - Auth / Accounts](https://www.coalitioninc.com/job-posting?gh_jid=4665760005) | Coalition, Inc. | Any location, Canada | 2026-12-11 (asks 3+ years)
 - [Machine Learning Educator](https://amii.bamboohr.com/careers/257) | amii | Edmonton, Alberta | 2026-12-11 (asks 3+ years)
-- [Recruitment Specialist](https://yorkgroup.bamboohr.com/careers/210) | yorkgroup | Edmonton, Alberta | 2026-12-11 (asks 3+ years)
 
-## requires_enrollment: 28
+## requires_enrollment: 27
 
 _the JD asks for a currently enrolled student_
 
-- [IT Support Analyst Student](https://interninsider.me/internships/burnco-rock-products-ltd/it-support-analyst-student-543a6330-340d-4212-9f97-5cba4c35388f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | BURNCO ROCK PRODUCTS Ltd | Calgary, AB | 2026-12-13
 - [Associate AI Marketing Builder (Co-op)](https://yokegtm.breezy.hr/p/5e98a6de3b31-associate-ai-marketing-builder-co-op) | Yoke | Vancouver, BC | 2026-12-12
 - [Product Performance Engineering Intern/Co-op](https://bostonscientific.eightfold.ai/careers/job/563602814061948) | Boston Scientific | Mississauga, ON, CA | 2026-12-11
 - [Summer Intern 2027 - Asset Management Operations, Portfolio Ops & Analytics](https://careersen-mackenzieinvestments.icims.com/jobs/6780/summer-intern-2027---asset-management-operations%2c-portfolio-ops-%26-analytics/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-11
@@ -185,7 +184,7 @@ _the JD requires French_
 - [Spécialiste Événementiel - Events Specialist](https://job-boards.greenhouse.io/vmlcanadafr/jobs/8979857002) | VML Canada (French) | Toronto, Canada | 2026-12-09
 - [Relay for Life Youth Fundraising Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7da0a9eb-c7f2-490d-a0f7-779c58f6fd8b&ccId=19000101_000001&lang=en_CA&jobId=9201651972117_154&source=CC2) | Canadian Cancer Society | ON-Hamilton, Hamilton, ON, CA | 2026-12-09
 - [Event Specialist - Spécialiste Événementiel](https://job-boards.greenhouse.io/vmlcanadaen/jobs/8979852002) | VML Canada (English) | Toronto, Canada | 2026-12-09
-- [Bilingual Technical Support Specialist, EV Charging (French/ English)](https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330) | ChargeLab Inc. | Etobicoke | 2026-12-09
+- [Bilingual Technical Support Specialist, EV Charging (French/ English)](https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330) | chargelab-inc | Etobicoke | 2026-12-09
 - [Specialist, Portfolio Reporting and Project Governance](https://jobs.dayforcehcm.com/en-US/yyc/CANDIDATEPORTAL/jobs/9944) | Calgary Airports | 2000 Airport Road NE, Calgary, AB, CAN | 2026-12-09
 - [Developer (Recent Graduates)](https://careers.bankofcanada.ca/job/Ottawa-%28Downtown%29-Developer-%28Recent-Graduates%29-ON/608827617/) | Bank of Canada | Ottawa (Downtown), ON, CA | 2026-12-09
 - [IT Disaster Recovery & Resilience Analyst-EN 730](https://apply.workable.com/j/FB344DCF2A) | Export Development Canada \| Exportation et développement Canada | Calgary, AB, CA | 2026-12-08

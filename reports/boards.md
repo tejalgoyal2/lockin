@@ -2,11 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (3)
+## Added this run (0)
 
-- `greenhouse/motus` motus: 9 Canadian postings, 2 pass the title filters
-- `ashby/remarcable-inc` Remarcable: 11 Canadian postings, 4 pass the title filters
-- `lever/chargelab-inc` chargelab-inc: 4 Canadian postings, 2 pass the title filters
+- none
 
 ## Resting (0)
 
@@ -18,7 +16,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 
 A board is given up after 3 probes that find nothing to add.
 
-- `greenhouse/2k` 2k: empty after 1 probes
+- `greenhouse/2k` 2k: empty after 2 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes

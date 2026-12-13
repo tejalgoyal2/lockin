@@ -68,7 +68,7 @@
    "first": "2026-12-13",
    "last": "2026-12-13",
    "name": "2k",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
    "status": "empty"
   },
@@ -3332,6 +3332,10 @@
    "fails": 0,
    "last_ok": "2026-12-13"
   },
+  "ashby/remarcable-inc": {
+   "fails": 0,
+   "last_ok": "2026-12-13"
+  },
   "ashby/sentry": {
    "fails": 0,
    "last_ok": "2026-12-13"
@@ -3524,6 +3528,10 @@
    "fails": 0,
    "last_ok": "2026-12-13"
   },
+  "greenhouse/motus": {
+   "fails": 0,
+   "last_ok": "2026-12-13"
+  },
   "greenhouse/mozilla": {
    "fails": 0,
    "last_ok": "2026-12-13"
@@ -3629,6 +3637,10 @@
    "last_ok": "2026-12-13"
   },
   "lever/bis": {
+   "fails": 0,
+   "last_ok": "2026-12-13"
+  },
+  "lever/chargelab-inc": {
    "fails": 0,
    "last_ok": "2026-12-13"
   },

@@ -405,7 +405,7 @@
  },
  "Workday:agilent.wd5.myworkdayjobs.com/agilent_careers": {
   "name": "",
-  "checked": "2026-11-02"
+  "checked": "2026-12-13"
  },
  "Workday:aimco.wd10.myworkdayjobs.com/aimcocareers": {
   "name": "",
@@ -457,7 +457,7 @@
  },
  "Workday:axiscapital.wd1.myworkdayjobs.com/axiscareers": {
   "name": "",
-  "checked": "2026-11-03"
+  "checked": "2026-12-13"
  },
  "Workday:baxter.wd1.myworkdayjobs.com/baxter": {
   "name": "",
@@ -707,6 +707,10 @@
   "name": "",
   "checked": "2026-11-07"
  },
+ "Workday:maersk.wd3.myworkdayjobs.com/apmt_careers": {
+  "name": "",
+  "checked": "2026-12-13"
+ },
  "Workday:marmon.wd501.myworkdayjobs.com/marmon_careers": {
   "name": "",
   "checked": "2026-11-09"
@@ -826,6 +830,10 @@
  "Workday:relx.wd3.myworkdayjobs.com/relx": {
   "name": "RELX",
   "checked": "2026-11-09"
+ },
+ "Workday:remitly.wd5.myworkdayjobs.com/remitly_careers": {
+  "name": "",
+  "checked": "2026-12-13"
  },
  "Workday:resilience.wd1.myworkdayjobs.com/resilience_careers": {
   "name": "",
