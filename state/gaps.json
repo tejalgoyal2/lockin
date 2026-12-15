@@ -66,6 +66,12 @@
    "gaps": [],
    "title": "Associate Service Operations Security Technician"
   },
+  "0052a98505532e52831649d623b3963fb0d9412b": {
+   "company": "Mackenzie Investments",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Summer Intern 2027 - Cybersecurity, Tech Risk & Fulfillment (Toronto Office)"
+  },
   "0053781f01a6ff770e955192349fd729b8552d9a": {
    "company": "Intactfc",
    "date": "2026-10-10",
@@ -127,6 +133,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "AI Champion"
+  },
+  "00e6194f5a247cc330539d7b05133de2c6a0516f": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months"
   },
   "00eab31ee2782c444ad5d72521a40e60463587f9": {
    "company": "Agf",
@@ -883,6 +895,12 @@
    "gaps": [],
    "title": "Investment Risk Analyst"
   },
+  "03b88e37c3d56dd0ecebcd4583b72e3296c180ef": {
+   "company": "BGIS",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Financial Analyst I"
+  },
   "03bc7634288796ea4b88fc832892667154c230b7": {
    "company": "JD Development Group",
    "date": "2026-11-18",
@@ -1149,6 +1167,12 @@
    ],
    "title": "Proposal Specialist"
   },
+  "050ace91be641387fb9059fd0f76796f2332c410": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Home-Based Member Enrollment Specialist"
+  },
   "051880170ff89b293440cfe67d272541b0f5dfcd": {
    "company": "SOTI",
    "date": "2026-10-10",
@@ -1200,6 +1224,12 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "System Administrator"
+  },
+  "05475cd79a2c64c17e5d9dafbc2edfbecc834ccb": {
+   "company": "clutch",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Training Program & Content Development Specialist"
   },
   "055441acfbc656b634d79bfd78c0544c0929a960": {
    "company": "TD Bank",
@@ -1555,6 +1585,12 @@
    "date": "2026-11-04",
    "gaps": [],
    "title": "2027 Summer Intern AI/ML & Data Engineering"
+  },
+  "06a0855042550fa84f863f127e43b0d253535e58": {
+   "company": "Novita AI",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Site Reliability Engineer — GPU Inference Infrastructure"
   },
   "06a79b5627f0a850789581e6ab3e14cb2e6d1a7a": {
    "company": "University of British Columbia",
@@ -2249,6 +2285,12 @@
    "gaps": [],
    "title": "EHS Specialist (Night Shift)"
   },
+  "0a1ca5f89af04904c7e11a7b7b7e6e70cf3ecb30": {
+   "company": "Lockheed Martin",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Strategic Analyst"
+  },
   "0a23464143afe54cc35e7ef70eec4e4094d16134": {
    "company": "Regeneron",
    "date": "2026-11-09",
@@ -2268,6 +2310,16 @@
     "Cisco"
    ],
    "title": "technical support specialist – information technology (IT)"
+  },
+  "0a2d3bd6c4280a59a892697b5d531cf74860098a": {
+   "company": "Novita AI",
+   "date": "2026-12-15",
+   "gaps": [
+    "Go",
+    "Grafana",
+    "Prometheus"
+   ],
+   "title": "Software Engineer — LLM API Gateway & Core Systems"
   },
   "0a30c06d06c77d91bc6be32969b55d4b2592d78f": {
    "company": "Ledcor",
@@ -4083,6 +4135,12 @@
    ],
    "title": "Customer Supply Chain Analyst"
   },
+  "11e31b2f510998887ffe5aeb7d0309cf76c73cbb": {
+   "company": "Stantec",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Employee Communications Specialist, Buildings, North America"
+  },
   "11e3856c4bc89abf21e4dd1b93083ef81e9f28ae": {
    "company": "Sunlife",
    "date": "2026-10-20",
@@ -4726,6 +4784,12 @@
     "Tableau"
    ],
    "title": "Performance & Data Analyst"
+  },
+  "144eeabb8b0b1ac2c9932b3d32fb9d35c20ae2bf": {
+   "company": "Orennia",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Analytics Intern"
   },
   "1451a897ec37f232f261c4ec6b9f8278f954fe11": {
    "company": "PCL Construction",
@@ -6224,6 +6288,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Income Tax Support Specialist"
+  },
+  "1abbfd8e6b014510f402d31672780d914ff86e60": {
+   "company": "Definity",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Business Analyst, Claims Transformation"
   },
   "1acd6ff01ebde628d9964b402dea4d30c81574e4": {
    "company": "Natural Factors",
@@ -9014,6 +9084,12 @@
    "gaps": [],
    "title": "Nutrition Specialist"
   },
+  "26388d3e246a20b0d515dc086dd88ddfcd050baf": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months"
+  },
   "263ba1efb3544b141b8b998470ecb4ed6362d05a": {
    "company": "NVIDIA",
    "date": "2026-11-09",
@@ -9150,6 +9226,15 @@
    "date": "2026-11-18",
    "gaps": [],
    "title": "Research Scientist"
+  },
+  "26f0dc6ee04439829b429958e811a5ba14f3446d": {
+   "company": "AstraZeneca",
+   "date": "2026-12-15",
+   "gaps": [
+    "Ansible",
+    "Puppet"
+   ],
+   "title": "HPC Engineer"
   },
   "26f4c4c27186a772175683db6f4fd57adeb4efbc": {
    "company": "CIBC",
@@ -9687,6 +9772,12 @@
    "gaps": [],
    "title": "Security | Doorman"
   },
+  "28c379d8b5657d2c42a06a850dbf62a51690ec11": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Coverage Support Specialist - Work From Home"
+  },
   "28c3c6f7b8644671a866477006b0b29453181693": {
    "company": "Packetlabs",
    "date": "2026-11-20",
@@ -10194,6 +10285,12 @@
    "date": "2026-12-09",
    "gaps": [],
    "title": "Customer Experience Specialist (6-Month Contract)"
+  },
+  "2b2f71c9095f3bcbb6e9893547081db2e83e0f1c": {
+   "company": "Mackenzie Investments",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Summer Intern 2027– Business Analyst (Toronto)"
   },
   "2b3dfc8db6db4ec5a248bd1ad1cd5dff017fdf78": {
    "company": "Nvidia",
@@ -11577,6 +11674,14 @@
    "gaps": [],
    "title": "Field Specialist I, Technology Service"
   },
+  "314b5febcfeb663e1caf849a20b0b2ebfa3f8062": {
+   "company": "University of Toronto",
+   "date": "2026-12-15",
+   "gaps": [
+    "VLANs"
+   ],
+   "title": "Network, Systems and Security Administrator"
+  },
   "31584a41e27490ee046290583df029e5683bc760": {
    "company": "Scotiabank",
    "date": "2026-11-17",
@@ -11932,6 +12037,12 @@
    "gaps": [],
    "title": "People AI Solutions Designer"
   },
+  "32c32daf21f7b8914e19204c5d4de9957f53a1f9": {
+   "company": "WSP",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Early Professional, Acoustics and Vibrations Engineering"
+  },
   "32caea6c1d252ecc401783574e7605b9ba8f40f4": {
    "company": "Cae",
    "date": "2026-11-03",
@@ -12217,6 +12328,14 @@
     "Salesforce"
    ],
    "title": "Boomi Developer"
+  },
+  "340ab8f0807386abd0f9a62a51b62cdad7749ddf": {
+   "company": "Amdocs",
+   "date": "2026-12-15",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Graduate - Software Engineer (Java/Linux)"
   },
   "340f7aaf01e1694b3c01c9b86c7cf611b61f4fc8": {
    "company": "AO Garcia Agency",
@@ -12710,6 +12829,12 @@
    ],
    "title": "AI Engineer"
   },
+  "3677ee8097cf6f159bc4a72962301cc6d3199960": {
+   "company": "GHD",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Engineering Graduate, Tunnels"
+  },
   "36824063f6782a2899a685054eb0d4167c0cda71": {
    "company": "Bank of Canada",
    "date": "2026-11-13",
@@ -12808,6 +12933,12 @@
    "date": "2026-11-10",
    "gaps": [],
    "title": "Nuclear – Engineering Interns"
+  },
+  "36ea08a2a46a13adb950e6dc0f22a9e44809d548": {
+   "company": "Aus",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Experienced Security Professional"
   },
   "36f5fb7153ad676eb317bfa8e079cddaec1e511e": {
    "company": "Backwoods",
@@ -13792,6 +13923,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Mortgage Specialist"
+  },
+  "3ba40c6fcc85b60264ec0f9b03c0295d7ca742d6": {
+   "company": "Amplitude",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Software Engineer 1 - Session Replay - Product Engineering"
   },
   "3bae80a9e62d19471cbc1bed63cbbfdb597cd541": {
    "company": "Bantrel Co.",
@@ -16469,6 +16606,14 @@
    "gaps": [],
    "title": "React Developer - Remote"
   },
+  "46b1f31a88955fa5e32f71181e89fde502e2d51f": {
+   "company": "Amplitude",
+   "date": "2026-12-15",
+   "gaps": [
+    "GraphQL"
+   ],
+   "title": "Software Engineer 1 - Session Replay - Infrastructure"
+  },
   "46b1f7bc1ec7a5e09c167fd2aceed0fe1e3a8661": {
    "company": "Magnet Forensics",
    "date": "2026-11-28",
@@ -17086,6 +17231,12 @@
    "date": "2026-11-22",
    "gaps": [],
    "title": "Junk Removal Specialist"
+  },
+  "48f6b0a03f372177a7db44c0187a17fe0d7eb2dc": {
+   "company": "Mackenzie Investments",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Summer Intern 2027 - Asset Management Operations Technology"
   },
   "48f788b18d880c102a87168ef39bcb780f85c63d": {
    "company": "Cityofhamilton",
@@ -17933,6 +18084,14 @@
    "gaps": [],
    "title": "Research Content and Outreach Specialist"
   },
+  "4cf800678c6a2a2c512346dccc617d90119e95cd": {
+   "company": "WSP",
+   "date": "2026-12-15",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Project Controls Analyst, Buildings"
+  },
   "4d081afeab2ad196564da4eca0370f8190e32675": {
    "company": "Manulife",
    "date": "2026-10-15",
@@ -18135,6 +18294,12 @@
    "date": "2026-11-13",
    "gaps": [],
    "title": "Creative Specialist, Graphic Design"
+  },
+  "4de5d8ff9718811f169021d7fa5f43d3047a7de8": {
+   "company": "Métis Nation of Ontario",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Documentation Specialist, Early Learning and Child Care Program"
   },
   "4df1c9d31e1a465fc5a276a8d9be0cdc5c1ec534": {
    "company": "McKesson",
@@ -18539,6 +18704,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Software Engineering Developer, Air & Naval"
+  },
+  "4f90297e7a07e9f28c72f1b0710568d3d26cce33": {
+   "company": "SLB",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "DCN Connectivity Engineer"
   },
   "4f96134808cda1a06c33588d07f5e5acb0d28cb4": {
    "company": "VisionWorks Optometry",
@@ -19670,6 +19841,15 @@
    "gaps": [],
    "title": "Software Engineering Intern - Summer 2027"
   },
+  "5502105f94e42194c7bf0cf76d30edcaac757e07": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [
+    "Salesforce",
+    "Tableau"
+   ],
+   "title": "2027 Insurance, Summer Business and Data Analyst (4-16 months)"
+  },
   "55148768542af103343d65c67d466e9fb189c447": {
    "company": "Woodbineentertainment",
    "date": "2026-10-20",
@@ -20103,6 +20283,12 @@
    "gaps": [],
    "title": "Financial Analyst"
   },
+  "571efd6d57592ce2593a4211026c31ceef934ad9": {
+   "company": "Novita AI",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "IT & Compliance Engineer"
+  },
   "572458defff25446c59ae7e5983595d9c6c961c2": {
    "company": "Wawanesa",
    "date": "2026-11-24",
@@ -20154,6 +20340,15 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Buyer, Equipment and Data Centre Sourcing"
+  },
+  "5745859abfb0b18e44ba8f7639b0efdc163eb48e": {
+   "company": "RBC",
+   "date": "2026-12-15",
+   "gaps": [
+    "SAS",
+    "Snowflake"
+   ],
+   "title": "2027 Wealth Management Summer Data Analyst (4-16 months)"
   },
   "5745a3c155c3be4b517e5838f3d7b229b4fc0513": {
    "company": "Canadian Tire",
@@ -20210,6 +20405,16 @@
     "GraphQL"
    ],
    "title": "Automation Engineer, Agentic Orchestration"
+  },
+  "577edf7c04250a5954c41445bf84f7f5e13d1843": {
+   "company": "Novita AI",
+   "date": "2026-12-15",
+   "gaps": [
+    "Flink",
+    "Hadoop",
+    "Kafka"
+   ],
+   "title": "Data Engineer"
   },
   "57807f750046600ac09dd42f31279e6ff9b703a4": {
    "company": "Ridgetech",
@@ -21141,6 +21346,12 @@
     "Selenium"
    ],
    "title": "Engineer or Engineer-In-Training, Processing, Water Operations"
+  },
+  "5bc76b7f6282395e35985b4ea768a28dbab551ef": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Summer 2027, PCO National Office - Technical Operations"
   },
   "5bd63d6f9589370beb570901c8f3468189acf877": {
    "company": "Creationtech",
@@ -22924,6 +23135,12 @@
    "gaps": [],
    "title": "Employment Specialist"
   },
+  "6316d9e5f412f90a27c52f03cc1a5a686f5c830b": {
+   "company": "Instrumentation Technologies Solutions",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "SUPPORT ENGINEER"
+  },
   "6341f8643cab4ca75d35fdbedfcd47a9433f34d6": {
    "company": "Asana",
    "date": "2026-10-10",
@@ -23701,6 +23918,12 @@
    "gaps": [],
    "title": "Investment Specialist, Mutual Funds"
   },
+  "66db544a2c57c32c7bcd18897c5072233954f8f0": {
+   "company": "Vancouver Coastal Health",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Evaluation Scientist, (C2E2) Centre for Clinical Epidemiology and Evaluation, VCHRI"
+  },
   "66f0e3ecf49843231c64d89b9b9d8c31d8274ebd": {
    "company": "BigGeo",
    "date": "2026-11-19",
@@ -23748,6 +23971,15 @@
     "Cisco"
    ],
    "title": "Information Systems Co-op"
+  },
+  "67214b3cd8b842cfed0e280898a2192cff18ec9b": {
+   "company": "Klick",
+   "date": "2026-12-15",
+   "gaps": [
+    "Looker",
+    "Tableau"
+   ],
+   "title": "Associate Analyst, Summer 2027"
   },
   "6727061853eb17f160b7fce49e79ab6b1ba217af": {
    "company": "U.S. Bank",
@@ -25176,6 +25408,12 @@
    "date": "2026-11-25",
    "gaps": [],
    "title": "Research Scientist- Cell culture"
+  },
+  "6db2889d4228d1578141f2bc3c0e03db05d8e9b5": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Benefits Education Specialist - Remote"
   },
   "6db67c82ddb548bc8e0b20709327563f7370dbeb": {
    "company": "Extendicare",
@@ -26684,6 +26922,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "74775e2703aabcee27ee2b1f0377096a902d83c6": {
+   "company": "Treewalk Consulting Inc.",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "GTM Engineer"
+  },
   "747c9e515d6348c4ad0158eea4f6e1938dbe2b0e": {
    "company": "BMO",
    "date": "2026-11-10",
@@ -27247,6 +27491,16 @@
     "Java"
    ],
    "title": "data Intern"
+  },
+  "770557028b3aee177efb26a030210474bf6afbb0": {
+   "company": "Databricks",
+   "date": "2026-12-15",
+   "gaps": [
+    "BigQuery",
+    "Redshift",
+    "Snowflake"
+   ],
+   "title": "Forward Deployed Engineer- Toronto, CA"
   },
   "770c3bbe2fce35d60b3b6639f30617f44f80d79c": {
    "company": "Oshkoshcorporation",
@@ -27966,6 +28220,14 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
+  },
+  "7a180ed62d54322b3c952fbadb0c24ba6ddd90e0": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [
+    "SAS"
+   ],
+   "title": "Wealth Management - Data Analytics Internship/Co-op - Summer 2027"
   },
   "7a18dafa462c159a0dc01ff595a5925628f93e28": {
    "company": "Ontario Medical Association",
@@ -29664,6 +29926,15 @@
    "gaps": [],
    "title": "Mortgage Specialist - Kitchener, Cambridge, Waterloo Areas"
   },
+  "808864cf67166625f3a0867b4247e304d80f2cc0": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [
+    "Appium",
+    "Maven"
+   ],
+   "title": "Quality Assurance Testing Specialist"
+  },
   "808fbbe28c5811bb53ab3b94e75e74946dfe23df": {
    "company": "Lifeworks",
    "date": "2026-11-06",
@@ -30617,6 +30888,12 @@
    "gaps": [],
    "title": "Firmware QA Specialist"
   },
+  "84b25aa59450ce335ae50afa1718c788b8eaac05": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Analyst Intern Co-op - GWO"
+  },
   "84b912fb88686ab28f4d5865903e1fc86f10b8b8": {
    "company": "Veeva",
    "date": "2026-10-07",
@@ -30702,6 +30979,12 @@
    ],
    "title": "GBM - Corporate Banking, Credit Analytics Group (CAG) Internship/Co-op - Summer 2027"
   },
+  "852cd6d5afccf91bccde91754b0eedb2bf537f6f": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Virtual - Client Portfolio Specialist"
+  },
   "852ea5879c67bc6dc7d6a21cf569cbd59018afd2": {
    "company": "ELITS",
    "date": "2026-11-27",
@@ -30731,6 +31014,12 @@
     "GraphQL"
    ],
    "title": "Developer, RBC Amplify 2027, Vancouver"
+  },
+  "854b9cc18c91aad19a11ce4218986cdc1877bf0e": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months"
   },
   "854c395d051ff79afc0eb32c1167b10130bc04eb": {
    "company": "Nelson Education LTD",
@@ -30913,6 +31202,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Cloud Analyst"
+  },
+  "861e87258dd7d07fc586473dbd63ee67e77d2ac4": {
+   "company": "GHD",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Engineering Graduate, Environmental"
   },
   "862d2a7e347e379b7fa83869ea9a4ef1d902fa51": {
    "company": "Klick",
@@ -31267,6 +31562,12 @@
    "gaps": [],
    "title": "Maintenance & Renovations Specialist"
   },
+  "883eac12f4afec64ba236ed72667bd69385ae0b1": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Velocity - GWO - Analyst Internship/Co-op (12-Month) - Fall 2027"
+  },
   "883ff65c20ddbe0a7a6022febe7bfecde7db5ae1": {
    "company": "DHL",
    "date": "2026-11-26",
@@ -31341,6 +31642,12 @@
     "Salesforce"
    ],
    "title": "IT Specialist, Integration & Automation"
+  },
+  "8875a549ad3dabcf1cc10003a1552d20e3c37a5c": {
+   "company": "Aritzia",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Information Technology - IT Service Specialist, Service Excellence"
   },
   "88765d062f6b2ca0629dd4c3b53862c9c9ee03ff": {
    "company": "BMO",
@@ -33005,6 +33312,12 @@
    "gaps": [],
    "title": "Program Delivery Specialist"
   },
+  "8f76dc15d14f5656c802d3566b73045fb7a5fa4b": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months"
+  },
   "8f8cfafa782d76486dffd0821cf2c93e2a2d7567": {
    "company": "Acosta",
    "date": "2026-11-12",
@@ -33525,6 +33838,15 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "Proposal Developer – Renewables (CAN)"
+  },
+  "91dade4c6e6fcced632dd79a8ece503146030d12": {
+   "company": "Mackenzie Investments",
+   "date": "2026-12-15",
+   "gaps": [
+    "SAP",
+    "Salesforce"
+   ],
+   "title": "Summer Intern 2027 - Platform Developer (Toronto Office)"
   },
   "91dfe1bc76fb5418954f1f70deb814267ebba946": {
    "company": "Karis",
@@ -34979,6 +35301,14 @@
    ],
    "title": "AI Data Scientist"
   },
+  "9806114892083d9ca6d6e173bad5c741397737a0": {
+   "company": "Okta",
+   "date": "2026-12-15",
+   "gaps": [
+    "Salesforce"
+   ],
+   "title": "Systems Documentation Associate"
+  },
   "9810d8da835deaf5e4fdf96123cd54327e776ea4": {
    "company": "Mastercard",
    "date": "2026-12-13",
@@ -35262,6 +35592,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Rotational Engineer - Summer 2027"
+  },
+  "9959077657d00cb0345d7dd58a8a54873cf93315": {
+   "company": "Alberta Newsprint",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Electrical & Instrumentation Engineer / Engineering Technologist"
   },
   "995dc10b736b5c0ca656d737714fe5f31792a68f": {
    "company": "Mufgub",
@@ -36116,6 +36452,12 @@
    "gaps": [],
    "title": "Product Developer, Apparel (6 Month Contract)"
   },
+  "9d61b95a7fa34f2d1a5251dfb2919c6366a042e5": {
+   "company": "Government of Nunavut",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Nunavut 3000 Community Development Officer - Technical"
+  },
   "9d636fafbf7f52362f37e9667aef504e692ede90": {
    "company": "NearSource",
    "date": "2026-11-22",
@@ -36897,6 +37239,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Internship, IT sector, Fall 2026"
+  },
+  "a136881a0f80d8ea21bc5d2823ccc39611ed8eee": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Fully Remote - Benefits Coordination Specialist"
   },
   "a1379f193ad4c8e1d85deae90880146f2acf41e3": {
    "company": "Ia",
@@ -39541,6 +39889,12 @@
    ],
    "title": "Platform Engineer - AI Engineering"
   },
+  "ad9ebaa2176a7fc662da4b97a8a6af32ddeb307a": {
+   "company": "Bursting Silver",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Technical Development Consultant (Software Developer)"
+  },
   "adadd7675482cc388b3eb320c552fefdb4ee6c8b": {
    "company": "Netagen",
    "date": "2026-11-27",
@@ -39662,6 +40016,14 @@
     "SAP"
    ],
    "title": "Payroll Analyst"
+  },
+  "ae6341d08833cb658948e881d0994fc182cd36e7": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [
+    "Salesforce"
+   ],
+   "title": "2027 Wealth Management, Summer Finance Analyst (4-16 months)"
   },
   "ae6b925cca900ce3cd713382b3142ce0dad1cf0e": {
    "company": "Intact",
@@ -40127,6 +40489,12 @@
     "Salesforce"
    ],
    "title": "Business Operations Analyst"
+  },
+  "b06fc049f06f04f4153c690245c823fd9237d1f1": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months"
   },
   "b073d8597a3d49cff595bd73edbbb384359479f0": {
    "company": "Loomex Group",
@@ -42374,6 +42742,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "ba4a34ee0fff908bcece5449954ec7aa130dda88": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Canadian Banking – Technology & Analysis Co-op Intern"
+  },
   "ba5ed20a4d1349f97020b5d29957f7881276ffd9": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -42968,6 +43342,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Customer Experience Specialist - French Bilingual"
+  },
+  "bcd88d42775b13c63c4d60ab0c3cf4f690465ec5": {
+   "company": "Defence Construction Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Specialist, Innovation Support"
   },
   "bce05e9245ecb269ea0f99f11a757dcfcb924370": {
    "company": "Spark Power",
@@ -43701,6 +44081,12 @@
    "gaps": [],
    "title": "QA Analyst"
   },
+  "c0360e916819ce6767faf0d84c111f5386553ed1": {
+   "company": "Veritext",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Transcription Services Specialist, Court Services"
+  },
   "c036725cafa162dac7cb25c0aa486b8df74947d2": {
    "company": "Bestbuycanada",
    "date": "2026-11-12",
@@ -43802,6 +44188,14 @@
     "Tableau"
    ],
    "title": "Year-Round Intern - Stress Testing & Liquidity Management"
+  },
+  "c0c1c3f4cc0fcf81bd5c3a8ba97e8283f15043dd": {
+   "company": "Region of Waterloo",
+   "date": "2026-12-15",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "SAP HXM and Workforce Management Systems Analyst"
   },
   "c0c24ea2b4c0aba848a54cde8d19eba46dba7255": {
    "company": "Wintrust",
@@ -44915,6 +45309,14 @@
    "gaps": [],
    "title": "Design Engineer"
   },
+  "c535c8dbee308bd705bba6249fb8ebb721d085f8": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [
+    "Hadoop"
+   ],
+   "title": "2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months"
+  },
   "c538494c0abffec786d87bcb088f1781c4d0feba": {
    "company": "Instacart",
    "date": "2026-11-11",
@@ -45654,6 +46056,18 @@
     "SAP"
    ],
    "title": "Specialist, Reporting and Performance, Post Collection System – Alberta/Yukon - Hybrid"
+  },
+  "c83a22d24896cc0ceee63666eb3bf5229b3cfdcd": {
+   "company": "Geotab",
+   "date": "2026-12-15",
+   "gaps": [
+    "Ansible",
+    "BigQuery",
+    "Grafana",
+    "Prometheus",
+    "microservices"
+   ],
+   "title": "Site Reliability Engineering"
   },
   "c83ac123a2b6517b512324e0d8cfa4faccf86b65": {
    "company": "Ia",
@@ -48153,6 +48567,12 @@
    "gaps": [],
    "title": "Data Engineer"
   },
+  "d30cd12239f9a9cf78aeff01438ca0c43c142c0c": {
+   "company": "RBC",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2028 Capital Markets, Global Investment Banking Summer Analyst (4 Months)"
+  },
   "d31b9dd2568dfb1dabeb9ba50c461252bf9d1d8c": {
    "company": "Ellisdon",
    "date": "2026-11-13",
@@ -48387,6 +48807,12 @@
    ],
    "title": "Spanish - Business Analyst"
   },
+  "d402d66c8df8ecb6d8913957d626b07045771020": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "2027 Wealth Management, Summer Technology/Developer (4-16 months)"
+  },
   "d411f309389d60010d86c8c92944adb8b0c8235b": {
    "company": "Ricoh",
    "date": "2026-12-03",
@@ -48396,6 +48822,14 @@
     "integration testing"
    ],
    "title": "Co-op, Software Developer"
+  },
+  "d41760f06aaab369bc9d3d28749429cf0480ff54": {
+   "company": "Hydro One",
+   "date": "2026-12-15",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Commercial Analyst"
   },
   "d418d6bfcc47d4505d878f2b2db0b742ca7b2e71": {
    "company": "Banac",
@@ -48808,6 +49242,12 @@
     "Oracle"
    ],
    "title": "Database Developer (Oracle / MS SQL)"
+  },
+  "d576f1ea21db94cb3a5fc647a4dd74b784950eda": {
+   "company": "Tailscale",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Security Operations Engineer"
   },
   "d57ffa7ee6d34f8fd42f5141aeb8328cb7aef4f4": {
    "company": "Love Environment Inc",
@@ -50117,6 +50557,12 @@
    "date": "2026-11-20",
    "gaps": [],
    "title": "Technical Consultant (PACS)"
+  },
+  "db4f03d94c58578b8c44c4ae208e26b061393b0a": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Fully Remote - Member Benefits Specialist"
   },
   "db51929f283051a0a81b1b05cc02faf0995d9a7a": {
    "company": "Telus Health",
@@ -51956,6 +52402,12 @@
    ],
    "title": "Testing Analyst"
   },
+  "e2396d5e3ea6e4effa9353ebd8527333d8ca1a3e": {
+   "company": "RBC",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Summer 2027, PCO National Office - Technical Operations"
+  },
   "e23c9fecc03c74116baacc47766be70c3038eba1": {
    "company": "Trekor Metals Limited",
    "date": "2026-11-17",
@@ -52721,6 +53173,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Technical Service Analyst"
+  },
+  "e53a5703ec8f008d2418b13a0e8cb398edea795f": {
+   "company": "Rootly",
+   "date": "2026-12-15",
+   "gaps": [
+    "Salesforce"
+   ],
+   "title": "Revenue Operations Specialist"
   },
   "e5438864bc92d13a85def04ba5a328599b7709b5": {
    "company": "Evr",
@@ -55265,6 +55725,14 @@
    "gaps": [],
    "title": "Network Management Engineer"
   },
+  "f0948266bd6f56dd5e153a5be9401d84850c00bd": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [
+    "Trino"
+   ],
+   "title": "Platform Engineer Specialist"
+  },
   "f0b140189c1fd99309da398d7022bef3967eaf9e": {
    "company": "Chartright Air Group",
    "date": "2026-12-08",
@@ -55924,6 +56392,15 @@
    "gaps": [],
    "title": "Accounts Payable Specialist"
   },
+  "f4250d9f8bac50739dd548e5a2947ace523a39bc": {
+   "company": "Lyft",
+   "date": "2026-12-15",
+   "gaps": [
+    "gRPC",
+    "microservices"
+   ],
+   "title": "Software Engineer, Risk - Accident Reporting"
+  },
   "f4275a1ec810da4fedad0ea055f8bf966f2155fd": {
    "company": "Colliers",
    "date": "2026-10-10",
@@ -56276,6 +56753,12 @@
    "date": "2026-10-14",
    "gaps": [],
    "title": "Co-op Technical Writer"
+  },
+  "f5bdd55179046a81346663639f44002c8bba9537": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Fully Remote - Client Onboarding Specialist"
   },
   "f5cd1e4d9427210cc5f3ecd3797f78bb3d3d3d7e": {
    "company": "Workada",
@@ -57866,6 +58349,12 @@
    ],
    "title": "Cost Analyst"
   },
+  "fcd434f8c59cd313ce3347b37c729b711bcc51bc": {
+   "company": "Scotiabank",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027"
+  },
   "fcd688c3fa8d9d35fc19468a197b35d424c2b8f0": {
    "company": "Ryzesuperfoods",
    "date": "2026-11-21",
@@ -58367,6 +58856,12 @@
    "date": "2026-11-16",
    "gaps": [],
    "title": "Return to Work Specialist (Kinesiologist or Occupational Therapist)"
+  },
+  "ff5f9203359de29e0ad485cfc9137a3c39359b26": {
+   "company": "Samsara",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Applied Scientist, Safety AI"
   },
   "ff6a22ef85fb3d8543c4e260075e429bff068b9a": {
    "company": "Hp",
