@@ -2455,6 +2455,12 @@
    ],
    "title": "Engineering - Internal AI Transformation"
   },
+  "0a91286abd27846e02cf866aca083b53809dd99b": {
+   "company": "Finni Health",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Hybrid Board Certified Behavior Analyst (BCBA)- Ontario, OH"
+  },
   "0a9f34ec8aa825790a00c6f328a45051a8f98b77": {
    "company": "Eizie",
    "date": "2026-11-17",
@@ -3081,6 +3087,14 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Billing Specialist"
+  },
+  "0d8098e8db5e6a2640588854b2fb9f5b79d93e10": {
+   "company": "Applydigital",
+   "date": "2026-12-15",
+   "gaps": [
+    "GCP"
+   ],
+   "title": "IT Analyst"
   },
   "0d8335c121bef71c852340136da0eadd9dcfa648": {
    "company": "Wilsonhcg",
@@ -13232,6 +13246,12 @@
    "gaps": [],
    "title": "Project Engineer"
   },
+  "38527b10fffe6d28789d3425ba28dc89729465b6": {
+   "company": "Fvcdc",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Fund Development and Events Specialist"
+  },
   "3854e6edba6ad7cc14c493ea95ff42c4fc35c74c": {
    "company": "Bureau Veritas",
    "date": "2026-12-11",
@@ -18825,6 +18845,12 @@
    "gaps": [],
    "title": "Accounts Payable Specialist, NA"
   },
+  "500171d0e25c4ba6e0d508f56455f740f18cd52d": {
+   "company": "Lumeto",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Intern - Quality Assurance (QA)"
+  },
   "50126ae6d51b20331b94aa9cd20def84f5a47914": {
    "company": "Arcadion",
    "date": "2026-11-18",
@@ -22209,6 +22235,15 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "5ec63fdcb4bcc075228a0320d4602b5e4c84dacf": {
+   "company": "Scalepad",
+   "date": "2026-12-15",
+   "gaps": [
+    "CISSP / GIAC",
+    "CompTIA Security+"
+   ],
+   "title": "GRC Solutions Specialist (Onboarding & Adoption)"
   },
   "5ecadeff50dee4176ca194ebcb3e2faece7bc016": {
    "company": "Astra North Infoteck Inc.",
@@ -27461,6 +27496,14 @@
    "gaps": [],
    "title": "Production Specialist / Warehouse Labourer"
   },
+  "768e31747e4e0cc7fab390397bd4d1b58f93fa5d": {
+   "company": "Celestica",
+   "date": "2026-12-15",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Student Intern - Analytics Centre of Excellence"
+  },
   "769a9a73f83f48f7c88fee4e9789a45f5e5e66f2": {
    "company": "Trimble",
    "date": "2026-11-09",
@@ -30308,6 +30351,14 @@
    "gaps": [],
    "title": "Worker - Security"
   },
+  "820ddcdba1cf353d1804311bdf1366ca22a37d6d": {
+   "company": "Solace",
+   "date": "2026-12-15",
+   "gaps": [
+    "microservices"
+   ],
+   "title": "Software Developer in Test (Co-op Student)"
+  },
   "82141e75050e664c137fa27b74cc5dce21737866": {
    "company": "Nebius",
    "date": "2026-10-14",
@@ -31432,6 +31483,12 @@
    "date": "2026-11-24",
    "gaps": [],
    "title": "Procurement Operations Specialist"
+  },
+  "8772f33129165ee59c870265c412b84ee1eb8fb6": {
+   "company": "Celestica",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Engineering Data Analytics Intern"
   },
   "8775080e4bee8da9170dc846862c8be54f3a5247": {
    "company": "Immiland Canada Inc",
@@ -35545,6 +35602,14 @@
    ],
    "title": "Analyste des opérations financières, revenus fournisseurs / Financial Operations Analyst, Vendor Revenue"
   },
+  "98db6a298408886c0acdcbeb378e79d39af1b7d9": {
+   "company": "Celestica",
+   "date": "2026-12-15",
+   "gaps": [
+    "GCP"
+   ],
+   "title": "Engineering AI Development Intern"
+  },
   "98e90c896d515818794bf6c10e2457d02f03a39b": {
    "company": "OPENLANE",
    "date": "2026-11-05",
@@ -36372,6 +36437,12 @@
    "date": "2026-11-27",
    "gaps": [],
    "title": "Analyst Level 2 - Research and Development"
+  },
+  "9c9a4f574a69d2bc889ace7c65bb5712a4c20fe1": {
+   "company": "Cruxocm",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Junior Hydraulic/Simulation Engineer"
   },
   "9ca21d2246e4fc683f978367806596d150376f26": {
    "company": "Citi",
@@ -47029,6 +47100,12 @@
    "gaps": [],
    "title": "Project Analyst, Real Estate Capital Delivery"
   },
+  "cc8c415937b21d35585f0213a5d5d273e1265ea2": {
+   "company": "Creativeenergy",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Internal Job Posting - DES- Service Engineer"
+  },
   "cc9c4bb1d66deeebdd0ac738e2719fd541349b67": {
    "company": "Tailscale",
    "date": "2026-11-02",
@@ -48281,6 +48358,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Model Context Protocol/AI Developer"
+  },
+  "d15aa7099889904e0e2b8dca8bd5ac58c7df984a": {
+   "company": "Health Employers Association of BC",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Helpdesk Technician (9-month contract)"
   },
   "d15bc27db4fd5b5accb34151a1daded65c477b52": {
    "company": "Beautybarrage",
@@ -52101,6 +52184,12 @@
    "date": "2026-11-29",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "e0e3f1631267f2eff6d6a7128f65dff88b6e5232": {
+   "company": "Regionalgroup",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Financial Master Data & ERP Analyst"
   },
   "e0e83859008576608fb83e15a49cd612fc783109": {
    "company": "Corpay",

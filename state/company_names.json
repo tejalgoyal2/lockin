@@ -235,6 +235,10 @@
   "name": "LBMX",
   "checked": "2026-11-07"
  },
+ "BambooHR:lumeto": {
+  "name": "Lumeto",
+  "checked": "2026-12-15"
+ },
  "BambooHR:marsdd": {
   "name": "MaRS Discovery District",
   "checked": "2026-11-10"
@@ -321,7 +325,7 @@
  },
  "BambooHR:solace": {
   "name": "Solace",
-  "checked": "2026-11-12"
+  "checked": "2026-12-15"
  },
  "BambooHR:spoonity": {
   "name": "Spoonity",
@@ -549,7 +553,7 @@
  },
  "Workday:cheo.wd10.myworkdayjobs.com/external_site": {
   "name": "",
-  "checked": "2026-11-09"
+  "checked": "2026-12-15"
  },
  "Workday:ci.wd3.myworkdayjobs.com/ci_financial_external_career-site": {
   "name": "",
@@ -570,6 +574,10 @@
  "Workday:corpay.wd103.myworkdayjobs.com/ext_001": {
   "name": "Corpay",
   "checked": "2026-11-05"
+ },
+ "Workday:csagroup.wd3.myworkdayjobs.com/csagroup": {
+  "name": "CSA Group",
+  "checked": "2026-12-15"
  },
  "Workday:danaher.wd1.myworkdayjobs.com/danaherjobs": {
   "name": "",
@@ -646,6 +654,10 @@
  "Workday:gilead.wd1.myworkdayjobs.com/gileadcareers": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:goodlifefitness.wd3.myworkdayjobs.com/careers": {
+  "name": "",
+  "checked": "2026-12-15"
  },
  "Workday:harriscomputer.wd3.myworkdayjobs.com/htn": {
   "name": "",
