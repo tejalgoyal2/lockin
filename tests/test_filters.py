@@ -200,3 +200,14 @@ def test_it_service_desk_track_keeps_its_excludes(filters, title):
 
 def test_lower_case_it_is_not_an_it_title(filters):
     assert filters.role_tier("Make it Happen Specialist") == "generic"
+
+
+@pytest.mark.parametrize("title", [
+    "2027 Wealth Management Summer Data Analyst (4-16 months)", "IT Intern (May 2027) (4 - 8 months)",
+])
+def test_student_work_terms_are_not_graduate_jobs(filters, title):
+    assert not filters.not_student_only(title)
+
+
+def test_chip_design_is_not_an_ai_job(filters):
+    assert not filters.title_not_excluded("ASIC Implementation Engineer, Low Power AI")

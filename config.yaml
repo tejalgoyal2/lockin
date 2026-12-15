@@ -363,6 +363,12 @@ title:
     - security license
     - security coordinator
     - procurement          # "IT Procurement Specialist": the IT support track lets "IT" titles in
+    # chip design: "ASIC Implementation Engineer, Low Power AI" passed on "AI" (Dec 14)
+    - asic
+    - rtl
+    - physical design
+    - design verification
+    - silicon
     - buyer
     - security guard
     - aquatics
@@ -386,6 +392,8 @@ title:
     - PEY
   student_regex:
     - '\b(summer|winter|fall)\s+20\d\d\b'
+    - '\b20\d\d\b.*\b(summer|winter|fall)\b'       # "2027 Wealth Management Summer Data Analyst"
+    - '\(\s*\d+\s*-\s*\d+\s*months?\s*\)'          # a work term: "(4-16 months)", "(4 - 8 months)"
   grad_signal:           # ... unless the title also says it is for graduates (the season only says when it starts)
     - '\bnew[\s-]?grad'
     - '\brecent\s+grad'
@@ -419,6 +427,7 @@ company:
     - workada                # reposted Job Bank listings
     - crossover
     - affirm                 # the owner's call
+    - jobsforhumanity        # reposts other employers' jobs ("Copy of Copy of Copy of Data Analyst", Dec 13)
 
 employers:
   # Employers whose entry-level jobs are worth a look even when the description matches only part of your stack: big tech,

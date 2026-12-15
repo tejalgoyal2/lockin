@@ -183,19 +183,28 @@ def _date_from_pages(records: list[dict], client, started: float) -> None:
 # --- a posting's page --------------------------------------------------------------------------
 
 class _ByClass(HTMLParser):
-    """Inner HTML of the first element with a given class (nested tags of the same name are followed)."""
+    """Inner HTML of the first element with a given class (nested tags of the same name are followed). With `itemprop`,
+    every element carrying that schema.org itemprop instead (the newer layout splits the description into several)."""
 
-    def __init__(self, cls: str):
+    def __init__(self, cls: str = "", itemprop: str = ""):
         super().__init__(convert_charrefs=False)
-        self.cls, self.depth, self.tag, self.parts = cls, 0, "", []
+        self.cls, self.itemprop, self.depth, self.tag, self.parts = cls, itemprop, 0, "", []
+
+    def _wanted(self, attrs) -> bool:
+        a = dict(attrs)
+        if self.itemprop:
+            return a.get("itemprop") == self.itemprop
+        return self.cls in (a.get("class") or "").split() and not self.parts
 
     def handle_starttag(self, tag, attrs):
         if self.depth:
             if tag == self.tag:
                 self.depth += 1
             self.parts.append(self.get_starttag_text())
-        elif self.cls in (dict(attrs).get("class") or "").split() and not self.parts:
+        elif self._wanted(attrs):
             self.tag, self.depth = tag, 1
+            if self.itemprop and self.parts:
+                self.parts.append("<br>")
 
     def handle_endtag(self, tag):
         if self.depth:
@@ -226,6 +235,10 @@ def parse_detail(page_html: str) -> str:
     body = _ByClass("jobdescription")
     body.feed(page_html or "")
     text = html_to_text("".join(body.parts))
+    if not text:                       # the newer "jobDisplay" layout (Deloitte, Dec 2026): itemprop="description" blocks
+        body = _ByClass(itemprop="description")
+        body.feed(page_html or "")
+        text = html_to_text("".join(body.parts))
     if not text:
         raise SuccessFactorsError("no jobdescription block on the page: the markup changed")
     return text
