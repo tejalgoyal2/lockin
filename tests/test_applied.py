@@ -154,12 +154,12 @@ def test_job_id_params_keep_different_postings_apart(tmp_path, key):
                        url="https://umbrella.example/careers/opportunities/?gh_jid=111")) == "url"
 
 
-def test_same_role_with_different_url_suffix_matches_on_company_and_title(tmp_path, key):
+def test_same_role_with_an_apply_suffix_matches_on_the_link(tmp_path, key):
     s = make(tmp_path, key)
     feed_job = job(company="hooli", company_name="Hooli",
                    title="Platform Engineer New Grad - Data Systems",
                    url="https://jobs.ashbyhq.com/hooli/aaaa-1111/application?embed=true")
-    assert s.match(feed_job) == "company+title"        # the /application suffix defeats the URL match
+    assert s.match(feed_job) == "url"                  # the /application form is the same posting (dedupe.canonical_url)
 
 
 def test_company_alias_via_company_names(tmp_path, key):

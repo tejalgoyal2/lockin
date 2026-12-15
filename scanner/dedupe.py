@@ -29,6 +29,8 @@ def canonical_url(url: str) -> str:
     if not parts.netloc:
         return url or ""
     path = parts.path.rstrip("/")
+    # The apply form is the same posting: Ashby ".../<id>/application?embed=true" (Simplify's links), Lever ".../<id>/apply"
+    path = re.sub(r"/(?:application|apply)$", "", path)
     keep = sorted((k, v) for k, v in parse_qsl(parts.query) if k.lower() in JOB_ID_PARAMS)
     query = f"?{urlencode(keep)}" if keep else ""
     return f"{parts.scheme}://{parts.netloc.lower()}{path}{query}"

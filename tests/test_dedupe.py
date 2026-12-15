@@ -121,3 +121,10 @@ def test_merge_keeps_the_readable_company_name_from_simplify():
               location="Gatineau, Canada", url="https://a/1", source="Workday")
     (merged,), _ = dedupe([simp, ats])
     assert merged.company == "motorolasolutions" and merged.company_name == "Motorola"
+
+
+def test_an_apply_link_is_the_same_posting():
+    from scanner.dedupe import canonical_url
+    a = "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f"
+    assert canonical_url(a + "/application?embed=true") == canonical_url(a)
+    assert canonical_url("https://jobs.lever.co/acme/123/apply") == canonical_url("https://jobs.lever.co/acme/123")
