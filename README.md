@@ -28,7 +28,8 @@ How it decides is in [SPEC.md](SPEC.md). Using the Feed to get interviews: [docs
 **Score** is role + skills + level, read off the posting by fixed rules (no model, so the same posting always gets
 the same number):
 
-- **role**: 2 if the title is a role you target (software, data, ML / AI, cloud, security ...), 1 for a neighbouring
+- **role**: 2 if the title is a role you target (software, data, ML / AI, cloud, security ..., or the IT service desk
+  track: help desk, IT support, sysadmin, SOC, IAM), 1 for a neighbouring
   tech role (IT, systems, QA, technical support ...), 0 for a generic title (Analyst, Engineer, Specialist).
 - **skills**: 2 if the posting names 4+ of your tools and they are 60 %+ of the tech it asks for, 1 for 2+ tools and
   40 %+. A tool in the job title counts double ("Java Developer" is a Java job). A targeted role whose posting names
@@ -59,8 +60,8 @@ row, and `state/seen.json` makes sure the job never comes back to haunt you.
    `watchlist.auto.yaml` (read live) and the job sites below.
 2. Filter by freshness (7 days), Canadian location (BC, Alberta, Ontario, remote; not Quebec-only), company
    blocklist (staffing agencies and reposters included), language, title and seniority (`config.yaml`). Titles must
-   name your kind of work (software, AI / ML, data, cloud, security, QA); IT operations (help desk, sysadmin, network
-   admin) is not read. "Senior", "Staff", "Principal" and "Director of Vibes" do
+   name your kind of work (software, AI / ML, data, cloud, security, QA) or the IT service desk track (help desk,
+   service desk, desktop / IT support, junior sysadmin, SOC, IAM: the way into cyber security). "Senior", "Staff", "Principal" and "Director of Vibes" do
    not make it through.
 3. Fetch each description and apply the JD rules: dropped if it asks for more than 2 years ("2-5 years", "3+"; "1-5
    years" passes), requires French, a security clearance or current enrollment, or does not show a tech job (the less
@@ -79,7 +80,10 @@ row, and `state/seen.json` makes sure the job never comes back to haunt you.
 GitHub starts scheduled workflows late on this repo and fires only one or two of eight daily crons (measured), so the
 workflow is triggered every hour and the first trigger before a slot waits for it (one at a time), scans on time and records the slot in
 `state/last_slot`; the triggers behind it stop in seconds. A slot nobody reached is still run up to 4 hours late, and
-the 7-day window covers anything worse.
+the 7-day window covers anything worse. The on-time trigger is a Cloudflare Worker (`cloudflare/trigger`): its cron
+dispatches the workflow at 13:58 and 21:58 UTC (backup 14:40 / 22:40), and the gate turns that into a scan at the slot.
+It needs one secret, a fine-grained GitHub token for this repository with Actions read and write:
+`cd cloudflare/trigger && npx wrangler secret put GH_TOKEN`. Without it the hourly cron above still runs the scans.
 
 ## Running it from GitHub (Actions tab)
 

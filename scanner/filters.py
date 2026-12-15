@@ -64,6 +64,8 @@ class Filters:
     drop_other_areas: bool = False
     title_generic: list = field(default_factory=list)   # the generic part of title_weak (engineer, analyst, specialist ...)
     notable: list = field(default_factory=list)         # employers.notable: (letters only, whole-word pattern)
+    title_support: list = field(default_factory=list)   # IT service desk track: help desk, IT support, SOC, IAM ...
+    support_allow: list = field(default_factory=list)   # exclude_phrases a support title is exempt from (technician ...)
 
     @classmethod
     def from_config(cls, cfg: dict) -> "Filters":
@@ -77,6 +79,8 @@ class Filters:
             title_weak=(_prefix(title["weak"]) + _words(title.get("weak_words")) + _words(title.get("weak_words_cs"), 0)
                         + _prefix(title.get("generic"))),
             title_generic=_prefix(title.get("generic")),
+            title_support=_prefix(title.get("support")) + _words(title.get("support_words_cs"), 0),
+            support_allow=[fold(p) for p in title.get("support_allow") or []],
             notable=[(re.sub(r"[^a-z0-9]", "", fold(n)), re.compile(r"\b" + re.escape(fold(n)) + r"\b"))
                      for n in (cfg.get("employers") or {}).get("notable") or []],
             title_exclude=(
@@ -210,8 +214,8 @@ class Filters:
         return _any(self.english_roles, title)
 
     def title_tier(self, title: str) -> str | None:
-        """'strong' passes outright, 'weak' matches only generic words, None is no match."""
-        if _any(self.title_strong, title):
+        """'strong' passes outright (a core or IT support title), 'weak' matches only generic words, None is no match."""
+        if _any(self.title_strong, title) or _any(self.title_support, title):
             return "strong"
         return "weak" if _any(self.title_weak, title) else None
 
@@ -228,24 +232,36 @@ class Filters:
 
     def role_tier(self, title: str) -> str | None:
         """How close the title is to the roles the owner targets: "core" (software, data, ML, cloud, security ...),
-        "adjacent" (another tech role: IT, systems, QA, embedded ...), "generic" (Analyst, Engineer, Specialist with no
-        tech word: only the description can vouch for it), None (no title word matches)."""
+        "support" (the IT service desk track: help desk, IT support, sysadmin, SOC, IAM), "adjacent" (another tech role:
+        systems, QA, embedded ...), "generic" (Analyst, Engineer, Specialist with no tech word: only the description can
+        vouch for it), None (no title word matches)."""
         if _any(self.title_strong, title):
             return "core"
+        if _any(self.title_support, title):
+            return "support"
         if not _any(self.title_weak, title):
             return None
         generic = {id(p) for p in self.title_generic}
         return "adjacent" if any(p.search(title) for p in self.title_weak if id(p) not in generic) else "generic"
 
+    def _strong(self, title: str) -> bool:
+        return _any(self.title_strong, title) or _any(self.title_support, title)
+
+    def _phrases(self, title: str) -> list:
+        """The exclude_phrases that apply: a support title ("Desktop Support Technician") is exempt from support_allow."""
+        if not self.support_allow or not _any(self.title_support, title):
+            return self.title_exclude_phrases
+        return [p for p in self.title_exclude_phrases if _label(p) not in self.support_allow]
+
     def title_not_excluded(self, title: str) -> bool:
         if _any(self.title_exclude, title):
             return False
         folded = fold(title)
-        if _any(self.title_exclude_phrases, folded):
+        if _any(self._phrases(title), folded):
             return False
         # "soft" excludes (coordinator, marketing, technician ...) only count when the title's only tech match is a generic
         # word: "IT Coordinator" and "Data Coordinator" have a strong one and pass, "Event Coordinator" does not.
-        return not (_any(self.title_exclude_weak, title) and not _any(self.title_strong, title))
+        return not (_any(self.title_exclude_weak, title) and not self._strong(title))
 
     def exclusion_reason(self, title: str) -> str | None:
         """The first title-exclude rule that matches, as the word or phrase written in config.yaml ("senior", "lead",
@@ -254,10 +270,10 @@ class Filters:
             if pat.search(title or ""):
                 return _label(pat)
         folded = fold(title)
-        for pat in self.title_exclude_phrases:
+        for pat in self._phrases(title):
             if pat.search(folded):
                 return _label(pat)
-        if not _any(self.title_strong, title):
+        if not self._strong(title):
             for pat in self.title_exclude_weak:
                 if pat.search(title or ""):
                     return _label(pat)
@@ -267,8 +283,8 @@ class Filters:
         """Every title-exclude rule that matches (a rule that is the only one is the one a change would free the job from)."""
         out = [_label(p) for p in self.title_exclude if p.search(title or "")]
         folded = fold(title)
-        out += [_label(p) for p in self.title_exclude_phrases if p.search(folded)]
-        if not _any(self.title_strong, title):
+        out += [_label(p) for p in self._phrases(title) if p.search(folded)]
+        if not self._strong(title):
             out += [_label(p) for p in self.title_exclude_weak if p.search(title or "")]
         return out
 

@@ -161,7 +161,9 @@ def test_the_place_shown_is_the_first_in_the_owners_order(filters):
 @pytest.mark.parametrize("title, tier", [
     ("Software Developer", "core"), ("Data Scientist", "core"), ("Marketing Data Analyst", "core"),
     ("QA Analyst", "adjacent"), ("Junior Systems Analyst", "adjacent"), ("QA Engineer", "adjacent"),
-    ("IT Support Analyst", "generic"), ("Help Desk Technician", None), ("Network Administrator", None),
+    ("IT Support Analyst", "support"), ("Help Desk Technician", "support"), ("Network Administrator", "support"),
+    ("Service Desk Analyst I", "support"), ("SOC Analyst", "support"), ("IAM Analyst", "support"),
+    ("IT Security Analyst", "core"), ("Junior Systems Administrator", "support"),
     ("Treasury Analyst", "generic"), ("Solutions Engineer", "generic"), ("2027 Graduate Program, Enterprise Solutions", "generic"),
     ("Registered Nurse", None),
 ])
@@ -177,3 +179,35 @@ def test_a_german_posting_relabelled_as_canadian_is_not_kept(filters):
 def test_a_french_title_with_an_english_gloss_is_french(filters):
     assert not filters.language_ok("Concepteur de solutions de sécurité (Security Solutions Design)")
     assert filters.language_ok("Software Developer")
+
+
+@pytest.mark.parametrize("title", [
+    "Desktop Support Technician", "IT Service Desk Analyst", "Help Desk Analyst Tier 1", "IT Support Specialist",
+    "Junior Systems Administrator", "SOC Analyst I", "IAM Analyst", "Identity and Access Management Analyst",
+    "IT Assistant", "Technical Support Engineer", "Application Support Analyst", "IT Analyst",
+])
+def test_it_service_desk_titles_pass(filters, title):
+    assert filters.title_tier(title) == "strong" and filters.title_not_excluded(title)
+
+
+@pytest.mark.parametrize("title", [
+    "Senior Service Desk Analyst", "IT Manager", "IT Support Lead", "IT Procurement Specialist", "IT Recruiter",
+    "Data Centre Technician", "Security Systems Technician", "Sales Assistant",
+])
+def test_it_service_desk_track_keeps_its_excludes(filters, title):
+    assert not filters.title_not_excluded(title)
+
+
+def test_lower_case_it_is_not_an_it_title(filters):
+    assert filters.role_tier("Make it Happen Specialist") == "generic"
+
+
+@pytest.mark.parametrize("title", [
+    "2027 Wealth Management Summer Data Analyst (4-16 months)", "IT Intern (May 2027) (4 - 8 months)",
+])
+def test_student_work_terms_are_not_graduate_jobs(filters, title):
+    assert not filters.not_student_only(title)
+
+
+def test_chip_design_is_not_an_ai_job(filters):
+    assert not filters.title_not_excluded("ASIC Implementation Engineer, Low Power AI")

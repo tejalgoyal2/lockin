@@ -301,7 +301,7 @@ def relevance_reason(job: Job, fit, jdcfg: dict) -> str | None:
 
       core title, unmistakable ("Software Developer", "DevOps Engineer": `core_always`)  never doubted
       core title, ambiguous ("Event Security", "Field Data Collector")  a full description with no tech word at all fails
-      another tech title ("IT Analyst", "Systems Specialist")           a full description must name one tool or gap term
+      IT support or another tech title ("IT Analyst", "Systems Specialist")  a full description must name one tool or gap term
       generic title ("Analyst", "Specialist", "Engineer")               it must name `generic_min_skills` of the owner's
                                                                         tools (one, when it is shorter than `min_judge_chars`)
     """
@@ -311,7 +311,7 @@ def relevance_reason(job: Job, fit, jdcfg: dict) -> str | None:
         if not full or fit.n_terms or re.search(rel.get("core_always", "$^"), job.title, re.IGNORECASE):
             return None
         return "no tech term in the description"
-    if job.role == "adjacent":
+    if job.role in ("adjacent", "support"):
         return None if not full or fit.hard or fit.gaps else "no tool or technology named in the description"
     need = rel.get("generic_min_skills", 2) if full else 1
     return None if fit.hard >= need else f"generic title, {fit.hard} of your tools in the description (needs {need})"

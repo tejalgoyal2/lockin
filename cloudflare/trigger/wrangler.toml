@@ -1,0 +1,20 @@
+# lockin's on-time trigger: a Cloudflare Worker whose cron starts the scan workflow just before each slot.
+# GitHub's own schedule fires late or not at all (Dec 12: the 07:00 slot got no trigger; Dec 13: 27 minutes late), while
+# Cloudflare's cron runs within seconds. The workflow's gate (scanner/schedule.py) still decides: a trigger at 13:58 waits
+# two minutes and scans the 14:00 slot; the backup at 14:40 finds the slot done and stops.
+#
+# Deploy:  cd cloudflare/trigger && npx wrangler deploy
+# Secret:  npx wrangler secret put GH_TOKEN   (a fine-grained GitHub token: this repository only, Actions read and write)
+name = "lockin-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false              # no public URL: the Worker only runs on its cron
+
+[triggers]
+# UTC. Slots are 14:00 and 22:00 UTC (07:00 and 15:00 in British Columbia, UTC-7 all year).
+crons = ["58 13,21 * * *", "40 14,22 * * *"]
+
+[vars]
+REPO = "tejalgoyal2/lockin"
+WORKFLOW = "scan.yml"
+BRANCH = "main"

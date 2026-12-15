@@ -167,3 +167,24 @@ def test_a_notable_employer_adds_one_point_but_never_lifts_a_capped_job():
     partial = "Requirements:\n- Python and SQL\n- Kotlin and Kafka\n"
     assert (at("acme", partial), at("doordashcanada", partial)) == (3, 4)
     assert at("doordashcanada", STACK + "2+ years of experience.") == 2          # Exp 3 caps at 2
+
+
+# --- the IT service desk track (title.support) -----------------------------------------------------------------
+HELP_DESK = FILLER + ("Provide Tier 1 support through our ticketing system (ServiceNow). Troubleshoot Windows 11, Microsoft 365, "
+                      "printers and VPN; manage accounts in Active Directory and Entra ID; enrol devices in Intune; support MFA. "
+                      "1-2 years of help desk experience. CompTIA A+ is an asset.")
+
+
+def test_a_help_desk_job_reaches_the_feed():
+    reason, job = rate("IT Service Desk Analyst", HELP_DESK)
+    assert reason is None and job.role == "support" and job.rating == 4
+
+
+def test_a_junior_help_desk_job_is_a_5():
+    reason, job = rate("Junior Desktop Support Technician", HELP_DESK)
+    assert reason is None and job.rating == 5
+
+
+def test_a_help_desk_title_with_no_tech_in_the_description_is_dropped():
+    reason, _ = rate("Help Desk Analyst", FILLER)
+    assert reason is not None

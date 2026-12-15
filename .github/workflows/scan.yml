@@ -7,9 +7,15 @@ on:
     # workflow is triggered every hour; the `gate` job makes the first trigger before a slot wait for it and scan on time
     # (scanner/schedule.py, state/last_slot). Only one gate waits at a time (concurrency group `gate`): a later trigger
     # queues behind it and then finds the slot done. A slot no trigger reached in time still runs up to 4 h late.
+    # The on-time trigger is the Cloudflare Worker in cloudflare/trigger (a dispatch with scheduled=true at 13:58 and
+    # 21:58 UTC); this hourly cron is the backup for when the Worker or its token fails.
     - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
+      scheduled:
+        description: "Scheduled trigger (the Cloudflare Worker): scan the next slot once, like the cron"
+        type: boolean
+        default: false
       dry_run:
         description: "Dry run: scan and report, write nothing to Notion"
         type: boolean
@@ -44,8 +50,9 @@ jobs:
       - id: plan
         env:
           EVENT: ${{ github.event_name }}
+          SCHEDULED: ${{ inputs.scheduled }}
         run: |
-          if [ "$EVENT" != "schedule" ]; then echo "slot=manual" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$EVENT" != "schedule" ] && [ "$SCHEDULED" != "true" ]; then echo "slot=manual" >> "$GITHUB_OUTPUT"; exit 0; fi
           python3 -m scanner.schedule | tee plan.txt
           grep '^slot=' plan.txt >> "$GITHUB_OUTPUT"
           wait=$(grep '^wait=' plan.txt | cut -d= -f2)
@@ -101,7 +108,7 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}            # optional: Google for Jobs (skipped without it)
           APPLIED_KEY: ${{ secrets.APPLIED_KEY }}     # decrypts state/applied.json.enc in memory; optional
           # Inputs go through env vars, never straight into the script.
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && inputs.dry_run || 'false' }}
           MAX_ROWS: ${{ inputs.max_rows }}
           SINCE_DAYS: ${{ inputs.since_days }}
         run: |

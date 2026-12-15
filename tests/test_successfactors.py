@@ -129,3 +129,12 @@ def test_a_successfactors_posting_link_is_recognised_on_any_host():
     for other in ("https://jobs.rogers.com/search/", "https://acme.wd5.myworkdayjobs.com/en-US/Careers/job/T/Dev_1",
                   "https://example.com/job/x/12"):
         assert ats.detect_ats(other) != "SuccessFactors"
+
+
+def test_the_newer_layout_reads_every_itemprop_description_block():
+    from scanner.sources import successfactors as sf_mod
+    page = ('<div class="jobDisplay"><span itemprop="title">New Grad</span>'
+            '<span itemprop="description" class="rtltextaligneligible"><p>Build data pipelines in Python.</p></span>'
+            '<span itemprop="description"><ul><li>SQL and Azure</li></ul></span></div>')
+    text = sf_mod.parse_detail(page)
+    assert "Python" in text and "SQL and Azure" in text and "New Grad" not in text
