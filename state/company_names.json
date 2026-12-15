@@ -103,6 +103,10 @@
   "name": "Centrilogic",
   "checked": "2026-12-04"
  },
+ "BambooHR:charter": {
+  "name": "Charter Telecom",
+  "checked": "2026-12-15"
+ },
  "BambooHR:chrysos": {
   "name": "Chrysos",
   "checked": "2026-11-17"
@@ -247,6 +251,10 @@
   "name": "Morison Insurance Brokers",
   "checked": "2026-11-15"
  },
+ "BambooHR:msu": {
+  "name": "McMasters Student Union",
+  "checked": "2026-12-15"
+ },
  "BambooHR:navitas": {
   "name": "Navitas",
   "checked": "2026-11-19"
@@ -366,6 +374,10 @@
  "BambooHR:wasauksing": {
   "name": "Wasauksing",
   "checked": "2026-11-17"
+ },
+ "BambooHR:weirfouldsllp": {
+  "name": "WeirFoulds LLP",
+  "checked": "2026-12-15"
  },
  "BambooHR:wesley": {
   "name": "Wesley",

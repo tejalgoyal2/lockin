@@ -967,6 +967,12 @@
    "gaps": [],
    "title": "Field Technical Service Representative (Full Time Seasonal)"
   },
+  "041eb46ce78b81ee60d0d5a2f5dc295c4b0b587c": {
+   "company": "Charter Telecom",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "IT Program Coordinator"
+  },
   "04239dddd8721bac5eb6355b2741e4c439508585": {
    "company": "Long View Systems",
    "date": "2026-11-20",
@@ -2038,6 +2044,16 @@
    "date": "2026-10-24",
    "gaps": [],
    "title": "Mortgage Specialist Assistant"
+  },
+  "08dfb8ead9b53001e6d40a5ea7f4c712fc4c7012": {
+   "company": "Indwell",
+   "date": "2026-12-15",
+   "gaps": [
+    "Cisco",
+    "VLANs",
+    "firewalls"
+   ],
+   "title": "Information Technology (IT) Technician"
   },
   "08e09fb70f391ad696581a9d7e128e4f09a431bb": {
    "company": "G&A Robot",
@@ -5107,6 +5123,14 @@
    "date": "2026-11-20",
    "gaps": [],
    "title": "Transportation Engineer"
+  },
+  "15641a474d3e4b3876c07dbf73b337c7590aa92a": {
+   "company": "Deloitte",
+   "date": "2026-12-15",
+   "gaps": [
+    "microservices"
+   ],
+   "title": "AI & Data, Data Modernization & Migration (DMM)"
   },
   "1565f6bcc0c06438741d2125849f17bc0ab62c98": {
    "company": "Eurofins",
@@ -24454,6 +24478,12 @@
    "gaps": [],
    "title": "Product Owner, Artificial Intelligence Technology"
   },
+  "698cf138cf586a778fe4edbc1c23563d8d9e5ab6": {
+   "company": "Gentek",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "IT Administrator"
+  },
   "6992a41809482c262538796cfda1d243f450db4a": {
    "company": "PLATO",
    "date": "2026-11-25",
@@ -25446,6 +25476,12 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Accounting Specialist"
+  },
+  "6dec344f4ed865ee6aa9c37abfe44961cc90413b": {
+   "company": "Perion Network Ltd",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Help Desk Support Agent- Bilingual English/French (US or Canada ONLY)"
   },
   "6df126487a237236d0a7620ab6c9e65858cdc739": {
    "company": "Home Depot Canada",
@@ -27787,6 +27823,12 @@
     "Salesforce"
    ],
    "title": "Business Analyst, Toronto"
+  },
+  "7867255a3ef28c2713cb5b503f88f851f53ded82": {
+   "company": "Fiserv",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Production Support Associate-Tech Dept"
   },
   "786ad5f37f271cf1b1d1f130c322113dfde7c315": {
    "company": "Olg",
@@ -30652,6 +30694,12 @@
    "gaps": [],
    "title": "Mortgage Specialist Associate"
   },
+  "83a1be0a3105cce45a8a4462200491648f896d6c": {
+   "company": "McMasters Student Union",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Junior Information Technology (IT) Technician (McMaster Co-op or upcoming McMaster grad)"
+  },
   "83a99732c923b22bb4b5a41a658f0b470a9df361": {
    "company": "BDO Canada",
    "date": "2026-10-15",
@@ -32333,6 +32381,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Mortgage Specialist - Moncton, New Brunswick"
+  },
+  "8bb7752b3b5453904a19a3f77161f2baf8a9df0a": {
+   "company": "Deloitte",
+   "date": "2026-12-15",
+   "gaps": [
+    "CISSP / GIAC"
+   ],
+   "title": "Tech & Transformation, Engineering"
   },
   "8bc72f431b06b27050fa9316851d9487d541e779": {
    "company": "Veeva Systems",
@@ -34678,6 +34734,15 @@
    "gaps": [],
    "title": "Product Engineer, Nino"
   },
+  "956595b675564bcf2b7f9f005241ee055074c6c7": {
+   "company": "Interfor",
+   "date": "2026-12-15",
+   "gaps": [
+    "CompTIA A+",
+    "ITIL"
+   ],
+   "title": "Service Desk Support Technician"
+  },
   "9565f6b3eb8481903c38eb6244c0af661dc4cb47": {
    "company": "FCC",
    "date": "2026-10-10",
@@ -35523,6 +35588,12 @@
    "date": "2026-12-13",
    "gaps": [],
    "title": "Underwriting Analyst"
+  },
+  "98fe15e649462298e60bd53b1ac2962eee9ee8be": {
+   "company": "Amplitude",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Software Engineer I, Session Replay - Product Engineering"
   },
   "99066a98c6a5fa86744e8713d2d53b30b0517dcc": {
    "company": "Skyboxlabs",
@@ -39217,6 +39288,12 @@
    "date": "2026-11-25",
    "gaps": [],
    "title": "Data & AI Engineer: Pipelines, ML & Big Data"
+  },
+  "aa88e7f86498bf7cc8e208416078de669d61bcc3": {
+   "company": "The City of Red Deer",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "IT Project & Business Support Coordinator"
   },
   "aa9318bf2e8f2ae9b3380e3759ab0c675e5d087b": {
    "company": "Accuratenetworks",
@@ -55912,6 +55989,12 @@
    "gaps": [],
    "title": "Work at Home Data Entry Agent - Part Time"
   },
+  "f19e85cce8522344b6d5ae8d079b3322d16314cc": {
+   "company": "Sophos",
+   "date": "2026-12-15",
+   "gaps": [],
+   "title": "Threat Intelligence Analyst"
+  },
   "f1ac45f25e28f89cce3ce9968828d975ddfbf092": {
    "company": "BMO",
    "date": "2026-10-07",
@@ -58470,6 +58553,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Summer Analyst, Mergers and Acquisitions"
+  },
+  "fd50e0c4880f18f49a8a0727cb51d88e88b264d0": {
+   "company": "Amplitude",
+   "date": "2026-12-15",
+   "gaps": [
+    "GraphQL"
+   ],
+   "title": "Software Engineer I, Session Replay - Infrastructure"
   },
   "fd575193adee74801f7468bdb20f967590b8503d": {
    "company": "Orionsteel",
