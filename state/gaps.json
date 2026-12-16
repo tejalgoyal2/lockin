@@ -4732,6 +4732,15 @@
    "gaps": [],
    "title": "Fire Protection Engineer"
   },
+  "13df4f25d45f471f7323d5fa64723ea88c47e2b6": {
+   "company": "TrueContext",
+   "date": "2026-12-16",
+   "gaps": [
+    "MySQL",
+    "New Relic"
+   ],
+   "title": "Software Engineer, Backend"
+  },
   "13df9ef701026807c235a246f27da6f88e75b191": {
    "company": "Medline",
    "date": "2026-10-30",
@@ -8415,6 +8424,14 @@
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
   },
+  "222d3dc39c66313e4ab17fd81a9528d5270f5d34": {
+   "company": "Circular Materials",
+   "date": "2026-12-16",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Commodity, Revenue and Performance Analyst"
+  },
   "22325a230a49f6f2e8ab8ce8a84fdabe24d47aaf": {
    "company": "NSG Group",
    "date": "2026-11-16",
@@ -8498,6 +8515,14 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "228f84e53b1e06fe40e96f59dde3fa06c6ae23cd": {
+   "company": "TrueContext",
+   "date": "2026-12-16",
+   "gaps": [
+    "New Relic"
+   ],
+   "title": "Platform Engineer, Infrastructure"
   },
   "22969a715358fa28eb5e45b8c34487550c7dc3b3": {
    "company": "CIBC",
@@ -11566,6 +11591,12 @@
    "date": "2026-11-07",
    "gaps": [],
    "title": "Forward Deployment Engineer (FDE)"
+  },
+  "2f89baea2cccd84d1e27ca44f51068e77dafa72e": {
+   "company": "Kanz",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "IT Specialist: Flexible-Work Tech Support & Systems"
   },
   "2fa1da566c4f04c1f0dced549dc10fdbb77211aa": {
    "company": "Workada",
@@ -15145,6 +15176,15 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "Transportation Design Engineer / Technologist"
+  },
+  "3ee9f6d9b099aa19e2200889f820803a7621c71d": {
+   "company": "Crowe MacKay",
+   "date": "2026-12-16",
+   "gaps": [
+    "CompTIA A+",
+    "CompTIA Network+"
+   ],
+   "title": "IT Help Desk Technician - Tier 1"
   },
   "3ef040f753c261e697d348f99b376ff380fe9a49": {
    "company": "slihrms",
@@ -19198,6 +19238,12 @@
    "date": "2026-11-25",
    "gaps": [],
    "title": "Application Specialist"
+  },
+  "50446ba58cfc7d97b0b11c036f00e7e68e8fd501": {
+   "company": "Celestica",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Cloud Data Engineer"
   },
   "50482639d154e0c99520d5b02a198fd768b9ae4e": {
    "company": "Air Canada",
@@ -23495,6 +23541,12 @@
    "gaps": [],
    "title": "Production Assembler & Warehouse Specialist"
   },
+  "62af086477c235b038def90dcb34c8d341a7e71c": {
+   "company": "Rivian",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Build and Release Software Engineer"
+  },
   "62b88b0d947df46f52d35c3bb5a1df148e8377b1": {
    "company": "Jj",
    "date": "2026-10-13",
@@ -24855,6 +24907,12 @@
     "Salesforce"
    ],
    "title": "Remote Technical Support Specialist"
+  },
+  "6930b33d0b0e06ec942ee59f678b35d22f5c1b80": {
+   "company": "Camis",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Help Desk Technician I"
   },
   "693c182139286418dcdb726c068da6649e775a7b": {
    "company": "Amgen",
@@ -27037,6 +27095,12 @@
    "gaps": [],
    "title": "Application Scientist"
   },
+  "7260bbbdc66976dbc979a8886680f385024f2729": {
+   "company": "Valence, LLC",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Python Software Engineer"
+  },
   "7264cb3a919978ecaa64a996bc023c8d85667504": {
    "company": "Ledcor",
    "date": "2026-11-06",
@@ -28270,6 +28334,12 @@
    "date": "2026-11-18",
    "gaps": [],
    "title": "Emerging Transportation Technology Planner"
+  },
+  "7800c68d27b574452c7992435477ae9846935bb7": {
+   "company": "RBC",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months"
   },
   "780478a378603297cedcbaf272bd522446282142": {
    "company": "Snap",
@@ -30693,6 +30763,12 @@
    "gaps": [],
    "title": "Microsoft 365 Specialist"
   },
+  "81048f54d3ac8b1b5a375363511356191d35de87": {
+   "company": "Roblox",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "[2027] Software Engineer, Rendering - Early Career"
+  },
   "811e13b8d2edb81a5914e35038bd3384286e85f0": {
    "company": "Flex-N-Gate",
    "date": "2026-12-03",
@@ -30961,6 +31037,12 @@
    "date": "2026-10-10",
    "gaps": [],
    "title": "Technical Service Representative - 797 Remanufacturing"
+  },
+  "824203a01085df2f3184264244271b28f702bceb": {
+   "company": "Alberta Machine Intelligence Institute",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "AI Literacy Specialist"
   },
   "82428f12c22428439053002d75a397972190aa97": {
    "company": "The City of Red Deer",
@@ -34547,6 +34629,16 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Client Services Specialist - Mississauga, ON"
+  },
+  "9190dc798b746567840061fae35ee12a5ac7f599": {
+   "company": "Tigera",
+   "date": "2026-12-16",
+   "gaps": [
+    "BigQuery",
+    "Snowflake",
+    "microservices"
+   ],
+   "title": "ML Engineer"
   },
   "91a8024c98494e7e9d99b44a42e6ab6ccd165109": {
    "company": "Magnera Corporation",
@@ -39097,6 +39189,12 @@
    ],
    "title": "Quality Engineer"
   },
+  "a569208729a216b186d3919c3b984319628cb2fe": {
+   "company": "Elk Valley Resources",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "May 2027 Geographic Information Systems (GIS) Co-op"
+  },
   "a56f9c4185431d2de0d5bf23e95bffd2b296fdc8": {
    "company": "Trane Technologies",
    "date": "2026-11-22",
@@ -42091,6 +42189,15 @@
    "gaps": [],
    "title": "Regulatory Compliance Specialist"
   },
+  "b34f224167c4960c39bb6cd7f7773386455acb6c": {
+   "company": "Mna",
+   "date": "2026-12-16",
+   "gaps": [
+    "GCP",
+    "ITIL"
+   ],
+   "title": "Network Systems Analyst"
+  },
   "b34fac72b72e96ad46a38d46aa09a2079e0f94d2": {
    "company": "Amesconstruction",
    "date": "2026-11-09",
@@ -42619,6 +42726,16 @@
    "gaps": [],
    "title": "Business Intelligence Analyst Co-op"
   },
+  "b5dd7cfffda630db911706b21c3d3faf6724640b": {
+   "company": "Cohere",
+   "date": "2026-12-16",
+   "gaps": [
+    "Go",
+    "Grafana",
+    "Prometheus"
+   ],
+   "title": "Forward Deployed Engineer - Product Infra - Reliability"
+  },
   "b5de8b1bb7285127cfcfbf5bf62fd881b980fccb": {
    "company": "OneRiver Software",
    "date": "2026-11-09",
@@ -42940,6 +43057,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "UI Programmer"
+  },
+  "b744239afda14f601fdaddfce473a323d5b15f22": {
+   "company": "Agentis Capital Advisors",
+   "date": "2026-12-16",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Investment Banking Experienced Analyst - Infrastructure M&A Advisory"
   },
   "b744d8babe873aa5f6a4faa4b712f7adebee4950": {
    "company": "Cenovus",
@@ -45600,6 +45725,12 @@
    "gaps": [],
    "title": "Research Analyst - Geriatric Division Research"
   },
+  "c270fca73cc49b714e518cc834a5a190decd1f85": {
+   "company": "Golden River LED",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Machine Learning Engineer"
+  },
   "c2712ed13b05fcc9cefadafe7171a785f90472ec": {
    "company": "Hubinternational",
    "date": "2026-11-07",
@@ -47259,6 +47390,12 @@
    "date": "2026-11-16",
    "gaps": [],
    "title": "Overnight Security Personnel - Winter 2026/27"
+  },
+  "c8f2c9dfe33204070473424688af5a5ec2d6ee04": {
+   "company": "Vancouver City Savings Credit Union",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Banking API Automation Tester"
   },
   "c901705f16b5a3d6a9bfd562451ca0779c5bde8a": {
    "company": "City of Saskatoon",
@@ -49502,6 +49639,14 @@
    ],
    "title": "Summer 2027 Intern - Software Engineer (Security/Government)"
   },
+  "d2a2935d0465d8ce91986d348f84d7bececbc4bd": {
+   "company": "TrueContext",
+   "date": "2026-12-16",
+   "gaps": [
+    "Maven"
+   ],
+   "title": "Software Engineer, Developer Experience"
+  },
   "d2a352a8c8e9fc6bf504ff99cc4f6c0bebc5f9ea": {
    "company": "CIBC",
    "date": "2026-11-09",
@@ -51570,6 +51715,12 @@
    "date": "2026-12-11",
    "gaps": [],
    "title": "AI Engineer Intern"
+  },
+  "daf00db87ff2d42b67a1f82cd0ff87c6dcc56d40": {
+   "company": "NTT DATA North America",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Service Desk Technician - Auxiliary - (Hybrid)"
   },
   "daf6b330eb481252fb6751a4c8b4c5cd3f4fd158": {
    "company": "REW.ca",
@@ -54912,6 +55063,14 @@
    "gaps": [],
    "title": "Data Communications Specialist"
   },
+  "e82351d71596dd1a936b999be81733f024c126f4": {
+   "company": "Rogers",
+   "date": "2026-12-16",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "Jira Data Center Developer"
+  },
   "e83815106281f685be381835e02c932e1619ed25": {
    "company": "Matcha.fm",
    "date": "2026-11-09",
@@ -56069,6 +56228,14 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "ecd59ec28e641d129a700b85e269b547b408ad7e": {
+   "company": "Bowvalleycu",
+   "date": "2026-12-16",
+   "gaps": [
+    "CISSP / GIAC"
+   ],
+   "title": "Data Governance Analyst"
+  },
   "ecd5c122a22738c13fbc4f55304d1e2e79ffc08b": {
    "company": "AECOM",
    "date": "2026-11-12",
@@ -56890,6 +57057,12 @@
     "Trino"
    ],
    "title": "Platform Engineer Specialist"
+  },
+  "f09e47a0b1431704996c5aa39e0e9736d487d10b": {
+   "company": "Amii",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Machine Learning Resident - Client: Lemmer Spray Systems Ltd. (12 month term)"
   },
   "f0b140189c1fd99309da398d7022bef3967eaf9e": {
    "company": "Chartright Air Group",
@@ -58271,6 +58444,12 @@
    "gaps": [],
    "title": "Analyst Part Time Day"
   },
+  "f75908d22dd92d17fac80bbecbdd9f6f6b0e3aaf": {
+   "company": "Alloy.ai",
+   "date": "2026-12-16",
+   "gaps": [],
+   "title": "Part-time Data Contractor (10 hours / week over 5 days)"
+  },
   "f76246952d896bd72418f6acdadec465f648a53a": {
    "company": "AltaGas",
    "date": "2026-11-13",
@@ -58750,6 +58929,14 @@
    "date": "2026-12-13",
    "gaps": [],
    "title": "Business Analyst, Claims Transformation"
+  },
+  "f96fea7f84acbb1108d5809f4b4c25e3670f118e": {
+   "company": "Cohere",
+   "date": "2026-12-16",
+   "gaps": [
+    "Go"
+   ],
+   "title": "Forward Deployed Engineer - Product Infra - Performance"
   },
   "f97a2190ce62840ef8e4c90651020e32d6e9dea8": {
    "company": "WTW",
@@ -59289,6 +59476,15 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Future Opportunity - Data Modernization Consultant - Power Automate Developer"
+  },
+  "fb92d06b0db1fa3542fe5f1ac7af5606ff12e7ef": {
+   "company": "Shyftlabs",
+   "date": "2026-12-16",
+   "gaps": [
+    "Airflow",
+    "Redshift"
+   ],
+   "title": "Forward Deployed - Data Engineer"
   },
   "fb9eff5b9bddb820c770c947eae8e8dec65d70f4": {
    "company": "Tcenergy",

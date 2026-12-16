@@ -111,6 +111,10 @@
   "name": "Chrysos",
   "checked": "2026-11-17"
  },
+ "BambooHR:circularmaterials": {
+  "name": "Circular Materials",
+  "checked": "2026-12-16"
+ },
  "BambooHR:cityofhamilton": {
   "name": "City of Hamilton",
   "checked": "2026-11-09"
@@ -150,6 +154,10 @@
  "BambooHR:corinexcom": {
   "name": "Corinex Technologies",
   "checked": "2026-11-06"
+ },
+ "BambooHR:crowemackay": {
+  "name": "Crowe MacKay",
+  "checked": "2026-12-16"
  },
  "BambooHR:danica": {
   "name": "Danica",
@@ -266,6 +274,10 @@
  "BambooHR:netagen": {
   "name": "Netagen",
   "checked": "2026-11-27"
+ },
+ "BambooHR:netint": {
+  "name": "NETINT Technologies",
+  "checked": "2026-12-16"
  },
  "BambooHR:newtrack": {
   "name": "ISSofBC Job Shares",
@@ -415,6 +427,10 @@
   "name": "Tenstorrent University",
   "checked": "2026-11-25"
  },
+ "Workday:agecare.wd10.myworkdayjobs.com/agecare_careers_external": {
+  "name": "",
+  "checked": "2026-12-16"
+ },
  "Workday:aggreko.wd3.myworkdayjobs.com/aggreko_careers_1": {
   "name": "",
   "checked": "2026-11-09"
@@ -481,7 +497,7 @@
  },
  "Workday:bb.wd3.myworkdayjobs.com/blackberry": {
   "name": "",
-  "checked": "2026-10-28"
+  "checked": "2026-12-16"
  },
  "Workday:bb.wd3.myworkdayjobs.com/qnx": {
   "name": "",
@@ -539,6 +555,10 @@
   "name": "",
   "checked": "2026-11-13"
  },
+ "Workday:catalent.wd1.myworkdayjobs.com/external": {
+  "name": "",
+  "checked": "2026-12-16"
+ },
  "Workday:cboe.wd1.myworkdayjobs.com/external_career_cboe": {
   "name": "",
   "checked": "2026-12-15"
@@ -573,7 +593,7 @@
  },
  "Workday:corpay.wd103.myworkdayjobs.com/ext_001": {
   "name": "Corpay",
-  "checked": "2026-11-05"
+  "checked": "2026-12-16"
  },
  "Workday:csagroup.wd3.myworkdayjobs.com/csagroup": {
   "name": "CSA Group",
@@ -799,6 +819,10 @@
   "name": "",
   "checked": "2026-12-13"
  },
+ "Workday:northlandpower.wd3.myworkdayjobs.com/externalcs": {
+  "name": "",
+  "checked": "2026-12-16"
+ },
  "Workday:oakvalleyhealth.wd10.myworkdayjobs.com/oakvalleyhealth": {
   "name": "",
   "checked": "2026-12-13"
@@ -1010,5 +1034,9 @@
  "Workday:wellington.wd5.myworkdayjobs.com/efc": {
   "name": "",
   "checked": "2026-11-13"
+ },
+ "Workday:wilsonhcg.wd5.myworkdayjobs.com/wilson_careers": {
+  "name": "Wilson",
+  "checked": "2026-12-16"
  }
 }
