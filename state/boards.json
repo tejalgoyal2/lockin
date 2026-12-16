@@ -216,6 +216,15 @@
    "seen": 2,
    "status": "added"
   },
+  "greenhouse/planetlabs": {
+   "canadian": 7,
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "name": "planetlabs",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "greenhouse/range": {
    "canadian": 15,
    "first": "2026-12-09",

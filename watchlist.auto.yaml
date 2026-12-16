@@ -115,3 +115,4 @@ boards:
   - {ats: ashby, slug: remarcable-inc, name: "Remarcable"}        # 11 Canadian postings when found, 2026-12-13
   - {ats: lever, slug: chargelab-inc, name: "chargelab-inc"}        # 4 Canadian postings when found, 2026-12-13
   - {ats: ashby, slug: amplitude, name: "Amplitude"}        # 5 Canadian postings when found, 2026-12-15
+  - {ats: greenhouse, slug: planetlabs, name: "planetlabs"}        # 7 Canadian postings when found, 2026-12-16
