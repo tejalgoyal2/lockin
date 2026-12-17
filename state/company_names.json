@@ -567,6 +567,10 @@
   "name": "",
   "checked": "2026-11-09"
  },
+ "Workday:central1resources.wd10.myworkdayjobs.com/central1": {
+  "name": "",
+  "checked": "2026-12-17"
+ },
  "Workday:cfindustries.wd1.myworkdayjobs.com/careers": {
   "name": "",
   "checked": "2026-11-09"
@@ -654,6 +658,10 @@
  "Workday:flir.wd1.myworkdayjobs.com/flircareers": {
   "name": "",
   "checked": "2026-10-30"
+ },
+ "Workday:flsmidth.wd3.myworkdayjobs.com/fls_global": {
+  "name": "",
+  "checked": "2026-12-17"
  },
  "Workday:fugro.wd3.myworkdayjobs.com/careers": {
   "name": "Fugro",
