@@ -4585,6 +4585,12 @@
    "gaps": [],
    "title": "DTS Project Financial Analyst"
   },
+  "12b0dfe0ee3c8bb0ea4b1e7db04740e314fd9b2c": {
+   "company": "Gartner",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Client Success Associate | GTP (Gartner for Technical Professionals)"
+  },
   "12c50ff3e8d31d43bf7b4dd7867cea89d81517b1": {
    "company": "UAP Inc.",
    "date": "2026-11-15",
@@ -7395,6 +7401,15 @@
    "gaps": [],
    "title": "Social Media and Digital Communications Specialist (Term)"
   },
+  "1d90d069d62d6543c48ddcd53c3539e1223f001b": {
+   "company": "British Columbia Lottery Corporation",
+   "date": "2026-12-17",
+   "gaps": [
+    "SAP",
+    "microservices"
+   ],
+   "title": "Systems Analyst 3"
+  },
   "1d93811a7bd824faa8fe51e790bf96155ea4159c": {
    "company": "Spgi",
    "date": "2026-10-07",
@@ -8560,6 +8575,14 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Electrical, Instrumentation & Controls Engineer"
+  },
+  "21fd8dd2b319854857ba415f199e537db3f38679": {
+   "company": "Teck Resources Limited",
+   "date": "2026-12-17",
+   "gaps": [
+    "SCCM / MECM"
+   ],
+   "title": "Desktop Support Technician"
   },
   "21fdcb875f452e8c37a03777caa2b538d5f8233c": {
    "company": "Canada Cartage",
@@ -10031,6 +10054,14 @@
    ],
    "title": "Product Specialist – Streaming & SQL Platforms"
   },
+  "2849e903d483037d72d857af7370b61062ef4ccf": {
+   "company": "city of north vancouver",
+   "date": "2026-12-17",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Systems Analyst"
+  },
   "284c5d9463a04eacd72cb376866ffeeba582a7f5": {
    "company": "BMO",
    "date": "2026-10-10",
@@ -10646,6 +10677,14 @@
    "date": "2026-11-20",
    "gaps": [],
    "title": "Fleet Specialist"
+  },
+  "2aabdea3dbd983d97a7fe4d10cf5be6c86bedca6": {
+   "company": "1Password",
+   "date": "2026-12-17",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "IT Support Engineer"
   },
   "2ab824cea5b24a14c59c0daf8862c8a987f6674c": {
    "company": "Stantec",
@@ -11668,6 +11707,12 @@
    ],
    "title": "Software Engineer - OpenStack"
   },
+  "2ecfcef6bf0d9ad5903dbc051a3ec0d3939559c1": {
+   "company": "Elk Valley Resources",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Engineer In Training, Mining"
+  },
   "2edbb46909f608436d64d4700bcb01f9afdc117a": {
    "company": "Parent Organization",
    "date": "2026-11-09",
@@ -12548,6 +12593,12 @@
    "date": "2026-11-20",
    "gaps": [],
    "title": "Intern, Operations & Engineering (4 Months)"
+  },
+  "32942580bda69581a4b1e04c95d49cffffd1893f": {
+   "company": "TD Bank",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "2028 Investment Banking Summer Analyst (Vancouver)"
   },
   "3297657572cc811f6e8031d34fd0e9197e81b183": {
    "company": "Loblaw",
@@ -13543,6 +13594,12 @@
     "SAP"
    ],
    "title": "QA Specialist - Supplier Quality"
+  },
+  "372f9bbf13efb5d38302499d4347a52d995dce04": {
+   "company": "Gibraltar Mine",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Reliability Engineer, Technical Services"
   },
   "373c95207041767858f362393b4a12689169de65": {
    "company": "Penderfund",
@@ -15342,6 +15399,19 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Product and Offensive Security Engineer"
+  },
+  "3e7253a92394aeba02da2874621675ca5102f78c": {
+   "company": "Arctic Wolf",
+   "date": "2026-12-17",
+   "gaps": [
+    "DynamoDB",
+    "Elasticsearch",
+    "Go",
+    "Grafana",
+    "Prometheus",
+    "microservices"
+   ],
+   "title": "Software Developer - AI & Security Platform"
   },
   "3e73075d4ca4f1a1b647c7e5d137426db592ab84": {
    "company": "Workada",
@@ -23664,6 +23734,12 @@
    "gaps": [],
    "title": "Product Configuration Specialist | Luma"
   },
+  "61519a229fe01c2f82d87885ee3f32786a6b4069": {
+   "company": "City of Vancouver",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Business Analyst (CX Analyst)"
+  },
   "615238d9c354b4cfe5a13b68a508497c931cecad": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -28002,6 +28078,12 @@
    "gaps": [],
    "title": "Project Accountant – Consulting Engineering"
   },
+  "749d2b960ab5eb698c62c34acb16252bb8dc65b8": {
+   "company": "Experienced Career",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Remote IT Support Technician"
+  },
   "74a554665086b8db56c35c39dc21f7bf6c3db90c": {
    "company": "Greater Toronto Airports Authority",
    "date": "2026-12-15",
@@ -32097,6 +32179,12 @@
    "gaps": [],
    "title": "Analyst Intern Co-op - GWO"
   },
+  "84b294284c4b42fe96dedae0e822a9c6a24e3374": {
+   "company": "VantageOne Credit Union",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Systems Support Analyst"
+  },
   "84b912fb88686ab28f4d5865903e1fc86f10b8b8": {
    "company": "Veeva",
    "date": "2026-10-07",
@@ -36129,6 +36217,14 @@
    "gaps": [],
    "title": "Data & Systems Analyst, Customer Experience"
   },
+  "95a7785621fb10f6089b404507c3f690feb661ce": {
+   "company": "Scotiabank",
+   "date": "2026-12-17",
+   "gaps": [
+    "SAS"
+   ],
+   "title": "Wealth Management Data Analytics Internship/Co-op"
+  },
   "95aafd05f6cb87ca5e8faa8e922bcd1b55aeba1d": {
    "company": "Home Depot Canada",
    "date": "2026-11-09",
@@ -38986,6 +39082,12 @@
    ],
    "title": "Software Developer Embedded Systems I (Full Time) - Canada"
   },
+  "a1efcfae9d7e6e608ba573b0bb5e1aecab8f4f83": {
+   "company": "Mercury",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Revenue Strategy Associate - AI Solutions Consulting"
+  },
   "a1f1620f7475a58db9b16e5ef9ef9c986457c6d3": {
    "company": "Celestica",
    "date": "2026-11-17",
@@ -39253,6 +39355,14 @@
    "date": "2026-10-24",
    "gaps": [],
    "title": "Business Analytics Intern"
+  },
+  "a2fb631c562ed0fd23e559a24da4c794495bf8b2": {
+   "company": "Skeena Gold + Silver",
+   "date": "2026-12-17",
+   "gaps": [
+    "firewalls"
+   ],
+   "title": "IT Support Technician"
   },
   "a300a07cb88240d50311bb0a42210989d9e6e760": {
    "company": "Ellisdon",
@@ -39978,6 +40088,15 @@
     "distributed systems"
    ],
    "title": "Product Engineer - Ads Bidding"
+  },
+  "a63cbf3909e1acb9602fb30b56da7dc13b204b80": {
+   "company": "Cohere",
+   "date": "2026-12-17",
+   "gaps": [
+    "Go",
+    "Helm"
+   ],
+   "title": "Forward Deployed Engineer - Product Infra"
   },
   "a6485cd6a74ef906d2ca91dfa26de19aaa26fd45": {
    "company": "Peter Lucas Project Management Inc.",
@@ -44295,6 +44414,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "b94b5a164c09e124bfc1bd5f6e5b27c37780457c": {
+   "company": "Canfor",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Business Systems Analyst, Finance"
+  },
   "b9601ce535ca9f60b21db27810767b0b57fb094b": {
    "company": "Qualcomm",
    "date": "2026-11-20",
@@ -47137,6 +47262,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "information technology (IT) analyst"
+  },
+  "c4ecbd4dc1ca4b356ac96561fbe93ed44d9a5196": {
+   "company": "Coast Mountain College",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Functional Systems Analyst - Full-time Term"
   },
   "c4ee20e16b23061963fb7411a36b020c9ab748ce": {
    "company": "Clientserver Tech Systems",
@@ -59801,6 +59932,12 @@
    "gaps": [],
    "title": "CMM Programmer"
   },
+  "f93a2c3047d27eb7bc34975cbd2ec923e29589fd": {
+   "company": "Manulife",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Client Relationship Specialist"
+  },
   "f94cfaabbe3fa3895f33eadd6297653c3c2f5019": {
    "company": "Boston Scientific",
    "date": "2026-12-13",
@@ -60414,6 +60551,12 @@
     "Tableau"
    ],
    "title": "Information Technology (IT) Analyst"
+  },
+  "fba3d6a9407fae8342aec213622b0b624e0be509": {
+   "company": "Capgemini",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Associate Data Analyst - Business & Data Analyst - PowerBI / Microsoft Fabric"
   },
   "fba7749778907d3bd630464e2ae958ea38eaa8e6": {
    "company": "Kuehne+Nagel",
