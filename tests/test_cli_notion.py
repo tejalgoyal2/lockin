@@ -12,6 +12,11 @@ from tests.test_notion_feed import NOW, make_job
 CFG = load_config()
 
 
+def _keys(seen):
+    """The job keys in seen.json (each written job is also remembered by its link: notion_feed.link_key)."""
+    return {k for k in seen if not k.startswith("link:")}
+
+
 def args(**kw):
     base = dict(dry_run=False, max_rows=None, show_payloads=5, skip_notion=False, top=None)
     base.update(kw)
@@ -38,7 +43,7 @@ def test_real_run_writes_top_rows_records_seen_and_verifies_readback(env, capsys
     assert code == 0
     assert [p["props"]["Link"] for p in notion.pages.values()] == [
         "https://jobs.example.com/1?utm=x", "https://jobs.example.com/2?utm=x"]
-    assert set(SeenStore(seen.path).seen) == {"key1", "key2"}          # saved as each row is written
+    assert _keys(SeenStore(seen.path).seen) == {"key1", "key2"}          # saved as each row is written
     assert "wrote 2 rows, 0 failed" in out and "read-back OK" in out and "over_cap" in out
 
 
@@ -124,7 +129,7 @@ def test_failed_rows_are_not_marked_seen(env):
         return original(method, url, **kw)
     client.session = type("S", (), {"request": staticmethod(flaky)})()
     code = cli.notion_step(CFG, args(), client, feed, jobs(2), seen, {}, NOW)
-    assert code == 1 and set(SeenStore(seen.path).seen) == {"key2"}      # key1 will be retried next run
+    assert code == 1 and _keys(SeenStore(seen.path).seen) == {"key2"}      # key1 will be retried next run
 
 
 # --- argument / credential handling ----------------------------------------------------
@@ -191,7 +196,7 @@ def test_jobs_already_in_the_feed_are_remembered_so_they_cannot_return_later(env
     notion.add_row("https://jobs.example.com/1?utm=other", NOW.isoformat())
     cli.notion_step(CFG, args(top=1, max_rows=1), client, feed, jobs(3), seen, {}, NOW)
     assert "recorded in seen.json" in capsys.readouterr().out
-    assert set(SeenStore(seen.path).seen) == {"key1"} and len(notion.pages) == 1       # nothing was written
+    assert _keys(SeenStore(seen.path).seen) == {"key1"} and len(notion.pages) == 1       # nothing was written
     for p in notion.pages.values():           # the owner's automation moves the row out of the Feed
         p["in_trash"] = True
     cli.notion_step(CFG, args(top=1, max_rows=1), client, feed, jobs(3), SeenStore(seen.path), {}, NOW)
@@ -203,3 +208,11 @@ def test_dry_run_does_not_touch_seen_json_for_feed_matches(env):
     notion.add_row("https://jobs.example.com/1?utm=other", NOW.isoformat())
     cli.notion_step(CFG, args(dry_run=True), client, feed, jobs(2), seen, {}, NOW)
     assert not seen.path.exists()
+
+
+def test_a_written_job_is_also_remembered_by_its_link(env):
+    notion, client, feed, seen = env
+    code = cli.notion_step(CFG, args(max_rows=2), client, feed, jobs(), seen, {}, NOW)
+    stored = SeenStore(seen.path).seen
+    assert code == 0 and {k for k in stored if k.startswith("link:")} == {
+        nf.link_key("https://jobs.example.com/1?utm=x"), nf.link_key("https://jobs.example.com/2?utm=x")}

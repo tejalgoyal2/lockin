@@ -4,6 +4,7 @@ The scanner only ever writes to the Feed. It never writes the owner's `Intereste
 checkboxes. The only rows it trashes on a daily run are the ones the owner's Notion automation has already
 copied to the main database and marked `done-del`.
 """
+import hashlib
 import logging
 import random
 import re
@@ -301,6 +302,17 @@ def list_rows(client: NotionClient, feed: Feed) -> list[FeedRow]:
 
 # --- selection, cleanup, writing -------------------------------------------------------
 
+def link_key(url: str) -> str:
+    """seen.json key for a posting's link. A job is remembered by company + title + place (Job.key) and by its link:
+    sources name the same company differently ("careers.opentext.com/us/en" from its own board, "OpenText" from
+    Jobhive), so the key alone let a job the owner had cleared from the Feed come back (Dec 16)."""
+    return "link:" + hashlib.sha1(canonical_url(url or "").encode("utf-8")).hexdigest()
+
+
+def seen_before(job: Job, seen) -> bool:
+    return job.key in seen or (bool(job.url) and link_key(job.url) in seen)
+
+
 def select_new(jobs: list[Job], seen: dict[str, str], feed_links: set[str], cap: int
                ) -> tuple[list[Job], dict[str, int]]:
     """The best jobs (Score, then Exp, then newest) not already in seen.json or the Feed (by Link), at most `cap`.
@@ -312,7 +324,7 @@ def select_new(jobs: list[Job], seen: dict[str, str], feed_links: set[str], cap:
     out: list[Job] = []
     for job in sorted(jobs, key=rank_key):
         reason = None
-        if job.key in seen:
+        if seen_before(job, seen):
             reason = "seen"
         elif canonical_url(job.url) in canon_links:
             reason = "link_in_feed"

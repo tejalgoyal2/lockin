@@ -219,9 +219,11 @@ def notion_step(cfg, args, client, feed, final, seen, overrides, now):
     if below:
         print(f"Notion: {below} jobs below Score {floor} kept out of the Feed (listed in reports/latest.md)")
     if not args.dry_run:
-        remembered = [j for j in notion_feed.already_in_feed(candidates, feed_links) if j.key not in seen.seen]
+        remembered = [j for j in notion_feed.already_in_feed(candidates, feed_links)
+                      if j.key not in seen.seen or notion_feed.link_key(j.url) not in seen.seen]
         for job in remembered:
             seen.add(job.key, today)
+            seen.add(notion_feed.link_key(job.url), today)
         if remembered:
             seen.save()
             print(f"Notion: {len(remembered)} jobs already in the Feed recorded in seen.json")
@@ -238,6 +240,8 @@ def notion_step(cfg, args, client, feed, final, seen, overrides, now):
 
     def remember(job, _page_id):
         seen.add(job.key, today)
+        if job.url:
+            seen.add(notion_feed.link_key(job.url), today)
         seen.save()
 
     res = notion_feed.write_jobs(client, feed, to_write, overrides, on_written=remember)
@@ -307,7 +311,7 @@ def run(args: argparse.Namespace) -> int:
         # not fetched or rated again. (A Workday "N Locations" job gets its final key only after its detail is read,
         # so it is not skipped here.)
         n_all = len(deduped)
-        deduped = [d for d in deduped if d.key not in seen.seen]
+        deduped = [d for d in deduped if not notion_feed.seen_before(d, seen.seen)]
         print(f"Already in the Feed (state/seen.json): {n_all - len(deduped):,} of {n_all:,} candidates skipped, "
               f"{len(deduped):,} new", flush=True)
         jdcfg = cfg["jd"]

@@ -3,13 +3,11 @@ name: scan
 on:
   schedule:
     # Two scans a day, at 07:00 and 15:00 in British Columbia (UTC-7 all year: 14:00 and 22:00 UTC).
-    # GitHub starts a scheduled run late and fires only some of its crons (one or two of eight a day, measured), so the
-    # workflow is triggered every hour; the `gate` job makes the first trigger before a slot wait for it and scan on time
-    # (scanner/schedule.py, state/last_slot). Only one gate waits at a time (concurrency group `gate`): a later trigger
-    # queues behind it and then finds the slot done. A slot no trigger reached in time still runs up to 4 h late.
-    # The on-time trigger is the Cloudflare Worker in cloudflare/trigger (a dispatch with scheduled=true at 13:58 and
-    # 21:58 UTC); this hourly cron is the backup for when the Worker or its token fails.
-    - cron: "17 * * * *"
+    # The on-time trigger is the Cloudflare Worker in cloudflare/trigger: a dispatch with scheduled=true at 13:58 and
+    # 21:58 UTC, which the `gate` job holds for the two minutes to the slot (scanner/schedule.py, state/last_slot).
+    # This cron is only the fallback for when the Worker or its token fails: it fires in the 4 hours after each slot
+    # (GitHub drops many and starts the rest late) and runs a slot nobody scanned; once the slot is done it stops in seconds.
+    - cron: "17 14-17,22-23,0-1 * * *"
   workflow_dispatch:
     inputs:
       scheduled:
@@ -35,7 +33,7 @@ permissions:
 jobs:
   gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 30
     concurrency:                 # one waiting gate at a time; a newer trigger queues (a pending one is replaced)
       group: gate
       cancel-in-progress: false
