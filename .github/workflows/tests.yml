@@ -40,4 +40,4 @@ jobs:
         run: gh pr merge "$PR" --squash --delete-branch
       - name: Leave a major update for review
         if: steps.meta.outputs.update-type == 'version-update:semver-major'
-        run: echo "major version update: tests passed, left open for a human to merge"
+        run: echo "Major version update. Tests passed; left open for review."
