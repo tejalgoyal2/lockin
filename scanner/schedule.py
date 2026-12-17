@@ -1,11 +1,10 @@
 """When a scheduled run should scan (the `gate` job of .github/workflows/scan.yml).
 
-GitHub starts a scheduled workflow late on this repo and fires only one or two of eight daily crons (measured Nov-Dec
-2026), so a cron set to the wanted hour rarely lands on it. Instead the workflow is triggered every hour and this module turns
-each trigger into "wait until the next slot, then scan" or "nothing to do". Only one trigger waits at a time (the
-workflow's gate concurrency group); state/last_slot remembers the slot, so the triggers behind it stop at once.
-The on-time trigger is a Cloudflare Worker (cloudflare/trigger) that dispatches the workflow at 13:58 and 21:58 UTC, with a
-backup at 14:40 / 22:40; the hourly GitHub cron stays as the fallback.
+The on-time trigger is a Cloudflare Worker (cloudflare/trigger): it dispatches the workflow at 13:58 and 21:58 UTC and this
+module makes that trigger wait the two minutes to the slot. GitHub's own cron is only the fallback (it starts runs late
+and fires one or two of eight a day, measured Nov-Dec 2026): it fires in the four hours after each slot, and a trigger
+there runs a slot nobody scanned, late. Any trigger more than MAX_WAIT before a slot, or after a slot already scanned
+(state/last_slot), does nothing and ends in seconds, so no run sits waiting for hours.
 
 Slots are 07:00 and 15:00 in British Columbia, which stays on UTC-7 all year since March 2026: 14:00 and 22:00 UTC.
 Standard library only: the gate job runs this before any package is installed.
@@ -16,7 +15,7 @@ from pathlib import Path
 
 SLOT_HOURS_UTC = (14, 22)
 GRACE = timedelta(hours=4)             # a trigger arriving this late after a slot nobody ran still runs it
-MAX_WAIT = timedelta(hours=5, minutes=30)   # a job may run 6 h; a trigger further from its slot leaves it to the next one
+MAX_WAIT = timedelta(minutes=15)   # the Worker fires 2 min before a slot; a trigger further away does nothing (no hours-long gates)
 STATE = Path("state/last_slot")
 
 

@@ -127,9 +127,9 @@ keyed by tenant + requisition id until its real location is read.
 
 ## 9. Schedule
 
-Slots at 14:00 and 22:00 UTC (07:00 and 15:00 in BC, UTC-7 all year). The workflow's cron fires every hour (GitHub
-drops most of them), one gate waits at a time;
-`scanner/schedule.py` turns a trigger into "wait for the next slot" (when it is at most 5.5 h away and not yet
+Slots at 14:00 and 22:00 UTC (07:00 and 15:00 in BC, UTC-7 all year). A Cloudflare Worker (cloudflare/trigger)
+dispatches the workflow at 13:58 and 21:58 UTC; the workflow's own cron is a fallback in the 4 hours after each slot.
+`scanner/schedule.py` turns a trigger into "wait for the next slot" (when it is at most 15 minutes away and not yet
 scanned), "run now" (a slot missed by up to 4 h) or "nothing to do". The scan job is serialized, checks
 `state/last_slot` again after its checkout, and records the slot only after a scan that worked, so a failed scan is
 retried by the next trigger.

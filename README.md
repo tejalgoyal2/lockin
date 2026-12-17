@@ -77,11 +77,11 @@ row, and `state/seen.json` makes sure the job never comes back to haunt you.
    rise with the Score, the rules in `scanner/rating.py` need work).
 
 **Schedule.** Scans run at **07:00 and 15:00 in British Columbia** (UTC-7 all year), in time to apply the same day.
-GitHub starts scheduled workflows late on this repo and fires only one or two of eight daily crons (measured), so the
-workflow is triggered every hour and the first trigger before a slot waits for it (one at a time), scans on time and records the slot in
-`state/last_slot`; the triggers behind it stop in seconds. A slot nobody reached is still run up to 4 hours late, and
-the 7-day window covers anything worse. The on-time trigger is a Cloudflare Worker (`cloudflare/trigger`): its cron
-dispatches the workflow at 13:58 and 21:58 UTC (backup 14:40 / 22:40), and the gate turns that into a scan at the slot.
+The on-time trigger is a Cloudflare Worker (`cloudflare/trigger`): its cron dispatches the workflow at 13:58 and 21:58
+UTC and the gate holds it the two minutes to the slot, then records the slot in `state/last_slot`. GitHub's own cron
+(late and unreliable here, measured) is only a fallback in the 4 hours after each slot: it runs a slot nobody scanned,
+and otherwise stops in seconds. Each slot therefore shows one real run in the Actions tab plus a few runs of a few
+seconds; the 7-day window covers anything worse.
 It needs one secret, a fine-grained GitHub token for this repository with Actions read and write:
 `cd cloudflare/trigger && npx wrangler secret put GH_TOKEN`. Without it the hourly cron above still runs the scans.
 

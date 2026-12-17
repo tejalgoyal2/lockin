@@ -383,3 +383,13 @@ def test_preview_hides_the_data_source_id(feed):
     page, _ = nf.build_page(make_job(), feed, OVERRIDES)
     assert nf.preview_page(page, "JD")["parent"]["data_source_id"] == "<hidden>"
     assert page["parent"]["data_source_id"] == "ds-1"        # the real payload is untouched
+
+
+def test_a_cleared_job_does_not_come_back_under_another_company_name():
+    from scanner import notion_feed as nf
+    first = make_job(key="k-board", company="careers.opentext.com/us/en", title="AI Developer", url="https://careers.opentext.com/us/en/job/54563")
+    again = make_job(key="k-jobhive", company="OpenText", title="AI Developer", url="https://careers.opentext.com/us/en/job/54563/")
+    seen = {first.key: "2026-12-13", nf.link_key(first.url): "2026-12-13"}
+    assert again.key != first.key
+    out, skipped = nf.select_new([again], seen, set(), 10)
+    assert out == [] and skipped == {"seen": 1}
