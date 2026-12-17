@@ -5849,6 +5849,12 @@
    ],
    "title": "Programmer Analyst I-2"
   },
+  "1735fe68ff99c63767d0a1a48a902b016dbaf538": {
+   "company": "RBC",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Data Scientist, Global AML Transaction Monitoring"
+  },
   "174074483d826710cc66c1d9e8c7fbefc5ba10a4": {
    "company": "Beautybarrage",
    "date": "2026-11-17",
@@ -22718,6 +22724,12 @@
    ],
    "title": "Cloud Engineer"
   },
+  "5d0795e13447db1fb90901f2d0ac900e8b01bbee": {
+   "company": "Bell",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "2027 Graduate Program - Customer Experience"
+  },
   "5d0d99716220b875cc20dd06401ae1c3a0e053e0": {
    "company": "Invinity Energy Systems",
    "date": "2026-12-12",
@@ -23736,6 +23748,16 @@
    "gaps": [],
    "title": "Investment Planning Specialist"
   },
+  "605556ebf4c56c8e5b51c9bcafbdd1c9970004b0": {
+   "company": "ICTC",
+   "date": "2026-12-17",
+   "gaps": [
+    "BigQuery",
+    "GCP",
+    "SAS"
+   ],
+   "title": "Remote Data Scientist (2026-0210)"
+  },
   "60597f361599f45dd978cb76315c99dd2390ed47": {
    "company": "University of Toronto",
    "date": "2026-11-09",
@@ -24158,6 +24180,16 @@
     "unit testing"
    ],
    "title": "Software Engineer I (Cobol Developer)"
+  },
+  "6256e63e47505919af1809441ba63270c234cad7": {
+   "company": "UBC The University of British Columbia",
+   "date": "2026-12-17",
+   "gaps": [
+    "MySQL",
+    "Oracle",
+    "SSIS"
+   ],
+   "title": "Database Administrator - MS SQL Server"
   },
   "625ae26882fb6d4d4300d6f7671a7910b76fe0d2": {
    "company": "SOTI",
@@ -28274,6 +28306,17 @@
    "gaps": [],
    "title": "Software Development Programmer"
   },
+  "746488f6d956bffcb935d2f8c8f8c54eed4e2f14": {
+   "company": "NOV Inc.",
+   "date": "2026-12-17",
+   "gaps": [
+    "CISSP / GIAC",
+    "Cisco",
+    "VLANs",
+    "firewalls"
+   ],
+   "title": "Network Security Engineer (remote)"
+  },
   "7465f519d0a5158603071444eb03dc4c7e0c22e7": {
    "company": "Toyota",
    "date": "2026-11-13",
@@ -28381,6 +28424,14 @@
    "date": "2026-11-24",
    "gaps": [],
    "title": "Specialist, Fan Experience and Security Operations"
+  },
+  "74d5fac2d326ed51c0fc50dbdc1a92fda2be149b": {
+   "company": "Sharp Brains",
+   "date": "2026-12-17",
+   "gaps": [
+    "Cisco"
+   ],
+   "title": "Network Field Engineer (IT) L1/2"
   },
   "74da0cb213d76115edf61f01a65535398d658a83": {
    "company": "Canadian Tire",
@@ -29365,6 +29416,12 @@
    "date": "2026-10-22",
    "gaps": [],
    "title": "Analyst - Funding & Liquidity Management co-op"
+  },
+  "78e6d834e10fbfb3159ed5e1c511f8b99d5a9aca": {
+   "company": "Celestica",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Specialist, Material Costing and Awards"
   },
   "78e9a1aa3bb0216f7b1b26fb84538a1762fae8b5": {
    "company": "Danaher",
@@ -30634,6 +30691,12 @@
    "date": "2026-11-21",
    "gaps": [],
    "title": "Project Controls Specialist"
+  },
+  "7d945c3547d3b191cb601f05b46a3e97ce846807": {
+   "company": "KDDI HCM GNOC",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "[HCM GNOC] Network Engineer"
   },
   "7d96a403ec6573dcb95730802e62ec0fdb4cf4e4": {
    "company": "Eurofins",
@@ -32791,6 +32854,17 @@
    "gaps": [],
    "title": "Machine Learning Engineer New Grad"
   },
+  "860a92cfcfd93204c7235bf4096f06c3804afe9a": {
+   "company": "NOV Inc.",
+   "date": "2026-12-17",
+   "gaps": [
+    "CISSP / GIAC",
+    "Cisco",
+    "VLANs",
+    "firewalls"
+   ],
+   "title": "ICS Network/Security Engineer"
+  },
   "8617993b35c8b48f2cabd9de98396d8e0ef8bef3": {
    "company": "Bell",
    "date": "2026-11-10",
@@ -34917,6 +34991,17 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Engineering INTERNSHIP - Project Engineer"
+  },
+  "8ef8822ba5af1c6c794fa39548a68b277e88f4b2": {
+   "company": "Sharp Brains Limited",
+   "date": "2026-12-17",
+   "gaps": [
+    "Cisco",
+    "CompTIA Network+",
+    "VLANs",
+    "firewalls"
+   ],
+   "title": "Network Field Engineer"
   },
   "8efeb999ecc86e9729897ee08adc1529c948e6ff": {
    "company": "AbbVie",
@@ -37779,6 +37864,14 @@
    "gaps": [],
    "title": "Security Escort Opportunity @ Pearson Airport - DA AVOP"
   },
+  "9ac330acd3227cfa0a1232c789a6016d008215e7": {
+   "company": "AlgaeCal Inc.",
+   "date": "2026-12-17",
+   "gaps": [
+    "BigQuery"
+   ],
+   "title": "Associate Data Scientist"
+  },
   "9acddc0fa1e0350bf04ff7e16c3e4fa27eb384b0": {
    "company": "Teladoc",
    "date": "2026-11-06",
@@ -39036,6 +39129,17 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Mobile Mortgage Specialist"
+  },
+  "a0677ad46eb35e19994724b40769d45616bb7b06": {
+   "company": "Neo Financial",
+   "date": "2026-12-17",
+   "gaps": [
+    "Kafka",
+    "Snowflake",
+    "dbt",
+    "microservices"
+   ],
+   "title": "Data Developer"
   },
   "a0684f11abcb30142ce157f1645cdd19e38c0e98": {
    "company": "Broccolini",
@@ -44813,6 +44917,12 @@
    "date": "2026-12-05",
    "gaps": [],
    "title": "Patient Services Specialist - Part Time"
+  },
+  "b915a1668a907b8ab1b55f939ef82227bf73aae6": {
+   "company": "Rocscience",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Software Developer"
   },
   "b919d36d5feb5958728170b3eeed13c022176a7f": {
    "company": "Solink",
@@ -55634,6 +55744,12 @@
    "gaps": [],
    "title": "Banking Analyst Summer Internship Program 2028 Calgary"
   },
+  "e41b7081c116c351470766a3c9d63283ab0d901a": {
+   "company": "Sanofi",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Data Scientist"
+  },
   "e41d691dc3ebff8e233673e5ea7e912b07f0e47d": {
    "company": "Elk Valley Resources",
    "date": "2026-11-17",
@@ -56808,6 +56924,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Member Services Administration Analyst - 12-month contract"
+  },
+  "e8e68ec9f9e1743a7a29a8ffc856a34e9934923b": {
+   "company": "YOFC",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "IT Engineer"
   },
   "e8f2f7891f70f4590be277e2dc358e4ff416644d": {
    "company": "Dillon Consulting Limited",
@@ -58829,6 +58951,12 @@
    "date": "2026-11-17",
    "gaps": [],
    "title": "Shelter Security- Nights"
+  },
+  "f122dfadeb7e913f945c9c0c83567069db25db62": {
+   "company": "Eizie",
+   "date": "2026-12-17",
+   "gaps": [],
+   "title": "Full-Time Database Administrator Needed"
   },
   "f12472684f9803af2bd263918b16c8bf082d71b8": {
    "company": "Workada",

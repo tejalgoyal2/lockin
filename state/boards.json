@@ -3292,6 +3292,10 @@
    "fails": 0,
    "last_ok": "2026-12-17"
   },
+  "ashby/agentis-capital-advisors": {
+   "fails": 0,
+   "last_ok": "2026-12-17"
+  },
   "ashby/amplitude": {
    "fails": 0,
    "last_ok": "2026-12-17"
@@ -3653,19 +3657,27 @@
    "last_ok": "2026-12-17"
   },
   "icims/careers-kinaxis.icims.com": {
-   "fails": 0,
+   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kinaxis.icims.com/jobs/search?ss=1&in_iframe=1&pr",
+   "fails": 1,
+   "last_fail": "2026-12-17",
    "last_ok": "2026-12-17"
   },
   "icims/careers-vch.icims.com": {
-   "fails": 0,
+   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vch.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+   "fails": 1,
+   "last_fail": "2026-12-17",
    "last_ok": "2026-12-17"
   },
   "icims/careersen-mackenzieinvestments.icims.com": {
-   "fails": 0,
+   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1",
+   "fails": 1,
+   "last_fail": "2026-12-17",
    "last_ok": "2026-12-17"
   },
   "icims/careersen-victoria.icims.com": {
-   "fails": 0,
+   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1",
+   "fails": 1,
+   "last_fail": "2026-12-17",
    "last_ok": "2026-12-17"
   },
   "lever/arcteryx.com": {

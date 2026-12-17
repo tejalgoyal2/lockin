@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (1)
+## Added this run (0)
 
-- `ashby/agentis-capital-advisors` agentis-capital-advisors: 20 Canadian postings, 8 pass the title filters
+- none
 
 ## Resting (0)
 

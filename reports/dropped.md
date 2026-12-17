@@ -2,100 +2,124 @@
 
 Read this when you suspect a good job is being lost: each reason names the rule, then lists the jobs it dropped (up to 40, newest first). A reason that drops a job you wanted is a rule to loosen in `config.yaml`.
 
-## experience_too_high: 193
+## experience_too_high: 208
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
-- [Systems Analyst 3](https://careers.bclc.com/job/Hybrid-Kamloops-or-Vancouver-Systems-Analyst-3-BC/606987117/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | British Columbia Lottery Corporation | British Columbia | 2026-12-17 (asks 5+ years)
+- [IT Engineer](https://ca.expertini.com/job/it-engineer-bc-canada-z-tech-solution-co-ltd-291-13282519/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | YOFC | British Columbia | 2026-12-17 (asks 2-3 years)
+- [Network Field Engineer](https://bebee.com/ca/jobs/network-field-engineer-sharp-brains-limited-prince-george-bc--t7xk-944439759?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Sharp Brains Limited | Prince George, BC | 2026-12-17 (asks 2-5 years)
+- [Data Developer](https://jobs.ashbyhq.com/neofinancial/44c42d33-d2a7-4eec-a708-17c9957f9f04) | Neo Financial | Calgary, AB | 2026-12-17 (asks 4+ years)
+- [Flight Revenue Analyst - Cargo](https://careers.aircanada.com/ca/en/job/40731) | Air Canada | TORONTO, ONTARIO, CANADA | 2026-12-17 (asks 3+ years)
 - [Revenue Strategy Associate - AI Solutions Consulting](https://jobicy.com/jobs/169559-revenue-strategy-associate-ai-solutions-consulting) | Mercury | Remote, Canada | 2026-12-17 (asks 3+ years)
 - [IT Support Engineer](https://jobs.ashbyhq.com/1password/18e4123e-3edf-4ee5-9b08-f05c9a20b278) | 1Password | Canada | 2026-12-17 (asks 3+ years)
 - [Software Developer](https://jobs.scotiabank.com/job/Toronto-Software-Developer-ON-M5A-3X5/607183517/) | Scotiabank | Toronto, ON, CA, M5A 3X5 | 2026-12-17 (asks 3+ years)
 - [Data Scientist, Fraud Threat Management](https://jobs.scotiabank.com/job/Toronto-Data-Scientist%2C-Fraud-Threat-Management-ON-M5H1H1/606200317/) | Scotiabank | Toronto, ON, CA, M5H1H1 | 2026-12-17 (asks 3+ years)
-- [SAP Configuration Analyst](https://careersen-mackenzieinvestments.icims.com/jobs/6876/sap-configuration-analyst/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-16 (asks 5+ years)
+- [Specialist, Material Costing and Awards](https://careers.celestica.com/job/Toronto-Specialist%2C-Material-Costing-and-Awards-ON/1467486033/) | Celestica | Toronto, ON, CA | 2026-12-17 (asks 3+ years)
+- [Transportation Planning Engineer](https://careers.urbansystems.ca/application-form/?gh_jid=8237299003) | Urban Systems | Calgary, AB | 2026-12-16 (asks 7+ years)
+- [DCN Reality Capture Specialist](https://slb.eightfold.ai/careers/job/563499734926107) | SLB | Calgary, AB, CA | 2026-12-16 (asks 5+ years)
+- [Project Engineer](https://apply.workable.com/j/2E83149865) | AltaLink | Calgary, AB, CA | 2026-12-16 (asks 5+ years)
+- [Assigned Aircraft Maintenance Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ea870be-b6a1-44b8-ad4c-1e7250f907d6&ccId=19000101_000001&lang=en_CA&jobId=9201327512822_41&source=CC2) | Chartright Air Group | Mississauga, ON, CA | 2026-12-16 (asks 3+ years)
 - [Embedded Firmware Developer](https://avnan.bamboohr.com/careers/126) | avnan | Mississauga, Ontario | 2026-12-16 (asks 2-5 years)
 - [Product Owner, IT Infrastructure Operations](https://jobs.lever.co/telesat/09c2bb1f-efb6-4a9e-a5f5-596c66dbf266) | telesat | Ottawa, Ontario | 2026-12-16 (asks 5+ years)
-- [Quantitative Hydrogeologist (Modelling Specialist)](https://jobs.lever.co/true-environmental/e47478d4-0fcf-4bdb-8654-0269099e7987) | true-environmental | Vancouver, BC | 2026-12-16 (asks 5+ years)
+- [Group & Events Reservations Specialist](https://jobs.smartrecruiters.com/AccorHotel/744000167500174) | AccorHotel | Toronto, ON, ca | 2026-12-16 (asks 2-3 years)
+- [Quantitative Hydrogeologist (Modelling Specialist)](https://jobs.lever.co/true-environmental/e47478d4-0fcf-4bdb-8654-0269099e7987) | True Environmental | Vancouver, BC | 2026-12-16 (asks 5+ years)
+- [Advanced Support Engineer, Diamond](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167489120) | Check Point Software Technologies | Ottawa, ON, ca | 2026-12-16 (asks 5+ years)
+- [Electrical Specialist](https://jobs.smartrecruiters.com/aecom2/744000167487209) | AECOM | Calgary, AB, ca | 2026-12-16 (asks 10+ years)
 - [Front-end Developer - Application Development - Customer](https://careers.aircanada.com/ca/en/job/40169) | Air Canada | TORONTO, ONTARIO, CANADA | 2026-12-16 (asks 4+ years)
 - [Adjunct Instructor - Daytime in-person Power Engineering Labs - Future Opportunities](https://jobs.lever.co/sait/ded49e7d-6970-4f24-ad5e-b38c35ce8524) | SAIT | Calgary, AB | 2026-12-16 (asks 5+ years)
+- [Quantative Developer](https://jay-analytix.breezy.hr/p/b7c9b4490f5e-quantative-developer) | Jay Analytix | Toronto, ON | 2026-12-16 (asks 7+ years)
+- [Fullstack .Net Developer](https://jay-analytix.breezy.hr/p/75facf795b03-fullstack-net-developer) | Jay Analytix | Toronto, ON | 2026-12-16 (asks 7+ years)
+- [Python Developer - QIS (Indexes)](https://jay-analytix.breezy.hr/p/c3ebb158cae6-python-developer-qis-indexes) | Jay Analytix | Toronto, ON | 2026-12-16 (asks 8+ years)
+- [Business Analyst (DataBricks/DataLake)](https://jay-analytix.breezy.hr/p/fc9a6e3299d5-business-analyst-databricks-datalake) | Jay Analytix | Toronto, ON | 2026-12-16 (asks 8+ years)
+- [Payroll Specialist](https://careers.astoncarter.com/us/en/job/JP-006482742) | Aston Carter | Calgary, Alberta, Canada | 2026-12-16 (asks 5+ years)
+- [SAP Configuration Analyst](https://careersen-mackenzieinvestments.icims.com/jobs/6876/sap-configuration-analyst/job) | Mackenzie Financial Corporation | Greater Toronto Area, ON, CA | 2026-12-16 (asks 5+ years)
+- [EMIE Calg - Field Engineer](https://careers.klohn.com/jobs/8897066-emie-calg-field-engineer) | Klohn Crippen Berger | Calgary, Canada | 2026-12-16 (asks 3+ years)
+- [Android Developer](https://jobs.dayforcehcm.com/en-US/natus/CANDIDATEPORTAL/jobs/4223) | Natus Medical Incorporated | Oakville, ON, CA | 2026-12-16 (asks 7+ years)
+- [Junior Construction Project Engineer](https://jobs.lever.co/ecosystem/c22aae68-41f4-41e5-bdb7-4355e3b6a1d9) | Ecosystem | Toronto, Ontario | 2026-12-16 (asks 2-5 years)
+- [Quality Assurance Analyst](https://jobs.dayforcehcm.com/en-US/socan/CANDIDATEPORTAL/jobs/4217) | SOCAN - Society of Composers, Authors and Music Publishers of Canada | Toronto, ON, CA | 2026-12-16 (asks 5+ years)
+- [Business Systems & Technology Specialist](https://jobs.dayforcehcm.com/en-US/spiritofmath/CANDIDATEPORTAL/jobs/3488) | Spirit of Math Schools Inc. | Toronto, ON, CA | 2026-12-16 (asks 5+ years)
+- [Registration Business Analyst](https://careers-phc.icims.com/jobs/68901/registration-business-analyst/job) | Providence Healthcare | Vancouver, BC, CA | 2026-12-16 (asks 3+ years)
+- [Business Analyst, Business Transformation](https://jobs.dayforcehcm.com/en-US/bcbl/CANDIDATEPORTAL/jobs/3229) | Buckland | St. Thomas, ON, CA | 2026-12-16 (asks 5+ years)
 - [Engineer, Asset Management](https://careers.fortisbc.com/job/Kelowna-Engineer%2C-Asset-Management-BC/608120417/) | FortisBC | Kelowna, BC, CA | 2026-12-16 (asks 3+ years)
+- [Cyber Specialist](https://careers.benefactgroup.com/jobs/8891693-cyber-specialist) | Benefact Group | Toronto, Canada | 2026-12-16 (asks 4+ years)
 - [Media Firmware Development Engineer](https://jobs.smartrecruiters.com/solidigm/744000167323329) | Solidigm | Vancouver, ca | 2026-12-16 (asks 3+ years)
+- [Specialist, Quality Control – Laboratory Technology](https://appliedpharma.bamboohr.com/careers/115) | API | Edmonton, Alberta, Canada | 2026-12-16 (asks 3+ years)
 - [Business Analyst Specialist (Fixed Income / Accounting)](https://jobs.scotiabank.com/job/Toronto-Business-Analyst-Specialist-%28Fixed-Income-Accounting%29-ON-M5H4A6/601950917/) | Scotiabank | Toronto, ON, CA, M5H4A6 | 2026-12-16 (asks 3+ years)
 - [QA Analyst](https://jobs.scotiabank.com/job/Toronto-QA-Analyst-ON-M5A-3X5/607135717/) | Scotiabank | Toronto, ON, CA, M5A 3X5 | 2026-12-16 (asks 3+ years)
-- [Network Security Engineer](https://jobs.scotiabank.com/job/Toronto-Network-Security-Engineer-ON-M1K5L1/609032117/) | Scotiabank | Toronto, ON, CA, M1K5L1 | 2026-12-16 (asks 5+ years)
-- [Cloud Data Engineer](https://careers.celestica.com/job/Toronto-Cloud-Data-Engineer-ON/1466827933/) | Celestica | Toronto, ON, CA | 2026-12-16 (asks 5+ years)
-- [Computing Solutions Developer, Research](https://jobs.utoronto.ca/job/Toronto-Computing-Solutions-Developer%2C-Research-ON/609038417/) | University of Toronto | Toronto, ON | 2026-12-16 (asks 8+ years)
-- [Business Analyst (CX Analyst)](https://jobs.vancouver.ca/job/Vancouver-Business-Analyst-%28CX-Analyst%29-Brit-V6A-4K6/1459405900/) | City of Vancouver | Vancouver, BC | 2026-12-16 (asks 3+ years)
-- [Refrigeration Operating Engineer](https://fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Americold-Careers/job/62343) | Americold | Brampton, ON, Canada | 2026-12-16 (asks 5+ years)
-- [Field Specialist](https://jobs.bechtel.com/us/en/job/302188) | Bechtel | Toronto, Ontario, Canada | 2026-12-15 (asks 9+ years)
-- [Reporting Analyst - RSSOM](https://jobs.smartrecruiters.com/BantrelCo1/744000167315771) | Bantrel Co. | Toronto, ON, ca | 2026-12-15 (asks 5+ years)
-- [RevOps Deal Desk Analyst](https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf) | Cohere | Toronto | 2026-12-15 (asks 3+ years)
-- [Analyst Treasury](https://job-boards.greenhouse.io/questrade/jobs/4547482009) | Questrade | Toronto, Ontario, Canada | 2026-12-15 (asks 2-5 years)
-- [Aerodynamics Engineer](https://jobs.ashbyhq.com/Dominion%20Dynamics/247df67d-7a87-42f6-93bc-04a88ec123ed) | Dominion Dynamics | Ottawa | 2026-12-15 (asks 3+ years)
-- [Clinical Nurse Specialist, Substance Use](https://careers-vch.icims.com/jobs/182108/clinical-nurse-specialist%2c-substance-use/job) | Vancouver Coastal Health | VGH 12th & Oak, BC | 2026-12-15 (asks 5+ years)
-- [Robotics Systems Engineer](https://jobs.ashbyhq.com/mecka.ai/57cf7002-c121-4310-b89f-0e23335b7cdb) | Mecka | Toronto GTA | 2026-12-15 (asks 3+ years)
-- [Forward Deployed - Data Engineer](https://jobs.lever.co/shyftlabs/212be621-c703-464e-a7dc-58111f6d02a5) | ShyftLabs | Toronto, Ontario | 2026-12-15 (asks 2-4 years)
-- [Software Security Engineer](https://jobs.smartrecruiters.com/aristanetworks/744000167286679) | Arista Networks | Vancouver, BC, ca | 2026-12-15 (asks 3+ years)
-- [Cloud Support Professional](https://ericsson.eightfold.ai/careers/job/563121777793784) | Ericsson | Ottawa, ON, CA | 2026-12-15 (asks 10+ years)
-- [Fire Protection Engineer](https://worley.eightfold.ai/careers/job/1133917482047) | Worley | Calgary, AB, CA | 2026-12-15 (asks 5+ years)
-- [Prevention Specialist - Social Work, OT, Nursing, Psychotherapist - York Region](https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017458416) | Halton Healthcare | Oakville, ON, ca | 2026-12-15 (asks 4+ years)
-- [Site Reliability Engineer (AWS & GCP)](https://jobs.smartrecruiters.com/miratech1/744000167268127) | Miratech | Calgary, Alberta, ca | 2026-12-15 (asks 5+ years)
-- [Site Reliability Engineer (AWS & GCP)](https://jobs.smartrecruiters.com/miratech1/744000167265905) | Miratech | Toronto, ON, ca | 2026-12-15 (asks 5+ years)
-- [Operational Excellence Analyst](https://eaton.eightfold.ai/careers/job/687240849888) | Eaton | Burlington, ON, CA | 2026-12-15 (asks 3+ years)
-- [QA Automation Engineer](https://jobs.lever.co/novara/74e8c3a1-44f7-41f1-99a5-8fb9e449d76e) | Novara | Toronto, ON | 2026-12-15 (asks 3+ years)
-- [AI Applications Solution Engineer (SE)](https://microsoft.eightfold.ai/careers/job/1970393557133727) | Microsoft | Vancouver, BC, CA | 2026-12-15 (asks 5+ years)
-- [Business Analyst ( Capital Market )](https://jay-analytix.breezy.hr/p/7a8067e3f179-business-analyst-capital-market) | Jay Analytix | Canada | 2026-12-15 (asks 5+ years)
-- [Risk/ Compliance Specialist - Toronto. Ontario - Public Sector Experience preferred](https://jobs.smartrecruiters.com/ArthurGrandTechnologiesInc/744000167257979) | Arthur Grand Technologies Inc | Toronto, ON, ca | 2026-12-15 (asks 6+ years)
-- [Payroll Specialist](https://jobs.ashbyhq.com/mecka.ai/9615e01a-6ba8-46af-a4ba-debc570ac3f5) | Mecka | Toronto GTA | 2026-12-15 (asks 3+ years)
 
-## not_a_tech_job: 192
+## not_a_tech_job: 204
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
-- [Functional Systems Analyst - Full-time Term](https://ca.indeed.com/viewjob?jk=dda16a3e540c78b6&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Coast Mountain College | Terrace, BC | 2026-12-17 (no tool or technology named in the description)
-- [Reliability Engineer, Technical Services](https://jobs.jobvite.com/tasekomines/job/o6bPAfwq?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Gibraltar Mine | McLeese Lake, BC | 2026-12-17 (no tool or technology named in the description)
+- [[HCM GNOC] Network Engineer](https://ca.trabajo.org/job-2252-03fa9a5b8228fcb2dd60d0263fffd3dc?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | KDDI HCM GNOC | British Columbia | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
 - [Support Engineer (Network Dept.) Intern](https://ca.linkedin.com/jobs/view/support-engineer-network-dept-intern-at-touch-solve-4441776492?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Touch & Solve | British Columbia | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [CA - Specialist](https://jobs.apple.com/en-us/details/114438004/ca-specialist) | Apple | Canada | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Fully Remote - Member Benefits Specialist](https://jobs.lever.co/aogarciaagency/bb9a849a-6e53-41da-bd51-abc51b1f87a9) | AO Garcia Agency | Kelowna, British Columbia | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Fully Remote - Benefits Coordination Specialist](https://jobs.lever.co/aogarciaagency/382ecfbe-d981-41e0-b7f7-653895372110) | AO Garcia Agency | Oshawa, Ontario | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Air Freight Specialist Aerospace](https://careers.dhl.com/amer/en/job/AV-397747) | DHL | Mississauga, Ontario, Canada | 2026-12-17 (generic title, 1 of your tools in the description (needs 2))
 - [Client Success Associate \| GTP (Gartner for Technical Professionals)](https://builtinvancouver.org/job/client-success-associate-gtp-gartner-technical-professionals/12325049) | Gartner | Surrey, BC, CAN | 2026-12-17 (no tool or technology named in the description)
 - [2028 Investment Banking Summer Analyst (Vancouver)](https://builtinvancouver.org/job/2028-investment-banking-summer-analyst-vancouver/13701702) | TD Bank | Vancouver, BC, CAN | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
-- [Scheduler (Data Centers)](https://builtinvancouver.org/job/scheduler-data-centers/12338881) | Linesight | Vancouver, BC, CAN | 2026-12-17 (no tech term in the description)
-- [Client Relationship Specialist](https://builtinvancouver.org/job/client-relationship-specialist/13681081) | Manulife | Vancouver, BC, CAN | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
-- [Mortgage Specialist - Vancouver Island](https://jobs.scotiabank.com/job/Nanaimo-Mortgage-Specialist-Vancouver-Island-BC/603873017/) | Scotiabank | Nanaimo, BC, CA | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Engineering Associate - Drug Product - Eurofins CDMO Alphora, Inc.](https://jobs.smartrecruiters.com/eurofins/744000167539208) | Eurofins | Mississauga, ON, ca | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Commissioning & Test Engineer](https://careers.quest-global.com/global/en/job/P-125643) | Quest Global | Canada | 2026-12-17 (no tool or technology named in the description)
 - [Mortgage Specialist - Fraser Valley](https://jobs.scotiabank.com/job/Richmond-Mortgage-Specialist-Fraser-Valley-BC/607194617/) | Scotiabank | Richmond, BC, CA | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Job ID #32409: IHS Specialist](https://cityofhamilton.bamboohr.com/careers/2548) | City of Hamilton | Hamilton, Ontario | 2026-12-17 (generic title, 1 of your tools in the description (needs 2))
+- [Mortgage Specialist - Vancouver Island](https://jobs.scotiabank.com/job/Nanaimo-Mortgage-Specialist-Vancouver-Island-BC/603873017/) | Scotiabank | Nanaimo, BC, CA | 2026-12-17 (generic title, 0 of your tools in the description (needs 2))
+- [Specialist Construction, Raisebore & Infrastructure](https://jobs.newmont.com/us/en/job/45776) | Newmont | Dease Lake, British Columbia, Canada | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [Payroll Analyst](https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e) | Cohere | Canada | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
-- [Programmatic Specialist (Remote Canada)](https://jobs.ashbyhq.com/directive/80a54908-79f1-4185-b703-1b4bef98b514) | directive | Vancouver, BC | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Automotive Parts Specialist](https://jobs.smartrecruiters.com/UAPInc/744000167523099) | UAP Inc. | Hamilton, ON, ca | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Level 2 Support Specialist (1-Year Fixed Term Contract)](https://apply.workable.com/j/BA0CE8E477) | LEAP Legal Software | Toronto, ON, CA | 2026-12-16 (generic title, 1 of your tools in the description (needs 2))
 - [HubSpot Implementation Specialist](https://everbrave.bamboohr.com/careers/29) | everbrave | Calgary, Alberta | 2026-12-16 (generic title, 1 of your tools in the description (needs 2))
-- [CA - Specialist](https://jobs.apple.com/en-us/details/114438004/ca-specialist) | Apple | Canada | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Shift Engineer, Full-Time (Parental Leave Contract \| December 2026 - February 2027)](https://jobs.smartrecruiters.com/AccorHotel/744000167474460) | AccorHotel | Vancouver, BC, ca | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Customer Fulfillment Specialist - 12 Months Term](https://atb.eightfold.ai/careers/job/1125899907745893) | ATB Financial | Calgary, AB, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Programmatic Specialist (Remote Canada)](https://jobs.ashbyhq.com/directive/80a54908-79f1-4185-b703-1b4bef98b514) | Directive | Remote - Canada | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Technical Business Partner](https://jobs.smartrecruiters.com/allegisglobalsolutions/744000167445739) | Allegis Global Solutions | Mississauga, ON, ca | 2026-12-16 (no tool or technology named in the description)
+- [Beverage Quality Analyst - Temp](https://careers.molsoncoors.com/us/en/job/40555) | Molson Coors | Chilliwack, CA-BC, Canada | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [Work From Home - Benefits Education Specialist](https://jobs.lever.co/aogarciaagency/6555e3a1-dd13-46cb-b315-b11a06209545) | AO Garcia Agency | Greater Sudbury, Ontario | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [Work From Home - Client Needs Analyst](https://jobs.lever.co/aogarciaagency/1aabdc55-2a19-4d09-bdbf-39afa98695f0) | AO Garcia Agency | Burlington, Ontario | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [Work From Home - Coverage Support Specialist](https://jobs.lever.co/aogarciaagency/d719750b-314b-4e3c-8caf-8a33275c042d) | AO Garcia Agency | Oakville, Ontario | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Onboarding & Training Specialist](https://jobs.dayforcehcm.com/en-CA/dyedurham/CANDIDATEPORTAL/jobs/867) | Dye & Durham Corporation | Vancouver, BC, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [QA Control - QA Inspector](https://jobs.dayforcehcm.com/en-US/nathr/CANDIDATEPORTAL/jobs/14664) | Natural Factors | Burnaby, BC, CA | 2026-12-16 (no tool or technology named in the description)
-- [Investment Banking Experienced Analyst - Infrastructure M&A Advisory](https://jobs.ashbyhq.com/agentis-capital-advisors/e049d5f6-103b-406b-957b-bc5ea8650270) | Agentis Capital Advisors | Toronto | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Maternal-Fetal Medicine Specialist (Perinatologist) - Part-time or Locum](https://jobs.dayforcehcm.com/en-US/cdc/CANDIDATEPORTAL/jobs/5679) | Canada Diagnostic Centres | Calgary, AB, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [eLearning Experience & Facilitation Specialist](https://jobs.dayforcehcm.com/en-US/apsc/EXTERNALCANDIDATEPORTAL/jobs/2737) | Alberta Pensions Services Corporation (APS) | Edmonton, AB, CA | 2026-12-16 (generic title, 1 of your tools in the description (needs 2))
+- [Accounts Receivable Specialist (Patient Billing Focus)](https://jobs.dayforcehcm.com/en-US/pp51400/PDGCAREERPORTAL/jobs/2712) | Passion Dental Group Inc. | Hamilton, ON, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Aircraft Maintenance Engineer - Prince George](https://jobs.dayforcehcm.com/en-CA/WestJet/CANDIDATEPORTAL/jobs/7312) | WestJet | Prince George, BC, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Bilingual Portfolio Analyst, Commercial Asset Management](https://jobs.dayforcehcm.com/en-US/firstnational/CANDIDATEPORTAL/jobs/27131) | First National Financial | Toronto, ON, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Health Promotion Specialist](https://jobs.dayforcehcm.com/en-US/wechu/CANDIDATEPORTAL/jobs/1548) | Windsor-Essex County Health Unit | Windsor, ON, CA | 2026-12-16 (generic title, 1 of your tools in the description (needs 2))
+- [Clearing Risk Analyst](https://careers-ice.icims.com/jobs/16458/clearing-risk-analyst/job) | Intercontinental Exchange Holdings, Inc. | Calgary, UNAVAILABLE, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Arborist Plant Health Care Specialist](https://englishcareers-bartlett.icims.com/jobs/37672/arborist-plant-health-care-specialist/job) | Bartlett Tree Experts | Oakville, ON, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Anthropologie Back of House Specialist](https://stores-na-urbn.icims.com/jobs/54568/anthropologie-back-of-house-specialist/job) | Anthropologie | West Vancouver, BC, CA | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Investment Banking Experienced Analyst - Infrastructure M&A Advisory](https://jobs.ashbyhq.com/agentis-capital-advisors/e049d5f6-103b-406b-957b-bc5ea8650270) | agentis-capital-advisors | Vancouver | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
+- [Investment Banking Experienced Analyst - Infrastructure M&A Advisory](https://jobs.ashbyhq.com/Agentis-Capital-Advisors/e049d5f6-103b-406b-957b-bc5ea8650270) | agentis-capital-advisors | Vancouver | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
 - [Healthcare & Professional Specialist](https://jobs.scotiabank.com/job/Toronto-Healthcare-&amp;-Professional-Specialist-ON-L9K1L5/602088017/) | Scotiabank | Toronto, ON, CA, L9K1L5 | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
-- [Client Onboarding Specialist, Commercial Onboarding Team, Toronto - 18 month contract](https://jobs.scotiabank.com/job/Toronto-Client-Onboarding-Specialist%2C-Commercial-Onboarding-Team%2C-Toronto-18-month-contract-ON-M5H-4A9/609043717/) | Scotiabank | Toronto, ON, CA, M5H 4A9 | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
-- [Product Care Specialist (Mobile Klinik) \| Station Mall \| Full time](https://careers.telus.com/job/Sault-Ste_-Marie-Product-Care-Specialist-%28Mobile-Klinik%29-Station-Mall-Full-time-ON-P6A-1X3/609041617/) | Telus | Sault Ste. Marie, ON, CA, P6A 1X3 | 2026-12-16 (generic title, 0 of your tools in the description (needs 2))
-- [Medical Intake Specialist (Spanish Fluency Required)](https://jobs.ashbyhq.com/indigo/8346d685-3e5c-4d43-b372-0a35fbcc27c7) | Indigo | Toronto | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Medical Intake Specialist](https://jobs.ashbyhq.com/indigo/fed3c77e-dad1-4cb6-9570-988cca7042c8) | Indigo | Toronto | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Partner Development Specialist](https://job-boards.greenhouse.io/tailscale/jobs/4764869005) | tailscale | Remote (Canada) | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Powerplant Integration Engineer](https://jobs.ashbyhq.com/Dominion%20Dynamics/641e5874-c874-496d-a443-1661339f4fdf) | Dominion Dynamics | Ottawa | 2026-12-15 (no tool or technology named in the description)
-- [Mass Properties Engineer](https://jobs.ashbyhq.com/Dominion%20Dynamics/80aa3a3c-8821-4731-b721-ef20d1f78c1f) | Dominion Dynamics | Ottawa | 2026-12-15 (generic title, 1 of your tools in the description (needs 2))
-- [Simulation, Stability and Control Engineer](https://jobs.ashbyhq.com/Dominion%20Dynamics/6c8a51f5-ec4f-4a71-9a2d-7640ab6cfd2f) | Dominion Dynamics | Ottawa | 2026-12-15 (generic title, 1 of your tools in the description (needs 2))
-- [Technical Writer](https://job-boards.greenhouse.io/addepar1/jobs/8951124002) | Addepar | Remote, Canada | 2026-12-15 (no tool or technology named in the description)
-- [Merchant Onboarding Specialist](https://apply.workable.com/j/AAAD075753) | Financeit | Toronto, ON, CA | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/aecom2/744000167282849) | AECOM | Mississauga, ON, ca | 2026-12-15 (generic title, 1 of your tools in the description (needs 2))
-- [Project Specialist, Agroforestry](https://apply.workable.com/j/3333A1EFC7) | veritree | Vancouver, BC, CA | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Engineer In Training, Mining](https://jobs.lever.co/evr/7e3b5604-6be4-4eaf-b8cc-82ebf4b97dda) | evr | Elkford, BC | 2026-12-15 (generic title, 1 of your tools in the description (needs 2))
-- [Vehicle Acquisition Specialist - CarSimple](https://destination-auto-group.breezy.hr/p/3d225f491f9a-vehicle-acquisition-specialist-carsimple) | Destination Auto Group | Vancouver, BC | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Engineer-in-training (EIT)](https://apply.workable.com/j/635D18AD84) | AltaLink | Calgary, AB, CA | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Shift Engineer, Full-Time (Parental Leave Contract \| December 2026 - February 2027)](https://jobs.smartrecruiters.com/AccorHotel/744000167253899) | AccorHotel | Vancouver, BC, ca | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Engineer in Training - Ventilation, Red Chris Block Cave](https://jobs.newmont.com/us/en/job/45778) | Newmont | Dease Lake, British Columbia, Canada | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Biotech Analyst - Level 1 - Biological Chemistry](https://jobs.smartrecruiters.com/sgs/744000167247879) | SGS | Mississauga, ON, ca | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Biotech Analyst - Level 2 - Bioseparations](https://jobs.smartrecruiters.com/sgs/744000167243267) | SGS | Mississauga, ON, ca | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [Biotech Analyst - Level 1 - Bioseparations](https://jobs.smartrecruiters.com/sgs/744000167247369) | SGS | Mississauga, ON, ca | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
-- [ES-U26-63 Career Specialist, Integrated Employment Services](https://apply.workable.com/j/DB99E22B7F) | Springboard | 3195 Sheppard Ave E, Scarborough, ON, CA | 2026-12-15 (generic title, 0 of your tools in the description (needs 2))
 
-## location_unresolved_url_not_canadian: 155
+## location_unresolved_url_not_canadian: 179
 
 _"N Locations", the description could not be read and the place in the link is not Canadian_
 
+- [Application Support Technician](https://builtinvancouver.org/job/application-support-technician/13718242) | iA Financial Group | 2 Locations | 2026-12-17
+- [Desktop Support Technician - PH (VC)](https://billgosling.wd5.myworkdayjobs.com/global/job/Manila-3WS-16th-Philippines/Desktop-Support-Technician---PH--VC-_REQ-00016690) | billgosling | 2 Locations | 2026-12-17
+- [Waiver Services Specialist- Broken Bow/Lexington](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/Broken-Bow-NE/Waiver-Services-Specialist--Broken-Bow-Lexington_JR2026-00031187) | son | 2 Locations | 2026-12-17
+- [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | salesforce | 2 Locations | 2026-12-17
+- [Forward Deployed AI Engineer](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1104959) | verizon | 4 Locations | 2026-12-17
+- [Performance Specialist](https://insperity.wd12.myworkdayjobs.com/nsp/job/New-York-NY/Performance-Specialist_JR103740) | insperity | 2 Locations | 2026-12-17
+- [Business Analyst 3- OPS](https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Columbus-OH/Business-Analyst-3--OPS_R0078110) | huntington | 4 Locations | 2026-12-17
+- [Digital Innovation Division Mission Solutions Specialist](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/Digital-Innovation-Division-Mission-Solutions-Specialist_R016911-1) | aero | 3 Locations | 2026-12-17
+- [Small Business Finance Specialist](https://fifththird.wd5.myworkdayjobs.com/providecareers/job/Columbus-OH/Small-Business-Finance-Specialist_R75561) | fifththird | 2 Locations | 2026-12-17
+- [Specialist, Project Engineering](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/CN---Shanghai---West-Zhongshan-Road/Specialist--Project-Engineering_24590-1) | jbtm | 2 Locations | 2026-12-17
+- [Specialist, Project Engineering](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/VN---Ho-Chi-Minh-City---Cobi-Tower/Specialist--Project-Engineering_24709) | jbtm | 2 Locations | 2026-12-17
+- [Payroll Specialist](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Payroll-Specialist_R-52885) | crowe | 10 Locations | 2026-12-17
+- [Product & Application Specialist](https://sandvik.wd3.myworkdayjobs.com/dormerpramet-jobs/job/USA-TX-Dallas/Product---Application-Specialist_R0100549-2) | sandvik | 2 Locations | 2026-12-17
+- [Project Engineer I](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/OK_Edmond_222067/Project-Engineer-I_JR17524-1) | walshgroup | 2 Locations | 2026-12-17
+- [Site Identification Specialist](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/AUS-Remote/Site-Identification-Specialist_25115874) | syneoshealth | 2 Locations | 2026-12-17
+- [Full Stack Engineer 4- People Tech- GenAI & Agentic Systems (LangChain, LangGraph)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-Stack-Engineer-4--People-Tech--GenAI---Agentic-Systems--LangChain--LangGraph-_R1006035) | capitalone | 4 Locations | 2026-12-17
+- [Full-stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-4_R1007831-1) | capitalone | 3 Locations | 2026-12-17
+- [Full-stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-4_R1007828-1) | capitalone | 3 Locations | 2026-12-17
+- [Data Engineer 4 - Intelligent Foundations and Experiences (IFX)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Richmond-VA/Data-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1003010-1) | capitalone | 2 Locations | 2026-12-17
+- [Mobile Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Mobile-Engineer-4_R1007799-1) | capitalone | 3 Locations | 2026-12-17
+- [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Richmond-VA/Full-Stack-Engineer-4_R1007827-1) | capitalone | 3 Locations | 2026-12-17
+- [Full-stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-4_R1007859-1) | capitalone | 3 Locations | 2026-12-17
+- [Safety Modeling and Simulation Engineer - GM Defense](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Pontiac-Michigan-United-States-of-America/Safety-Modeling-and-Simulation-Engineer---GM-Defense_JR-202625882) | generalmotors | 3 Locations | 2026-12-17
+- [Signal Integrity Simulation Engineer](https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Signal-Integrity-Simulation-Engineer_JR-202625824-1) | generalmotors | 2 Locations | 2026-12-17
 - [Leveraged Finance Analyst](https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Chicago-IL/Credit-Analyst---Leveraged-Finance_R0077595-1) | huntington | 3 Locations | 2026-12-16
 - [Data Science Consultant](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Data-Science-Consultant_R-1102758) | verizon | 2 Locations | 2026-12-16
 - [AT&T-Design Engineers](https://techwave.wd108.myworkdayjobs.com/techwave_careers/job/Hyderabad-Telangana/AT-T-Design-Engineers_TW-1760) | techwave | 2 Locations | 2026-12-16
@@ -112,36 +136,19 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Virtual Tour Desk Specialist (HVO) - $18.00/hr](https://mymvw.wd5.myworkdayjobs.com/hvocareers/job/HVC-Florida-Telesales/Virtual-Tour-Desk-Specialist--HVO-----1800-hr_JR96793) | mymvw | 3 Locations | 2026-12-16
 - [Virtual Tour Booking Specialist](https://mymvw.wd5.myworkdayjobs.com/hvocareers/job/HVC-Nevada-Telesales/Virtual-Tour-Booking-Specialist_JR96702-2) | mymvw | 3 Locations | 2026-12-16
 - [Equipment Specialist - Dental - Dayton, OH](https://pattersoncompanies.wd501.myworkdayjobs.com/pdco/job/Dayton-OH/Equipment-Specialist---Dental---Ohio_R112025) | pattersoncompanies | 3 Locations | 2026-12-16
-- [Escalation Engineer - Infrastructure & Security](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/New-York-City-NY/Escalation-Engineer---Infrastructure---Security_R1099) | ceritypartners | 3 Locations | 2026-12-16
-- [Endpoint Security Engineer (EDR/XDR)](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/New-York-City-NY/Endpoint-Security-Engineer--EDR-XDR-_R1098) | ceritypartners | 4 Locations | 2026-12-16
-- [Technical Author](https://vitalant.wd12.myworkdayjobs.com/careers/job/CA-Remote/Technical-Author_R26_0000003581-1) | vitalant | 33 Locations | 2026-12-16
-- [Assoc Dir Clinical Data Science](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad/Assoc-Dir-Clinical-Data-Science_25115081) | syneoshealth | 2 Locations | 2026-12-16
-- [IMS Specialist I](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/SRB-Belgrade-Hybrid/IMS-Specialist-I_25115712) | syneoshealth | 2 Locations | 2026-12-16
-- [Boeing Pre-Employment Training (BPET) Students - Assembler Installer Electrical Systems B - 30104](https://boeing.wd1.myworkdayjobs.com/intern/job/USA---Everett-WA/Boeing-Pre-Employment-Training--BPET--Students---Electrical-Systems---Assembler-Installer---30104_JR2026502234-3) | boeing | 2 Locations | 2026-12-16
-- [Boeing ALVA Summer 2027 Engineering Internship Program (Paid)](https://boeing.wd1.myworkdayjobs.com/intern/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081) | boeing | 5 Locations | 2026-12-16
-- [Commercial Appraisal Analyst I](https://frostbank.wd5.myworkdayjobs.com/external/job/San-Antonio-TX---One-Frost/Commercial-Appraisal-Analyst-I_R262501) | frostbank | 6 Locations | 2026-12-16
-- [Data Platform Engineer - Advanced](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/Chicago-IL/Data-Platform-Engineer---Advanced_JR103325) | independencepetgroup | 8 Locations | 2026-12-16
-- [Support Specialist - Cisco](https://shi.wd12.myworkdayjobs.com/shicareers/job/US---Remote/Support-Specialist---Cisco_JR4218) | shi | 2 Locations | 2026-12-16
-- [Relationship Specialist](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/US---MI---Flint-Flint/Relationship-Specialist_R-255461) | openlane | 3 Locations | 2026-12-16
-- [Project Controls Specialist](https://papedawson.wd12.myworkdayjobs.com/pde/job/Sarasota-FL/Project-Controls-Specialist_JR101923) | papedawson | 2 Locations | 2026-12-16
-- [Specialist - Chassis and Materials](https://mobility.wd503.myworkdayjobs.com/mobility/job/PL---GDANSK-UL-MARYNARKI-POLSKIEJ-163/Senior-Specialist---Chassis-and-Materials_488) | mobility | 2 Locations | 2026-12-16
-- [Registered Nurse RN New Grad Float Pool](https://bannerhealth.wd108.myworkdayjobs.com/careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Registered-Nurse-RN-New-Grad-Float-Pool_R4463933) | bannerhealth | 2 Locations | 2026-12-16
-- [Full-stack Engineer 5, Shopping Tech](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1) | capitalone | 2 Locations | 2026-12-16
-- [Full-stack Engineer 4 (EDT)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1) | capitalone | 3 Locations | 2026-12-16
-- [Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Data-Engineer-4--Python-Scala-AWS-Pyspark-Snowflake-Databricks-Claude-_R1007510-1) | capitalone | 4 Locations | 2026-12-16
-- [Technical Product Owner](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/Technical-Product-Owner_JR106899) | associatedbank | 5 Locations | 2026-12-16
-- [Corporate Risk Intelligence Analyst](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/Milwaukee-111-Kilbourn/Corporate-Risk-Intelligence-Analyst_JR106935) | associatedbank | 2 Locations | 2026-12-16
-- [Support Engineer - Tier 2](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/Support-Engineer---Tier-2_JR106960) | associatedbank | 4 Locations | 2026-12-16
-- [Full-stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Richmond-VA/Full-stack-Engineer-4_R1007592-2) | capitalone | 3 Locations | 2026-12-16
-- [Full-stack Engineer 4 (TypeScript, Node, AWS)](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1007714-1) | capitalone | 2 Locations | 2026-12-16
-- [SOFTWARE ENGINEER – TeraWave – RF and Optical Systems](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/SOFTWARE-ENGINEER---TeraWave---RF-and-Optical-Systems_R77173) | blueorigin | 2 Locations | 2026-12-16
-- [Account Solution Engineer](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---Remote/Account-Solution-Engineer_JR372474) | salesforce | 4 Locations | 2026-12-16
 
-## requires_enrollment: 50
+## requires_enrollment: 52
 
 _the JD asks for a currently enrolled student_
 
-- [Summer 2027 Intern – AI Program](https://careersen-mackenzieinvestments.icims.com/jobs/6877/summer-2027-intern-%e2%80%93-ai-program/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-16
+- [Engineering Intern - Environment](https://jobs.smartrecruiters.com/aecom2/744000167488232) | AECOM | Edmonton, AB, ca | 2026-12-16
+- [Summer 2027 Intern – AI Program](https://careersen-mackenzieinvestments.icims.com/jobs/6877/summer-2027-intern-%e2%80%93-ai-program/job) | Mackenzie Financial Corporation | Greater Toronto Area, ON, CA | 2026-12-16
+- [Water Engineering Intern](https://jobs.smartrecruiters.com/aecom2/744000167447249) | AECOM | Calgary, AB, ca | 2026-12-16
+- [Intern, Engineering Project Management - Summer 2027 - 4 Months](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99809) | WSP | Toronto, ON, Canada | 2026-12-16
+- [2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months](https://jobs.rbc.com/ca/en/job/R-0000194814) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-16
+- [2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months](https://jobs.rbc.com/ca/en/job/R-0000194816) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-16
+- [Intern, Construction Engineering - Summer 2027 - 8 Months](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100301) | WSP | Richmond Hill, ON, Canada | 2026-12-16
+- [Software Developer Embedded Systems I (Co-op) - Canada](https://careers.cisco.com/global/en/job/2024111) | Cisco | Kanata, Ontario, Canada | 2026-12-16
 - [GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 2026-12-15
 - [Data Engineer](https://tarion.breezy.hr/p/e8d701b64ab5-data-engineer) | Tarion | Toronto, ON | 2026-12-15
 - [Engineering & Infrastructure - Engineering Co-op Student](https://jobs.dayforcehcm.com/en-US/lakeshore/CANDIDATEPORTAL/jobs/1602) | Municipality of Lakeshore | Belle River, ON, CA | 2026-12-15
@@ -153,62 +160,63 @@ _the JD asks for a currently enrolled student_
 - [Analyst Intern Co-op - GWO](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 2026-12-14
 - [Wealth Management Data Analytics Internship/Co-op](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Scotiabank | Toronto, ON, Canada | 2026-12-14
 - [Analytics Intern](https://boards.greenhouse.io/orennia/jobs/5510007008) | Orennia | Calgary, AB, Canada | 2026-12-14
-- [Summer Intern 2027 - Asset Management Operations Technology](https://careersen-mackenzieinvestments.icims.com/jobs/6145/summer-intern-2027---asset-management-operations-technology/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-14
+- [Summer Intern 2027 - Asset Management Operations Technology](https://careersen-mackenzieinvestments.icims.com/jobs/6145/summer-intern-2027---asset-management-operations-technology/job) | Mackenzie Financial Corporation | Greater Toronto Area, ON, CA | 2026-12-14
+- [Software Engineer Intern, Summer 2027 - Vancouver, Canada](https://careers.mastercard.com/us/en/job/R-287620) | Mastercard | Vancouver, British Columbia, Canada | 2026-12-14
 - [Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&amp;-Analysis-InternshipCo-op-Summer-2027-ON/608957617/) | Scotiabank | Toronto, ON, CA | 2026-12-14
-- [2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194133) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [2027 Capital Markets, COO Group, Summer Junior Trade Support Analyst (16 Months, Co-op)](https://jobs.rbc.com/ca/en/job/R-0000195116) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [Summer 2027 Student - Financial Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195023) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [2027 Summer - HR, AI Engineer Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194607) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Capital Markets, Global Transaction Banking, Client Management Summer Analyst (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194953) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer - CLAO, Data Analyst Intern (8 Months)](https://jobs.rbc.com/ca/en/job/R-0000195050) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [2027 Summer - HR, AI Engineer Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194607) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer - ECCO, Resilience COE Business Analyst Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194918) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [2027 Capital Markets, COO Group, Summer Junior Trade Support Analyst (16 Months, Co-op)](https://jobs.rbc.com/ca/en/job/R-0000195116) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194133) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)](https://jobs.rbc.com/ca/en/job/R-0000194089) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [Summer 2027 Student - Strategy Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195022) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [Summer 2027 Student - Financial Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195023) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [Summer 2027 Student - Data Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195011) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [Summer 2027 Student - Real Estate Markets, Finance Specialist, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195032) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-14
-- [2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months](https://jobs.rbc.com/ca/en/job/R-0000194764) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months](https://jobs.rbc.com/ca/en/job/R-0000194627) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-14
+- [Summer 2027 Student - Data Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195011) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer Student Opportunities Technology & Operations - Cyber Security Analyst, 8-12 Months](https://jobs.rbc.com/ca/en/job/R-0000194771) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months](https://jobs.rbc.com/ca/en/job/R-0000194764) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months](https://jobs.rbc.com/ca/en/job/R-0000194784) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-14
 - [2027 Summer Student Opportunities Technology & Operations - Business Support, 4 Months](https://jobs.rbc.com/ca/en/job/R-0000194828) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-14
-- [Summer 2027 Student - Project Delivery Specialist, Personal Banking](https://jobs.rbc.com/ca/en/job/R-0000194709) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [2027 Enterprise, Brand & Creative Analytics Summer Student (4 months)](https://jobs.rbc.com/ca/en/job/R-0000194888) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [2027 CFO, Summer Financial Analyst Opportunities (4-16 Months)](https://jobs.rbc.com/ca/en/job/R-0000194848) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 - [2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months](https://jobs.rbc.com/ca/en/job/R-0000194849) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
-- [Software Engineer Intern, Summer 2027 - Vancouver, Canada](https://careers.mastercard.com/us/en/job/R-287620) | Mastercard | Vancouver, British Columbia, Canada | 2026-12-14
-- [2027 Insurance, Summer Business and Data Analyst (4-16 months)](https://jobs.rbc.com/ca/en/job/R-0000194832) | Royal Bank of Canada | MISSISSAUGA, Ontario, Canada | 2026-12-14
-- [Summer Intern 2027– Business Analyst (Toronto)](https://careersen-mackenzieinvestments.icims.com/jobs/6812/summer-intern-2027%e2%80%93-business-analyst-%28toronto%29/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-13
-- [Summer Intern 2027 - Cybersecurity, Tech Risk & Fulfillment (Toronto Office)](https://careersen-mackenzieinvestments.icims.com/jobs/6811/summer-intern-2027---cybersecurity%2c-tech-risk-%26-fulfillment-%28toronto-office%29/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-13
-- [Summer Intern 2027 - Platform Developer (Toronto Office)](https://careersen-mackenzieinvestments.icims.com/jobs/6809/summer-intern-2027---platform-developer-%28toronto-office%29/job) | Mackenzie Investments | Greater Toronto Area, ON | 2026-12-13
-- [Product Performance Engineering Intern/Co-op](https://bostonscientific.eightfold.ai/careers/job/563602814061948) | Boston Scientific | Mississauga, ON, CA | 2026-12-11
+- [2027 CFO, Summer Financial Analyst Opportunities (4-16 Months)](https://jobs.rbc.com/ca/en/job/R-0000194848) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [2027 Enterprise, Brand & Creative Analytics Summer Student (4 months)](https://jobs.rbc.com/ca/en/job/R-0000194888) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
+- [Summer 2027 Student - Strategy Analyst, Commercial Banking](https://jobs.rbc.com/ca/en/job/R-0000195022) | Royal Bank of Canada | TORONTO, Ontario, Canada | 2026-12-14
 
-## requires_french: 18
+## requires_french: 21
 
 _the JD requires French_
 
-- [Remote IT Support Technician](https://ca.talent.com/view?id=630100839041141705&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Experienced Career | Prince George, BC | 2026-12-17
+- [Event Specialist - Spécialiste Événementiel](https://www.vml.com/careers/job/8979718002?gh_jid=8979718002) | VML | Toronto, Canada | 2026-12-17
+- [Operations & Workplace Specialist](https://job-boards.greenhouse.io/shakepay/jobs/4765370005) | Shakepay | Remote, Canada | 2026-12-17
+- [Vocational Rehabilitation Specialist](https://jobs.dayforcehcm.com/en-CA/modc/CANDIDATEPORTAL/jobs/2141) | March of Dimes Canada | Vancouver, BC, CA | 2026-12-17
+- [2027 Graduate Program - Customer Experience](https://jobs.bell.ca/ca/en/job/432464) | Bell | Toronto, Ontario | 2026-12-17
+- [Programming Specialist, Temporary 6 months, Bell Media](https://jobs.bell.ca/ca/en/job/433832) | Bell | Toronto, Ontario | 2026-12-17
+- [Plant 3D Software Specialist](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99019) | WSP | Toronto, ON, Canada | 2026-12-17
+- [Technical Support Representative (French)](https://fispan.bamboohr.com/careers/486) | fispan | Vancouver, British Columbia | 2026-12-16
 - [Independent Fundraising & Sport Alliances Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7da0a9eb-c7f2-490d-a0f7-779c58f6fd8b&ccId=19000101_000001&lang=en_CA&jobId=9201651971581_62&source=CC2) | Canadian Cancer Society | Vancouver, BC, CA | 2026-12-15
 - [Specialist, Sourcing](https://jobs.dayforcehcm.com/en-US/yyc/CANDIDATEPORTAL/jobs/9956) | Calgary Airports | Calgary, AB, CA | 2026-12-15
 - [Power Systems Engineer](https://jobs.dayforcehcm.com/en-US/yyc/CANDIDATEPORTAL/jobs/9862) | Calgary Airports | Calgary, AB, CA | 2026-12-15
 - [Banking and Payments Specialist, Overnight Operations](https://careers.bankofcanada.ca/job/Ottawa-%28Downtown%29-Banking-and-Payments-Specialist%2C-Overnight-Operations-ON/609016917/) | Bank of Canada | Ottawa (Downtown), ON, CA | 2026-12-15
+- [Summer 2027, PCO National Office - Technical Operations](https://builtinvancouver.org/job/summer-2027-pco-national-office-technical-operations/13328218) | RBC | Vancouver, BC, CAN | 2026-12-14
 - [Process Improvement Specialist/spécialiste de l’amélioration des processus](https://recruiting.ultipro.ca/BIO5000BIOS/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=fb3ce12a-40f4-4855-95a0-70007d34a02e) | BioScript | Remote - Canada, Canada | 2026-12-14
 - [Reimbursement Specialist / Spécialiste du remboursement](https://recruiting.ultipro.ca/BIO5000BIOS/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=5830fc5c-9a4a-4705-8630-92bee57d4a61) | BioScript | Remote - Canada, Canada | 2026-12-14
 - [Bilingual Reimbursement Specialist / Spécialiste bilingue des remboursements](https://recruiting.ultipro.ca/BIO5000BIOS/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=3ac5d292-31a9-479d-8265-c3e7dfdd2a74) | BioScript | Remote - Canada, Canada | 2026-12-14
-- [Summer 2027, PCO National Office - Technical Operations](https://builtinvancouver.org/job/summer-2027-pco-national-office-technical-operations/13328218) | RBC | Vancouver, BC, CAN | 2026-12-14
 - [Bilingual Member Experience Specialist (Future Opportunities)](https://careers.omers.com/ca/en/job/JR-8613) | OMERS | Toronto, Ontario, Canada | 2026-12-14
 - [Summer 2027, PCO National Office - Technical Operations](https://jobs.rbc.com/ca/en/job/R-0000190455) | Royal Bank of Canada | VANCOUVER, British Columbia, Canada | 2026-12-14
 - [Help Desk Support Agent- Bilingual English/French (US or Canada ONLY)](https://job-boards.greenhouse.io/perionnetworkltd/jobs/4735795006) | Perion Network Ltd | Canada - Off-Site | 2026-12-12
 - [Specialist, Relay For Life Youth, Fundraising](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7da0a9eb-c7f2-490d-a0f7-779c58f6fd8b&ccId=19000101_000001&lang=en_CA&jobId=9201638030418_49&source=CC2) | Canadian Cancer Society | Hamilton, ON, CA | 2026-12-11
 - [Bilingual Patient Services Specialist - Part time](https://recruiting.ultipro.ca/FYI5000FYID/JobBoard/3d8debde-b43d-451a-9d95-37584008133f/OpportunityDetail?opportunityId=92e11bee-f01d-48fe-8d85-fc3a53c9fb5e) | FYidoctors | Ottawa, ON, Canada | 2026-12-11
 - [Bilingual (English/French) Dealer Services Analyst](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75420) | Ford | Oakville, ON, Canada | 2026-12-11
-- [CloudOps Administrator (Canada) - N.A. Service Delivery Group](https://jobs.smartrecruiters.com/CanadianBankNoteCompany/744000166530190) | Canadian Bank Note Company | Ottawa, ON, ca | 2026-12-10
-- [Business Systems Owner, Pharmacy / systèmes de gestion de la pharmacie](https://recruiting.ultipro.ca/BIO5000BIOS/JobBoard/84b6fcd6-8994-4eef-b83b-3debe9cdc52b/OpportunityDetail?opportunityId=0f2ba3f4-74cc-43ae-b647-5ed07988d66d) | BioScript | Oakville Office, Oakville, ON, Canada | 2026-12-10
-- [Associate Customer Experience Specialist (Bilingual)- Contract](https://careers.usg.com/jobs/8869204-associate-customer-experience-specialist-bilingual-contract) | USG Corporation | Oakville, Canada | 2026-12-10
 
-## security_clearance: 17
+## security_clearance: 20
 
 _the JD requires a security clearance_
 
+- [Network Security Engineer (remote)](https://ca.jooble.org/rjdp/227188563169239487?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | NOV Inc. | Houston, BC | 2026-12-17
+- [ICS Network/Security Engineer](https://bandana.com/jobs/93abc5fa-709f-4a27-9685-eea28b65857a?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | NOV Inc. | Houston, BC | 2026-12-17
+- [Research Analyst](https://ices.bamboohr.com/careers/177) | ices | Toronto, Ontario | 2026-12-17
+- [UAS Specialist](https://itps.bamboohr.com/careers/145) | itps | London, Ontario | 2026-12-17
+- [Logistics & Security Field Coordinator (Construction)](https://pact.bamboohr.com/careers/304) | pact | Mississauga, Ontario, Canada | 2026-12-16
 - [Copy of Human Factors Engineering Analyst](https://jobs.smartrecruiters.com/gdmsi/744000167290729) | General Dynamics Missions System International | Calgary, AB, ca | 2026-12-15
 - [Human Factors Engineering Analyst](https://jobs.smartrecruiters.com/gdmsi/744000167290549) | General Dynamics Missions System International | Ottawa, ON, ca | 2026-12-15
 - [Data Engineer- Level 2](https://careers.platotech.com/jobs/8890353-data-engineer-level-2) | PLATO | Ottawa, Canada | 2026-12-15
@@ -224,13 +232,12 @@ _the JD requires a security clearance_
 - [Payroll Specialist](https://buttcon.bamboohr.com/careers/106) | buttcon | Woodbridge, Ontario | 2026-12-11
 - [Quantitative Risk Analyst](https://eezy.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21107) | ATCO | Calgary, AB, Canada | 2026-12-11
 - [Power Engineer - 4th Class](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234778) | BGIS | Leduc, AB, Canada | 2026-12-11
-- [Tech & Transformation, Engineering](https://careers.deloitte.ca/job/Toronto%2C-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100) | Deloitte | M5H, Canada | 2026-12-10
-- [ACSO Industrial Security Specialist (12 month contract)](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=8a27b5d3-7a84-4856-83e8-27ae2a3584d0) | MDA Space | Brampton, ON, Canada | 2026-12-10
 
-## location_ats_not_canada: 9
+## location_ats_not_canada: 10
 
 _the employer's own location list has no Canadian place_
 
+- [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | Remote in Canada | 2026-12-17
 - [Copy of Generative AI Associate Spanish Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4555008009) | Innodata Inc. | Remote - Canada | 2026-12-15
 - [Generative AI Associate Portuguese Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554999009) | Innodata Inc. | Remote - Canada | 2026-12-15
 - [Generative AI Associate Korean Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554987009) | Innodata Inc. | Remote - Canada | 2026-12-15
