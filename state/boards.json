@@ -81,6 +81,15 @@
    "seen": 2,
    "status": "added"
   },
+  "ashby/sailorhealth": {
+   "canadian": 25,
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "name": "sailorhealth",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "ashby/technitask": {
    "canadian": 6,
    "first": "2026-12-08",
@@ -212,7 +221,7 @@
    "first": "2026-12-18",
    "last": "2026-12-18",
    "name": "InstaLILY",
-   "probes": 1,
+   "probes": 2,
    "seen": 2,
    "status": "empty"
   },
@@ -3667,27 +3676,31 @@
   },
   "icims/careers-kinaxis.icims.com": {
    "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kinaxis.icims.com/jobs/search?ss=1&in_iframe=1&pr",
-   "fails": 2,
+   "fails": 3,
    "last_fail": "2026-12-18",
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-17",
+   "next_try": "2026-12-25"
   },
   "icims/careers-vch.icims.com": {
    "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vch.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-   "fails": 2,
+   "fails": 3,
    "last_fail": "2026-12-18",
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-17",
+   "next_try": "2026-12-25"
   },
   "icims/careersen-mackenzieinvestments.icims.com": {
    "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1",
-   "fails": 2,
+   "fails": 3,
    "last_fail": "2026-12-18",
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-17",
+   "next_try": "2026-12-25"
   },
   "icims/careersen-victoria.icims.com": {
    "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1",
-   "fails": 2,
+   "fails": 3,
    "last_fail": "2026-12-18",
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-17",
+   "next_try": "2026-12-25"
   },
   "lever/arcteryx.com": {
    "fails": 0,

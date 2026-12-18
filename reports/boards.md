@@ -2,15 +2,18 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (0)
+## Added this run (1)
 
-- none
+- `ashby/sailorhealth` sailorhealth: 25 Canadian postings, 2 pass the title filters
 
-## Resting (0)
+## Resting (4)
 
 Failed 3+ reads in a row; tried again after the date shown (a working read clears it).
 
-- none
+- `icims/careers-kinaxis.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kinaxis.icims.com/jobs/search?ss=1&in_iframe=1&pr)
+- `icims/careers-vch.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vch.icims.com/jobs/search?ss=1&in_iframe=1&pr=0)
+- `icims/careersen-mackenzieinvestments.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1)
+- `icims/careersen-victoria.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1)
 
 ## Candidates not added (234)
 
@@ -21,7 +24,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
-- `greenhouse/instalilyai` InstaLILY: empty after 1 probes
+- `greenhouse/instalilyai` InstaLILY: empty after 2 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
