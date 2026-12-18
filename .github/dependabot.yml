@@ -1,5 +1,6 @@
 # Weekly dependency updates. pip: Dependabot re-runs pip-compile on requirements.in, so requirements.txt keeps its
-# hashes. github-actions: the SHA-pinned actions in .github/workflows.
+# hashes. github-actions: the SHA-pinned actions in .github/workflows. cooldown: a version must be 7 days
+# old before Dependabot proposes it, so a hijacked release has time to be caught and pulled.
 version: 2
 updates:
   - package-ecosystem: pip
@@ -7,8 +8,12 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
