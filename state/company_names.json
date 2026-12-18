@@ -71,6 +71,10 @@
   "name": "Yobi",
   "checked": "2026-12-13"
  },
+ "BambooHR:accuratenetworks": {
+  "name": "Accurate Network Services",
+  "checked": "2026-12-18"
+ },
  "BambooHR:amii": {
   "name": "Alberta Machine Intelligence Institute",
   "checked": "2026-12-03"
@@ -281,7 +285,7 @@
  },
  "BambooHR:newtrack": {
   "name": "ISSofBC Job Shares",
-  "checked": "2026-11-17"
+  "checked": "2026-12-18"
  },
  "BambooHR:owi": {
   "name": "Offworld industries",
@@ -402,6 +406,10 @@
  "BambooHR:wisi": {
   "name": "WISI",
   "checked": "2026-11-15"
+ },
+ "BambooHR:yardsticktechnologies": {
+  "name": "Yardstick Technologies",
+  "checked": "2026-12-18"
  },
  "BambooHR:yuja": {
   "name": "YuJa",

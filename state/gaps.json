@@ -1280,6 +1280,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "053ada6b8044a311e15258aedb6b87768495a867": {
+   "company": "InstaLILY",
+   "date": "2026-12-18",
+   "gaps": [],
+   "title": "Software Engineer 1"
+  },
   "053bfa62a879c73e48fdaa371dd8a6a093f50bd9": {
    "company": "AO Garcia Agency",
    "date": "2026-11-17",
@@ -6216,6 +6222,12 @@
    "date": "2026-11-26",
    "gaps": [],
    "title": "Quality Control Analyst, Level 1 - Finished Products"
+  },
+  "18eec37c44d9de7d0b8c9f8735c5aa2e99ff2acf": {
+   "company": "TransLink",
+   "date": "2026-12-18",
+   "gaps": [],
+   "title": "Service Desk Analyst - FTT"
   },
   "18f7b1c0545d9409a5e9629ec513bc3312e17b90": {
    "company": "Workada",
@@ -12351,6 +12363,15 @@
    "date": "2026-11-17",
    "gaps": [],
    "title": "Analyst, Technology & Innovation Banking, Toronto"
+  },
+  "315d0af9bf419a271d4ab8970d221d494fd9d1c5": {
+   "company": "1Password",
+   "date": "2026-12-18",
+   "gaps": [
+    "Oracle",
+    "Salesforce"
+   ],
+   "title": "Strategic Finance Analyst - 15 Month Contract"
   },
   "316cb7bd376e8bf1c44e2108d6a3663a45c52cb6": {
    "company": "CIBC",
@@ -29765,6 +29786,14 @@
    "gaps": [],
    "title": "Field Property NG Analyst"
   },
+  "7a311f77247a33086763cc5885cb8aa45777cf22": {
+   "company": "Affinity",
+   "date": "2026-12-18",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "Yardi Support Analyst"
+  },
   "7a3a2b208e0026de5455cc328e3bd65205283a00": {
    "company": "CIMA+",
    "date": "2026-11-12",
@@ -31968,6 +31997,14 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Business Systems Analyst"
+  },
+  "8245fb8c5a2310dc64a563078194ef74183a9995": {
+   "company": "Cohere",
+   "date": "2026-12-18",
+   "gaps": [
+    "Helm"
+   ],
+   "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)"
   },
   "8253837614a047b7b56d777605c2119af039b618": {
    "company": "Aimco",
@@ -42449,6 +42486,15 @@
    "gaps": [],
    "title": "Technical Art Intern"
   },
+  "ae9cc25e769c8aad16986e38da46408d4b09e726": {
+   "company": "City of Toronto",
+   "date": "2026-12-18",
+   "gaps": [
+    "SAP",
+    "Tableau"
+   ],
+   "title": "BUDGET & OPERATIONS ANALYST"
+  },
   "aea399682d6910cf569f3f3b7c9adce5e86b02d7": {
    "company": "Fidelity Canada",
    "date": "2026-10-26",
@@ -48077,6 +48123,12 @@
    "date": "2026-12-11",
    "gaps": [],
    "title": "Vocational Rehabilitation Specialist - (FT Contract) - Mission, BC"
+  },
+  "c5b649620b5be5b7f87017069a30633f9594d846": {
+   "company": "TG Natural Resources",
+   "date": "2026-12-18",
+   "gaps": [],
+   "title": "Help Desk IT Analyst"
   },
   "c5b8a18019c24b0466d45d57d3c1a10ee30a6c5d": {
    "company": "Flynn Companies",

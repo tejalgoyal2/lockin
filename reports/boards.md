@@ -12,15 +12,16 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 
 - none
 
-## Candidates not added (233)
+## Candidates not added (234)
 
 A board is given up after 3 probes that find nothing to add.
 
-- `ashby/directive` directive: empty after 1 probes
+- `ashby/directive` directive: empty after 2 probes
 - `greenhouse/2k` 2k: dead after 3 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
+- `greenhouse/instalilyai` InstaLILY: empty after 1 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
