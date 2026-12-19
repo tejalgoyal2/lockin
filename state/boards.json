@@ -99,6 +99,15 @@
    "seen": 3,
    "status": "added"
   },
+  "ashby/xona-space": {
+   "canadian": 0,
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "name": "xona-space",
+   "probes": 1,
+   "seen": 5,
+   "status": "empty"
+  },
   "greenhouse/2k": {
    "canadian": 0,
    "first": "2026-12-13",
@@ -107,6 +116,15 @@
    "probes": 3,
    "seen": 1,
    "status": "dead"
+  },
+  "greenhouse/addepar1": {
+   "canadian": 3,
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "name": "addepar1",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
   },
   "greenhouse/adyen": {
    "canadian": 4,
@@ -3784,6 +3802,10 @@
    "last_ok": "2026-12-19"
   },
   "lever/pointclickcare": {
+   "fails": 0,
+   "last_ok": "2026-12-19"
+  },
+  "lever/rws": {
    "fails": 0,
    "last_ok": "2026-12-19"
   },

@@ -4,7 +4,7 @@ What the scanner learned about employer boards (state/boards.json). Boards it fo
 
 ## Added this run (1)
 
-- `lever/rws` RWS: 7 Canadian postings, 4 pass the title filters
+- `greenhouse/addepar1` addepar1: 3 Canadian postings, 2 pass the title filters
 
 ## Resting (4)
 
@@ -15,11 +15,12 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `icims/careersen-mackenzieinvestments.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1)
 - `icims/careersen-victoria.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1)
 
-## Candidates not added (234)
+## Candidates not added (235)
 
 A board is given up after 3 probes that find nothing to add.
 
 - `ashby/directive` directive: empty after 2 probes
+- `ashby/xona-space` xona-space: empty after 1 probes
 - `greenhouse/2k` 2k: dead after 3 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes

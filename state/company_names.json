@@ -287,6 +287,10 @@
   "name": "ISSofBC Job Shares",
   "checked": "2026-12-18"
  },
+ "BambooHR:optiom": {
+  "name": "Optiom",
+  "checked": "2026-12-19"
+ },
  "BambooHR:owi": {
   "name": "Offworld industries",
   "checked": "2026-10-28"
@@ -554,6 +558,10 @@
  "Workday:cae.wd3.myworkdayjobs.com/career": {
   "name": "",
   "checked": "2026-11-03"
+ },
+ "Workday:canadagoose.wd3.myworkdayjobs.com/canadagoosecareers": {
+  "name": "",
+  "checked": "2026-12-19"
  },
  "Workday:canadiansolar.wd5.myworkdayjobs.com/canadiansolar": {
   "name": "",
@@ -862,6 +870,10 @@
  "Workday:orionsteel.wd5.myworkdayjobs.com/externalcareers": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:ovintiv.wd3.myworkdayjobs.com/ovintivcareers": {
+  "name": "",
+  "checked": "2026-12-19"
  },
  "Workday:owensminor.wd1.myworkdayjobs.com/omcareers": {
   "name": "",
