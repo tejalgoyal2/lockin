@@ -2312,6 +2312,12 @@
    "gaps": [],
    "title": "Solutions Engineer, Canada"
   },
+  "096182ff2c9b689873893b1d47b25e0776d7b647": {
+   "company": "Willis Towers Watson",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "AI Security Specialist"
+  },
   "096ae3bc83ea2cd30049e7a80bfbf7593dcef4bb": {
    "company": "Geaerospace",
    "date": "2026-10-12",
@@ -7712,6 +7718,12 @@
    "gaps": [],
    "title": "Analyst, Sustainability"
   },
+  "1df6525e28a668eaab0f54714b1eb32fd70d7f3c": {
+   "company": "VAST Data",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "Software Engineer, Performance Optimization (C/C++)"
+  },
   "1df895ef1c8cb10c1fc89b7a95085cdac65214f2": {
    "company": "Uasu",
    "date": "2026-10-07",
@@ -11346,6 +11358,12 @@
    "date": "2026-12-07",
    "gaps": [],
    "title": "Engineer, Test Development"
+  },
+  "2c92b3fa22ea6b82c19a0b4a400f6a2a6ff646e2": {
+   "company": "RWS",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "AI Language Evaluators - French"
   },
   "2c9fa979240788414101d7f0a47c40d5e67c7b55": {
    "company": "Workada",
@@ -15785,6 +15803,16 @@
    "date": "2026-11-24",
    "gaps": [],
    "title": "Benefits Coordination Specialist - Work From Home"
+  },
+  "3e859fdcc969df57f2d5d526865d989045c58e4a": {
+   "company": "Accend Group",
+   "date": "2026-12-19",
+   "gaps": [
+    "JUnit",
+    "Maven",
+    "jQuery"
+   ],
+   "title": "Application Engineer"
   },
   "3e8778b1367b41a740ed4a8ffd1c976831f7a0c7": {
    "company": "Fa Eomj Saasfaprod1",
@@ -23337,6 +23365,14 @@
    "gaps": [],
    "title": "Shift Engineer - Second Class"
   },
+  "5dc86127fb5efe4d2de2190225e79f18f0a82ebb": {
+   "company": "Tailscale",
+   "date": "2026-12-19",
+   "gaps": [
+    "Go"
+   ],
+   "title": "Curriculum Developer"
+  },
   "5dc8a57557fa58019170944f76781b81c23a1289": {
    "company": "Trillium Health Partners",
    "date": "2026-12-17",
@@ -30796,6 +30832,12 @@
    ],
    "title": "Software Developer Intern - Android (May 2027 - 12 Months)"
   },
+  "7c7b4186837472b9e35527977ca29397d208982c": {
+   "company": "CIBC Bank USA",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "Global Investment Banking, Summer 2028 Analyst - Vancouver"
+  },
   "7c7f2c003f8e4e749505e507526d95e670d22b5a": {
    "company": "Xylem",
    "date": "2026-10-22",
@@ -32640,6 +32682,15 @@
    "date": "2026-12-08",
    "gaps": [],
    "title": "Cybersecurity Consultant"
+  },
+  "836c5cbe3e13e351bde658b437ddc8f740cf50f5": {
+   "company": "PLATO",
+   "date": "2026-12-19",
+   "gaps": [
+    "Flink",
+    "Kafka"
+   ],
+   "title": "Streaming Data Engineer"
   },
   "83752971f7eead106d601ef57d5246b40639f35e": {
    "company": "Kablamo Pty Ltd",
@@ -40026,6 +40077,12 @@
    "gaps": [],
    "title": "Change Management Specialist - Contractor"
   },
+  "a1f22522874e27e19436522cb7c96a3cf7e52e17": {
+   "company": "Envisor",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "FinOps Data & AI Engineer"
+  },
   "a1f4a10cac2f315bd19fbd106b158ae9087630c2": {
    "company": "Phantom Screens",
    "date": "2026-11-21",
@@ -45546,6 +45603,14 @@
    "date": "2026-12-17",
    "gaps": [],
    "title": "Business Systems Analyst, Finance"
+  },
+  "b9541fd3cefb89fd1fc4d6e0a8d094034be9968b": {
+   "company": "Scotiabank",
+   "date": "2026-12-19",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Developer"
   },
   "b9601ce535ca9f60b21db27810767b0b57fb094b": {
    "company": "Qualcomm",
@@ -52779,6 +52844,12 @@
    "date": "2026-11-29",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "d5a5f5c4efe426189dbec94e82629f8013b945d9": {
+   "company": "D2L",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "Commercial Contracts Specialist"
   },
   "d5a6f3fd18c4b13c66689ddcc739e2033f8932cd": {
    "company": "Riocan",
@@ -60324,6 +60395,12 @@
     "MATLAB"
    ],
    "title": "Clinical Systems Engineering Co-op"
+  },
+  "f47572227e8bfd7a36f39aee929b721e43428ee9": {
+   "company": "University Health Network",
+   "date": "2026-12-19",
+   "gaps": [],
+   "title": "Postdoctoral Researcher - Machine Learning for Multimodal Healthcare Artificial Intelligence"
   },
   "f4791e33535e8f460316f416df293a328c292d60": {
    "company": "Keyera",

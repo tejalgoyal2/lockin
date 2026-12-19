@@ -4,7 +4,7 @@ What the scanner learned about employer boards (state/boards.json). Boards it fo
 
 ## Added this run (1)
 
-- `ashby/sailorhealth` sailorhealth: 25 Canadian postings, 2 pass the title filters
+- `lever/rws` RWS: 7 Canadian postings, 4 pass the title filters
 
 ## Resting (4)
 
@@ -24,7 +24,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
-- `greenhouse/instalilyai` InstaLILY: empty after 2 probes
+- `greenhouse/instalilyai` InstaLILY: dead after 3 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes

@@ -118,3 +118,4 @@ boards:
   - {ats: greenhouse, slug: planetlabs, name: "planetlabs"}        # 7 Canadian postings when found, 2026-12-16
   - {ats: ashby, slug: agentis-capital-advisors, name: "agentis-capital-advisors"}        # 20 Canadian postings when found, 2026-12-17
   - {ats: ashby, slug: sailorhealth, name: "sailorhealth"}        # 25 Canadian postings when found, 2026-12-18
+  - {ats: lever, slug: rws, name: "RWS"}        # 7 Canadian postings when found, 2026-12-19
