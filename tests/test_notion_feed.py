@@ -257,7 +257,7 @@ def test_readback_passes_when_notion_drops_only_invisible_characters(notion, cli
     page_id = res.written[0][1]
     res.written[0] = (res.written[0][0], page_id, "x" * 2500 + "\u200c" + "x" * 2500)   # as if a joiner was sent
     ok, msg = nf.verify_readback(client, feed, res.written)
-    assert ok and "dropped invisible characters: U+200C" in msg
+    assert ok and "Notion normalised the text: U+200C" in msg
 
 
 def test_failed_write_is_not_retried_on_5xx_and_aborts_after_three_in_a_row(notion, client, feed):
@@ -393,3 +393,13 @@ def test_a_cleared_job_does_not_come_back_under_another_company_name():
     assert again.key != first.key
     out, skipped = nf.select_new([again], seen, set(), 10)
     assert out == [] and skipped == {"seen": 1}
+
+
+def test_readback_passes_when_notion_joins_accents_onto_their_letters(notion, client, feed):
+    # Dec 19: a French posting sent "e" + U+0301 (decomposed); Notion stores "é", 9 characters shorter, and the run failed
+    res = nf.write_jobs(client, feed, [make_job(1, jd="x" * 5000)], OVERRIDES)
+    page_id = res.written[0][1]
+    res.written[0] = (res.written[0][0], page_id, "x" * 2500 + "Se\u0301curite\u0301" + "x" * 2500)
+    notion.pages[next(iter(notion.pages))]["props"]["JD"] = "x" * 2500 + "S\u00e9curit\u00e9" + "x" * 2500
+    ok, msg = nf.verify_readback(client, feed, res.written)
+    assert ok, msg
