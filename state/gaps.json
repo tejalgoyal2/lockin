@@ -6097,6 +6097,14 @@
    ],
    "title": "Systems Engineering Developer"
   },
+  "176bdfd75fe395bc238a467792e5313745bd1bcc": {
+   "company": "QualityAI",
+   "date": "2026-12-20",
+   "gaps": [
+    "Salesforce"
+   ],
+   "title": "Translation Test Engineer - Quebec French Translations"
+  },
   "177cc78c73dac17c4b4f197644a07b7d2ab27027": {
    "company": "Amplifon",
    "date": "2026-12-16",
@@ -13193,6 +13201,14 @@
    "gaps": [],
    "title": "IT Business Systems Engineer (Web API/IT) /Spécialiste des systèmes d'affaires TI (API Web/TI)"
   },
+  "33395c989b4edc8d03f1f757c86eddf60aca7ffe": {
+   "company": "Wärtsilä Oyj Abp.",
+   "date": "2026-12-20",
+   "gaps": [
+    "firewalls"
+   ],
+   "title": "DevOps Engineer - Azure"
+  },
   "333c0c399c66655351b74f0797fca8105391f032": {
    "company": "The City of Red Deer",
    "date": "2026-11-26",
@@ -16465,6 +16481,23 @@
     "Looker"
    ],
    "title": "Analyst, Business & Customer Insights"
+  },
+  "40244aa01cf45f2d492d8557afce94c1a02f23ef": {
+   "company": "Electronic Arts",
+   "date": "2026-12-20",
+   "gaps": [
+    "Ansible",
+    "GCP",
+    "GitLab",
+    "Go",
+    "Grafana",
+    "Helm",
+    "Jenkins",
+    "Prometheus",
+    "Ruby",
+    "firewalls"
+   ],
+   "title": "Advanced DevOps Engineer - EA Sports Technology"
   },
   "4024f2276a3bdb01144df56c84bdb735cd73cd04": {
    "company": "SHIL Technologies, Inc",

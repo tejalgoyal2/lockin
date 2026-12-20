@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (1)
+## Added this run (0)
 
-- `greenhouse/addepar1` addepar1: 3 Canadian postings, 2 pass the title filters
+- none
 
 ## Resting (4)
 
@@ -20,7 +20,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 A board is given up after 3 probes that find nothing to add.
 
 - `ashby/directive` directive: empty after 2 probes
-- `ashby/xona-space` xona-space: empty after 1 probes
+- `ashby/xona-space` xona-space: empty after 2 probes
 - `greenhouse/2k` 2k: dead after 3 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
