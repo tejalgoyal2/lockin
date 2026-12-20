@@ -211,3 +211,22 @@ def test_student_work_terms_are_not_graduate_jobs(filters, title):
 
 def test_chip_design_is_not_an_ai_job(filters):
     assert not filters.title_not_excluded("ASIC Implementation Engineer, Low Power AI")
+
+
+@pytest.mark.parametrize("title", [
+    "Postdoctoral Researcher (Machine Learning for Multimodal Healthcare AI)",
+    "Canada Research Chair (Tier 1 or Tier 2) in Cybersecurity (Engineering)", "Account Associate Cyber & Technology",
+    "Legal Operations Associate, Compliance & Automation", "Reactor Physics Intern (Nuclear Engineering)",
+    "Instrumentation and Control Engineering Intern", "Desktop Support Analyst - Tier 3",
+])
+def test_roles_the_feed_showed_that_are_not_for_him_are_excluded(filters, title):
+    assert not filters.title_not_excluded(title)
+
+
+@pytest.mark.parametrize("title, student", [
+    ("2027 Capital Markets, COO Group, Data Analyst (8 months)", True), ("Data Analyst (4-16 months)", True),
+    ("Software Developer (12 months)", False), ("Service Desk Analyst - Tier 1", False),
+])
+def test_a_months_work_term_marks_a_student_title(filters, title, student):
+    assert filters.not_student_only(title) is (not student)
+    assert filters.title_not_excluded(title) or "Tier" not in title
