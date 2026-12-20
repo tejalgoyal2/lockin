@@ -104,9 +104,9 @@
    "first": "2026-12-19",
    "last": "2026-12-20",
    "name": "xona-space",
-   "probes": 2,
+   "probes": 3,
    "seen": 5,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/2k": {
    "canadian": 0,

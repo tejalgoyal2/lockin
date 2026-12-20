@@ -2,13 +2,19 @@
 
 Read this when you suspect a good job is being lost: each reason names the rule, then lists the jobs it dropped (up to 40, newest first). A reason that drops a job you wanted is a rule to loosen in `config.yaml`.
 
-## experience_too_high: 226
+## experience_too_high: 230
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
+- [DevOps Engineer](https://jobmesh.io/job/01a28da9-79bf-727e-b8bd-435e8dd8bc48?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | EIZIE | Kitamaat Village, BC | 2026-12-20 (asks 3+ years)
+- [Platform or DevOps Engineer](https://ca.linkedin.com/jobs/view/platform-or-devops-engineer-at-entos-4436166992?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | entOS | British Columbia | 2026-12-20 (asks 5+ years)
 - [Advanced DevOps Engineer - EA Sports Technology](https://www.sorce.jobs/jobs/advanced-devops-engineer-ea-sports-technology-electronic-arts-j1_33xZv8AWR7jguJXpyVBSJ3LpHrCRBpcvDIaQMyzA2U2tJNYEXQ?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Electronic Arts | British Columbia | 2026-12-20 (asks 6+ years)
-- [Test Engineer](https://www.jobs.ca/mack-technologies/jobs/test-engineer-engineer-bc-fa9a9f2ca18a?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Mack Technologies | British Columbia | 2026-12-20 (asks 7+ years)
+- [Software Engineer (Backend)](https://ca.linkedin.com/jobs/view/software-engineer-backend-at-aicamp-4434168069?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | AICamp | British Columbia | 2026-12-20 (asks 3+ years)
+- [Python Software Engineer](https://ca.linkedin.com/jobs/view/python-software-engineer-at-valence-llc-4430385067?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Valence, LLC | British Columbia | 2026-12-20 (asks 15+ years)
 - [Data Analyst 2](https://bebee.com/ca/jobs/data-analyst-2-pattison-food-group-langley-district--techmap_ca_a5a81bc3003f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Pattison Food Group | British Columbia | 2026-12-20 (asks 3+ years)
+- [Technical Analyst 4 (Ansible/Linux)](https://careers.fortisbc.com/job/Surrey-Technical-Analyst-4-%28AnsibleLinux%29-BC/604765317/) | FortisBC | Surrey, BC, CA +1 more… | 2026-12-20 (asks 8+ years)
+- [PAM Solution Support Engineer](https://jobs.scotiabank.com/job/Toronto-PAM-Solution-Support-Engineer-ON-M1K5L1/604735317/) | Scotiabank | Toronto, ON, CA, M1K5L1 | 2026-12-20 (asks 3+ years)
+- [Software Engineer- Global Payments Engineering](https://jobs.scotiabank.com/job/Toronto-Software-Engineer-Global-Payments-Engineering-ON-M1L4S2/606433617/) | Scotiabank | Toronto, ON, CA, M1L4S2 | 2026-12-20 (asks 5+ years)
 - [Coordinator, Environmental Data Management](https://jobs.lever.co/evr/f78e09c3-8ba6-424b-9e57-dd786fd9bed4) | evr | Sparwood, BC | 2026-12-19 (asks 5+ years)
 - [Full Stack Engineer](https://jobicy.com/jobs/163157-full-stack-engineer-11) | Vantage | Remote, Canada | 2026-12-19 (asks 3+ years)
 - [Software Engineer, Distributed Build Systems - PA&T](https://jobs.apple.com/en-us/details/200701935/software-engineer-distributed-build-systems-pa-t) | Apple | Ottawa | 2026-12-19 (asks 3+ years)
@@ -16,6 +22,7 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Training Specialist, Operations and Compliance](https://careers.fortisbc.com/job/Castlegar-Training-Specialist%2C-Operations-and-Compliance-BC/608239717/) | FortisBC | Castlegar, BC, CA | 2026-12-19 (asks 8+ years)
 - [Analyst, Analytics Delivery 2](https://careers.bclc.com/job/Hybrid-Kamloops-or-Vancouver-Analyst%2C-Analytics-Delivery-2-BC/607289217/) | BCLC | Hybrid - Kamloops or Vancouver, BC, CA | 2026-12-19 (asks 3+ years)
 - [Curriculum Developer](https://job-boards.greenhouse.io/tailscale/jobs/4766093005) | tailscale | Remote (Canada) | 2026-12-18 (asks 4+ years)
+- [Scrum Master-Global Payments Engineering](https://jobs.scotiabank.com/job/Toronto-Scrum-Master-Global-Payments-Engineering-ON-M1K5L1/605512017/) | Scotiabank | Toronto, ON, CA, M1K5L1 | 2026-12-19 (asks 3+ years)
 - [Full Stack Engineer](https://jobs.scotiabank.com/job/Toronto-Full-Stack-Engineer-ON-M5H-1H1/607203217/) | Scotiabank | Toronto, ON, CA, M5H 1H1 | 2026-12-19 (asks 5+ years)
 - [Analytics Engineer](https://job-boards.greenhouse.io/practicebetter/jobs/5514403008) | Practice Better | Remote - Canada | 2026-12-18 (asks 3+ years)
 - [Bridge Design Engineer](https://jobs.smartrecruiters.com/aecom2/744000167974889) | AECOM | Thornhill, ON, ca | 2026-12-18 (asks 4+ years)
@@ -39,15 +46,8 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Machining and Prototyping Specialist](https://jobs.ashbyhq.com/humanoid/b511efdc-5691-4523-9188-4bcfd7d94e61) | Humanoid | Canada, Vancouver, BC | 2026-12-18 (asks 5+ years)
 - [Advisor Technical Training](https://jobs.newmont.com/us/en/job/45812) | Newmont | Kitimat-Stikine, British Columbia, Canada | 2026-12-18 (asks 5+ years)
 - [Finance Business Analyst](https://careers.astoncarter.com/us/en/job/JP-006487295) | Aston Carter | Surrey, British Columbia, Canada | 2026-12-18 (asks 10+ years)
-- [Learning & Development Specialist – Knowledge Transfer (Contract) - Jamaica](https://careers.macegroup.com/gb/en/job/49622) | Mace | Toronto, Canada, Canada | 2026-12-18 (asks 4+ years)
-- [Software Engineer (Python, DevOps & UI)](https://job-boards.greenhouse.io/capco/jobs/8496977) | capco | Canada - Toronto | 2026-12-18 (asks 5+ years)
-- [DevOps Engineer (Python & CI/CD)](https://job-boards.greenhouse.io/capco/jobs/8496926) | capco | Canada - Toronto | 2026-12-18 (asks 5+ years)
-- [Treasury Analyst](https://jobs.dayforcehcm.com/en-US/ocs/CANDIDATEPORTAL/jobs/3435) | OCS | Toronto, ON, CA | 2026-12-18 (asks 3+ years)
-- [Specialist Transportation - Inbound (18 months contract)](https://jobs.dayforcehcm.com/en-CA/sobeys/SobeysBackstageExternalSite/jobs/28566) | Sobeys | Calgary, AB, CA | 2026-12-18 (asks 3+ years)
-- [Network Infrastructure Analyst](https://jobs.dayforcehcm.com/en-US/harrisrebar/HarrisCanada/jobs/17286) | Nucor Rebar Fabrication | Hamilton, ON, CA | 2026-12-18 (asks 5+ years)
-- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones) | Udacity | Remote, Canada | 2026-12-18 (asks 5+ years)
 
-## not_a_tech_job: 226
+## not_a_tech_job: 224
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
@@ -92,10 +92,11 @@ _the description does not show a tech job: the less the title says, the more of 
 - [Revenue Analyst](https://bcferries-iacdzv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10286) | BC Ferries | Victoria, BC, Canada | 2026-12-18 (generic title, 1 of your tools in the description (needs 2))
 - [Distribution Centers Operations Analyst - Royal Canin](https://careers.mars.com/us/en/job/R167454) | Mars | Guelph, Ontario, Canada | 2026-12-18 (generic title, 1 of your tools in the description (needs 2))
 
-## location_unresolved_url_not_canadian: 157
+## location_unresolved_url_not_canadian: 155
 
 _"N Locations", the description could not be read and the place in the link is not Canadian_
 
+- [Medical Lab Report Holder - Freelance AI Data Contributor](https://builtinvancouver.org/job/medical-lab-report-holder-freelance-ai-data-contributor/13801740) | Mindrift | 2 Locations | 2026-12-19
 - [Workday HRIS Analyst](https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Workday-HRIS-Analyst_R9643) | essex | 6 Locations | 2026-12-19
 - [AI Agentic Engineer](https://lendistry.wd108.myworkdayjobs.com/careers_join_us/job/Hybrid---Dallas-TX/AI-Agentic-Engineer_JR100208-1) | lendistry | 2 Locations | 2026-12-19
 - [Business Analyst, Business Strategies](https://desjardins.wd10.myworkdayjobs.com/desjardins2/job/Lvis/Analyste-d-affaires_R2615164) | desjardins | 4 Locations | 2026-12-19
@@ -114,9 +115,6 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Digital Forensics and Incident Response Specialist-1](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Digital-Forensics-and-Incident-Response-Specialist-1_JY2627815) | inmar | 6 Locations | 2026-12-19
 - [Identity Governance Security Engineer](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Identity-Governance-Security-Engineer_JY2627820) | inmar | 7 Locations | 2026-12-19
 - [Engineer AI Security](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Engineer-AI-Security_JY2627822-1) | inmar | 5 Locations | 2026-12-19
-- [Medical Lab Report Holder - Freelance AI Data Contributor](https://builtinvancouver.org/job/medical-lab-report-holder-freelance-ai-data-contributor/13801740) | Mindrift | 2 Locations | 2026-12-19
-- [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://builtinvancouver.org/job/adult-own-lab-test-results-freelance-ai-data-contributor/13793050) | Mindrift | 2 Locations | 2026-12-19
-- [Adult with Own Lab Test Results - Freelance AI Data Contributor](https://builtinvancouver.org/job/adult-own-lab-test-results-freelance-ai-data-contributor/13793045) | Mindrift | 2 Locations | 2026-12-19
 - [Youth Employment Specialist](https://missionaustralia.wd3.myworkdayjobs.com/missionaustralia/job/Mid-North-Coast-NSW/Youth-Employment-Specialist_JR107338) | missionaustralia | 2 Locations | 2026-12-18
 - [Spacecraft Operations Support Engineer (On-site)](https://maxar.wd1.myworkdayjobs.com/vantor/job/Longmont-CO/Spacecraft-Operations-Support-Engineer--On-site-_R24985) | maxar | 2 Locations | 2026-12-18
 - [Field Applications Scientist](https://repligen.wd108.myworkdayjobs.com/repligen_careers/job/Remote---UK/Field-Applications-Scientist_R-1081) | repligen | 3 Locations | 2026-12-18
@@ -136,6 +134,8 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Product Line Specialist](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Product-Line-Specialist_25930) | jbtm | 2 Locations | 2026-12-18
 - [Desktop Support Technician - PH (VC)](https://billgosling.wd5.myworkdayjobs.com/global/job/Manila-3WS-16th-Philippines/Desktop-Support-Technician---PH--VC-_REQ-00016690) | billgosling | 2 Locations | 2026-12-17
 - [Waiver Services Specialist- Broken Bow/Lexington](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/Broken-Bow-NE/Waiver-Services-Specialist--Broken-Bow-Lexington_JR2026-00031187) | son | 2 Locations | 2026-12-17
+- [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | salesforce | 2 Locations | 2026-12-17
+- [Forward Deployed AI Engineer](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1104959) | verizon | 4 Locations | 2026-12-17
 
 ## requires_enrollment: 56
 
