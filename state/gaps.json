@@ -2895,6 +2895,12 @@
    "gaps": [],
    "title": "Revenue Analyst"
   },
+  "0bb199cb6fb8ed541612002f591a104d249bd55e": {
+   "company": "Ericsson",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Radio Integration and Verification Tester"
+  },
   "0bb5f1f5e1f4d0d00e1df1b14c64163cb137bc2b": {
    "company": "OPTrust",
    "date": "2026-11-06",
@@ -3849,6 +3855,12 @@
    "date": "2026-10-20",
    "gaps": [],
    "title": "Security Representative"
+  },
+  "0f6a03301a77b12bbe8fa760648dc413b6a4812a": {
+   "company": "RLB LLP",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "IT Developer"
   },
   "0f6b6c0d0a9646655b6ae69bf8bb1f16d15cb88a": {
    "company": "Kuehne+Nagel",
@@ -6874,6 +6886,16 @@
    "date": "2026-12-15",
    "gaps": [],
    "title": "Business Analyst, Claims Transformation"
+  },
+  "1ac39c1f8f8939a0366da4c0d65e1446f2a1c202": {
+   "company": "FSET Inc",
+   "date": "2026-12-20",
+   "gaps": [
+    "CompTIA A+",
+    "CompTIA Network+",
+    "ITIL"
+   ],
+   "title": "Support Analyst"
   },
   "1acd6ff01ebde628d9964b402dea4d30c81574e4": {
    "company": "Natural Factors",
@@ -14328,6 +14350,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Hosting Systems Administrator"
+  },
+  "380874bb9a22cd10624831931c1af8510d2a5cbd": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Work From Home - Benefits Presentation Specialist"
   },
   "3813489e1f1c21a361ffeab0cfd9fa9d8e50e78f": {
    "company": "Dillon Consulting Limited",
@@ -28853,6 +28881,12 @@
    "gaps": [],
    "title": "Field Contracts Analyst – Mainline Optimization Project (Contract)"
   },
+  "73679fc76f242972b05fdbf3a03c62dd573169dd": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Work From Home - Family Needs Assessment Specialist"
+  },
   "7377dbd56973b703b0b844393c26e26fe0ac4204": {
    "company": "Atikameksheng Anishnawbek",
    "date": "2026-11-22",
@@ -28954,6 +28988,12 @@
    "date": "2026-10-27",
    "gaps": [],
    "title": "Business Analyst, RBC Amplify 2027, Vancouver"
+  },
+  "73de22875c7b637b7f444d45be9f6600d8db19f2": {
+   "company": "Collectivfide Insurance Brokers Inc.",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Learning & Development Specialist"
   },
   "73df6b07db600b40a63796cd4e6b8bb01c4a90b9": {
    "company": "TribalScale",
@@ -31176,6 +31216,16 @@
    "gaps": [],
    "title": "Engineer I"
   },
+  "7c5eaa7dc3f2bf523a477ae56c94aa43b82e057a": {
+   "company": "Alquemy",
+   "date": "2026-12-20",
+   "gaps": [
+    "Grafana",
+    "Helm",
+    "Prometheus"
+   ],
+   "title": "Cloud DevOps Engineer"
+  },
   "7c60e1fdaad1783103bbbe8901b315dbd11bf379": {
    "company": "Canonical",
    "date": "2026-12-03",
@@ -32687,6 +32737,12 @@
    "date": "2026-12-11",
    "gaps": [],
    "title": "Worker - Security"
+  },
+  "8205f035e6c4f3a92ec5bea8757af753fcdf2ade": {
+   "company": "Array",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "User Support Specialist"
   },
   "820ddcdba1cf353d1804311bdf1366ca22a37d6d": {
    "company": "Solace",
@@ -44436,6 +44492,12 @@
    ],
    "title": "Refrigeration Operating Engineer"
   },
+  "b26ef450673628a9931451a06a4d6dd6b3d317fb": {
+   "company": "1valet",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Remote Systems Analyst - Technical Support"
+  },
   "b2701781c1a653fc713b8fd23ab2897699a29693": {
    "company": "Packetlabs",
    "date": "2026-11-12",
@@ -54602,6 +54664,12 @@
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
   },
+  "dac465f637c438b80c20bf4f7427ecf189f48038": {
+   "company": "First West Credit Union",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "Full Stack Business Systems Analyst"
+  },
   "dac476118efd4bc4b0924b9fe00228d827df08f8": {
    "company": "Give and Go Foods",
    "date": "2026-11-25",
@@ -57544,6 +57612,12 @@
     "MATLAB"
    ],
    "title": "Design Engineering Analyst, Propulsion Mechanisms"
+  },
+  "e5a4d1238a18a45b9123fe46d3d5d0b6705550e7": {
+   "company": "Ent",
+   "date": "2026-12-20",
+   "gaps": [],
+   "title": "AI Engineer"
   },
   "e5b09bb4e482f272f28bd1492b54664b88de2a1c": {
    "company": "WeirFoulds LLP",
