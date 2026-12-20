@@ -425,21 +425,23 @@ def verify_readback(client: NotionClient, feed: Feed, written: list[tuple[Job, s
     got = read_property_text(client, page_id, feed.ids["jd"])
     ok = got == sent
     note = "" if long_ones else f" (no JD over {min_chars} chars was written)"
-    if not ok and _visible(got) == _visible(sent):
-        # Notion silently drops some invisible format characters (U+200B is the one seen live). The text
-        # is intact, so the run does not fail; the note shows which characters went missing.
+    if not ok and _canonical(got) == _canonical(sent):
+        # Notion stores text its own way: it drops invisible format characters (U+200B was the first seen), joins an
+        # accent written as a separate mark onto its letter (NFC: "e" + U+0301 -> "é", 9 characters shorter in a French
+        # posting on Dec 19) and drops carriage returns. The words are intact, so the run does not fail.
         ok = True
         dropped = sorted({f"U+{ord(c):04X}" for c in sent if unicodedata.category(c) == "Cf"} -
                          {f"U+{ord(c):04X}" for c in got if unicodedata.category(c) == "Cf"})
-        note += f" (Notion dropped invisible characters: {', '.join(dropped) or 'format'})"
+        note += f" (Notion normalised the text: {', '.join(dropped) or 'accents / line endings'})"
     msg = (f"read-back {'OK' if ok else 'MISMATCH'}: {job.company} | {job.title}: sent {len(sent)} chars, "
            f"read {len(got)} chars" + note)
     return ok, msg
 
 
-def _visible(text: str) -> str:
-    """Text without Unicode format characters (category Cf: zero-width spaces, joiners, BOM, ...)."""
-    return "".join(c for c in text if unicodedata.category(c) != "Cf")
+def _canonical(text: str) -> str:
+    """The text as Notion stores it: composed accents (NFC), no Unicode format characters (category Cf: zero-width
+    spaces, joiners, BOM ...) and no carriage returns."""
+    return "".join(c for c in unicodedata.normalize("NFC", text) if unicodedata.category(c) != "Cf" and c != "\r")
 
 
 # --- dry-run preview ------------------------------------------------------------------
