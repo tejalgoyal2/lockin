@@ -1,5 +1,9 @@
 name: scan
 
+# What each row in the Actions tab is: the Cloudflare trigger (the real scan of a slot), GitHub's own backup cron (usually a
+# few seconds: it finds the slot already scanned), or a run started by hand.
+run-name: ${{ github.event_name == 'schedule' && 'backup check (GitHub cron)' || (inputs.scheduled && 'scan of the slot (Cloudflare trigger)') || (inputs.dry_run && 'manual dry run' || 'manual scan') }}
+
 on:
   schedule:
     # Two scans a day, at 07:00 and 15:00 in British Columbia (UTC-7 all year: 14:00 and 22:00 UTC).
