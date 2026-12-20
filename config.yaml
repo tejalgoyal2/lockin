@@ -366,6 +366,17 @@ title:
     # chip design: "ASIC Implementation Engineer, Low Power AI" passed on "AI" (Dec 14)
     - asic
     - rtl
+    # roles the Dec 14-19 Feed showed passing on "cyber", "automation", "control" or "machine learning" alone
+    - postdoctoral         # "Postdoctoral Researcher (Machine Learning ...)": a PhD job
+    - post doctoral
+    - research chair       # "Canada Research Chair in Cybersecurity": a tenure-track professorship
+    - account associate    # "Account Associate Cyber & Technology": insurance sales
+    - legal operations
+    - nuclear
+    - reactor
+    - instrumentation
+    - tier 3               # "Desktop Support Analyst - Tier 3": the senior level of a support desk
+    - tier iii
     - physical design
     - design verification
     - silicon
@@ -393,7 +404,7 @@ title:
   student_regex:
     - '\b(summer|winter|fall)\s+20\d\d\b'
     - '\b20\d\d\b.*\b(summer|winter|fall)\b'       # "2027 Wealth Management Summer Data Analyst"
-    - '\(\s*\d+\s*-\s*\d+\s*months?\s*\)'          # a work term: "(4-16 months)", "(4 - 8 months)"
+    - '\(\s*(?:\d+\s*-\s*\d+|[1-9])\s*months?\s*\)'  # a work term: "(8 months)", "(4-16 months)"; not a 12-month contract
   grad_signal:           # ... unless the title also says it is for graduates (the season only says when it starts)
     - '\bnew[\s-]?grad'
     - '\brecent\s+grad'
