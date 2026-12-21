@@ -87,6 +87,10 @@
   "name": "Armstrong Fluid Technology",
   "checked": "2026-11-09"
  },
+ "BambooHR:azrielifoundation": {
+  "name": "Azrieli Foundation",
+  "checked": "2026-12-21"
+ },
  "BambooHR:blanclabs": {
   "name": "Blanc Labs",
   "checked": "2026-10-28"
@@ -573,7 +577,7 @@
  },
  "Workday:capitalpower.wd10.myworkdayjobs.com/external": {
   "name": "",
-  "checked": "2026-11-13"
+  "checked": "2026-12-21"
  },
  "Workday:catalent.wd1.myworkdayjobs.com/external": {
   "name": "",
@@ -614,6 +618,10 @@
  "Workday:colliers.wd3.myworkdayjobs.com/colliers-external-career-site": {
   "name": "Colliers",
   "checked": "2026-11-09"
+ },
+ "Workday:copart.wd12.myworkdayjobs.com/copart": {
+  "name": "Copart",
+  "checked": "2026-12-21"
  },
  "Workday:corpay.wd103.myworkdayjobs.com/ext_001": {
   "name": "Corpay",
@@ -982,6 +990,10 @@
  "Workday:starrcompanies.wd1.myworkdayjobs.com/careers": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:strathconaresources.wd10.myworkdayjobs.com/careers": {
+  "name": "",
+  "checked": "2026-12-21"
  },
  "Workday:suncor.wd1.myworkdayjobs.com/suncor_external": {
   "name": "",

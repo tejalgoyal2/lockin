@@ -3878,7 +3878,9 @@
    "last_ok": "2026-12-21"
   },
   "successfactors/careers.celestica.com": {
-   "fails": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /search/?q=&",
+   "fails": 1,
+   "last_fail": "2026-12-21",
    "last_ok": "2026-12-21"
   },
   "successfactors/careers.fortisbc.com": {
