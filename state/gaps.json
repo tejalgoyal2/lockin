@@ -2378,6 +2378,12 @@
    ],
    "title": "Web Developer"
   },
+  "0989d553aec3aa09944d63d2ab3ccaaae5c46b05": {
+   "company": "Ekimetrics",
+   "date": "2026-12-21",
+   "gaps": [],
+   "title": "Junior Data Scientist & Marketing Effectiveness - Jan-March 2027 Start date"
+  },
   "098af473d54ddb3ae872a7879a2af16b2aad5ef3": {
    "company": "Parent Organization",
    "date": "2026-11-09",
@@ -26329,6 +26335,12 @@
    ],
    "title": "Intern, Trade Promotion Management Business and Data Analyst"
   },
+  "68e262da00347dbdd232198c0d08df0206f1e98e": {
+   "company": "City of Richmond",
+   "date": "2026-12-21",
+   "gaps": [],
+   "title": "Engineer-in-Training"
+  },
   "68eb3f7adedde60376ec991db7c2142a51eb97bf": {
    "company": "Qualus",
    "date": "2026-12-15",
@@ -28136,6 +28148,12 @@
     "Splunk"
    ],
    "title": "Cyber Security Analyst"
+  },
+  "70a6f18481bf4812ce09d4db5ef5f2ed2d19bf07": {
+   "company": "Sequencr | AI for Communications and Marketing Teams",
+   "date": "2026-12-21",
+   "gaps": [],
+   "title": "Applied Data Scientist"
   },
   "70b143b4e63350d60642c23e3a03263cffe96fd2": {
    "company": "24 and 7 / Shell",
@@ -45102,6 +45120,14 @@
     "React Native"
    ],
    "title": "Software Engineer, Fullstack"
+  },
+  "b50e535fc12d498273f78ec7e9225f96855b1f52": {
+   "company": "Xero",
+   "date": "2026-12-21",
+   "gaps": [
+    "microservices"
+   ],
+   "title": "Engineer - Payments"
   },
   "b514d583ffbb337fd367797586047810410a9958": {
    "company": "AO Garcia Agency",
