@@ -225,6 +225,15 @@
    "seen": 2,
    "status": "added"
   },
+  "greenhouse/dentalook": {
+   "canadian": 0,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "dentalook",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
+  },
   "greenhouse/greenhouse": {
    "canadian": 9,
    "first": "2026-11-18",
@@ -275,6 +284,15 @@
    "first": "2026-12-13",
    "last": "2026-12-13",
    "name": "motus",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
+  "greenhouse/orennia": {
+   "canadian": 4,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "orennia",
    "probes": 0,
    "seen": 2,
    "status": "added"
@@ -548,6 +566,15 @@
    "probes": 0,
    "seen": 2,
    "status": "added"
+  },
+  "smartrecruiters/techo-bloc": {
+   "canadian": 0,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "Techo-Bloc",
+   "probes": 1,
+   "seen": 3,
+   "status": "empty"
   },
   "workday/aaaie.wd1/csaacareers": {
    "canadian": 0,
@@ -3387,6 +3414,10 @@
    "fails": 0,
    "last_ok": "2026-12-22"
   },
+  "ashby/eliseai": {
+   "fails": 0,
+   "last_ok": "2026-12-22"
+  },
   "ashby/float": {
    "fails": 0,
    "last_ok": "2026-12-22"
@@ -3754,6 +3785,10 @@
    "last_fail": "2026-12-18",
    "last_ok": "2026-12-17",
    "next_try": "2026-12-25"
+  },
+  "lever/alimentiv-2": {
+   "fails": 0,
+   "last_ok": "2026-12-22"
   },
   "lever/arcteryx.com": {
    "fails": 0,

@@ -2,10 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (2)
+## Added this run (1)
 
-- `lever/alimentiv-2` alimentiv-2: 17 Canadian postings, 4 pass the title filters
-- `ashby/eliseai` eliseai: 19 Canadian postings, 4 pass the title filters
+- `greenhouse/orennia` orennia: 4 Canadian postings, 2 pass the title filters
 
 ## Resting (4)
 
@@ -16,7 +15,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `icims/careersen-mackenzieinvestments.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1)
 - `icims/careersen-victoria.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1)
 
-## Candidates not added (235)
+## Candidates not added (237)
 
 A board is given up after 3 probes that find nothing to add.
 
@@ -26,6 +25,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
+- `greenhouse/dentalook` dentalook: empty after 1 probes
 - `greenhouse/instalilyai` InstaLILY: dead after 3 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
@@ -33,6 +33,7 @@ A board is given up after 3 probes that find nothing to add.
 - `lever/kickmaker` kickmaker: dead after 3 probes
 - `lever/mirego` mirego: dead after 3 probes
 - `lever/servicerocket` ServiceRocket: dead after 3 probes
+- `smartrecruiters/techo-bloc` Techo-Bloc: empty after 1 probes
 - `workday/aaaie.wd1/csaacareers` aaaie: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://aaaie.wd1.myworkdayjobs.com/wday/cxs/aaaie/csaacareers/j
 - `workday/abbluecross.wd3/careers` abbluecross: dead after 3 probes HTTPError: 429 Client Error: Too Many Requests for url: https://abbluecross.wd3.myworkdayjobs.com/wday/cxs/abbluecross/c
 - `workday/ace.wd5/careers` ace: error after 1 probes HTTPError: 429 Client Error: Too Many Requests for url: https://ace.wd5.myworkdayjobs.com/wday/cxs/ace/careers/jobs
