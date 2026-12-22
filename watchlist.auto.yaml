@@ -120,3 +120,5 @@ boards:
   - {ats: ashby, slug: sailorhealth, name: "sailorhealth"}        # 25 Canadian postings when found, 2026-12-18
   - {ats: lever, slug: rws, name: "RWS"}        # 7 Canadian postings when found, 2026-12-19
   - {ats: greenhouse, slug: addepar1, name: "addepar1"}        # 3 Canadian postings when found, 2026-12-19
+  - {ats: lever, slug: alimentiv-2, name: "alimentiv-2"}        # 17 Canadian postings when found, 2026-12-22
+  - {ats: ashby, slug: eliseai, name: "eliseai"}        # 19 Canadian postings when found, 2026-12-22

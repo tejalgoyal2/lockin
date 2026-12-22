@@ -45,6 +45,15 @@
    "seen": 1,
    "status": "empty"
   },
+  "ashby/eliseai": {
+   "canadian": 19,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "eliseai",
+   "probes": 0,
+   "seen": 1,
+   "status": "added"
+  },
   "ashby/hopper": {
    "canadian": 10,
    "first": "2026-11-20",
@@ -350,6 +359,15 @@
    "probes": 3,
    "seen": 1,
    "status": "dead"
+  },
+  "lever/alimentiv-2": {
+   "canadian": 17,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "alimentiv-2",
+   "probes": 0,
+   "seen": 1,
+   "status": "added"
   },
   "lever/ataccama": {
    "canadian": 5,
@@ -3323,391 +3341,391 @@
  "health": {
   "ashby/1password": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/3y-health": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/7shifts": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/absorblms": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/agentis-capital-advisors": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/amplitude": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/ashby": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/benevity": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/cerebras": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/cohere": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/dapper": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/docker": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/float": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/hopper": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/jobber": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/kindred": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/klue": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/koho": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/lightspeedhq": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/miovision": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/neofinancial": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/openai": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/pragmatike": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/procurify": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/ramp": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/remarcable-inc": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/sailorhealth": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/sentry": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/sierra": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/snowflake": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/sophos": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/technitask": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/telus-digital": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/thinkific": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/trulioo": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/visier": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/wealthsimple": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/webflow": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "ashby/xenon": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/abcellera": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/addepar1": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/adyen": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/affirm": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/airbnb": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/airnorth": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/appnovation": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/asana": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/block": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/brave": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/brex": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/canonical": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/capco": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/carta": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/charlesriverassociates": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/cloudbedsthirdpartyboard": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/clutch": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/coinbase": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/d2l": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/databricks": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/dialpad": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/doordashcanada": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/dropbox": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/elastic": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/faire": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/geotab": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/gitlab": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/globalrelay": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/greenhouse": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/guidepoint": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/hootsuite": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/instacart": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/jensenhughes": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/later": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/lyft": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/mercury": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/mongodb": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/motus": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/mozilla": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/okta": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/pinterest": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/planetlabs": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/range": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/reddit": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/ripple": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/robinhood": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/samsara": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/sonypicturesimageworks": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/spacexglobal": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/stripe": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/tailscale": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/taketwo": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/tenstorrent": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/toast": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/tribalscale": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/twilio": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/varicent": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "greenhouse/zyngaearlycareers": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "icims/careers-kinaxis.icims.com": {
    "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-kinaxis.icims.com/jobs/search?ss=1&in_iframe=1&pr",
@@ -3739,225 +3757,223 @@
   },
   "lever/arcteryx.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/ataccama": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/beautybarrage": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/bis": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/chargelab-inc": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/eqbank": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/evr": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/flynncompanies": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/fullscript": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/geocomply-2": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/getmaple": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/kabam": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/kepler": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/lvs1": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/lwolf": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/magnetforensics": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/metergysolutions": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/pointclickcare": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/rws": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/sait": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/spotify": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/sunrisefarms": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/syntronic": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/telesat": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/tramgroup": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/veeva": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "lever/waabi": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "phenom/careers.aircanada.com/ca/en": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "phenom/careers.opentext.com/us/en": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "phenom/jobs.bell.ca/ca/en": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "smartrecruiters/klick1": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "smartrecruiters/sapitbusinesssysteme": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "smartrecruiters/servicenow": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.bankofcanada.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.bclc.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.celestica.com": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /search/?q=&",
-   "fails": 1,
-   "last_fail": "2026-12-21",
-   "last_ok": "2026-12-21"
+   "fails": 0,
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.fortisbc.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.icbc.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.london.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.regionofwaterloo.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.saskatoon.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.telus.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/careers.viarail.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.descartes.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.hydroone.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.mississauga.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.regina.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.rogers.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.saskpower.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.sasktel.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.scotiabank.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.toronto.ca/jobsatcity": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.utoronto.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.vancouver.ca": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "successfactors/jobs.wawanesa.com": {
    "fails": 0,
-   "last_ok": "2026-12-21"
+   "last_ok": "2026-12-22"
   },
   "workday/3m.wd1/search": {
    "fails": 0,

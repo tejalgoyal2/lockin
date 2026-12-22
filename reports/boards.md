@@ -2,9 +2,10 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (0)
+## Added this run (2)
 
-- none
+- `lever/alimentiv-2` alimentiv-2: 17 Canadian postings, 4 pass the title filters
+- `ashby/eliseai` eliseai: 19 Canadian postings, 4 pass the title filters
 
 ## Resting (4)
 

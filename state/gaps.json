@@ -2281,6 +2281,15 @@
    "gaps": [],
    "title": "Parts Catalogue Specialist"
   },
+  "090fbc38de5f3fbf38d02dd74e78b10afd6ac046": {
+   "company": "Ashby",
+   "date": "2026-12-22",
+   "gaps": [
+    "Snowflake",
+    "dbt"
+   ],
+   "title": "Data Engineer"
+  },
   "0912b881bb3b3558488cc14921673be578ff3f08": {
    "company": "SGS",
    "date": "2026-11-24",
@@ -2595,6 +2604,12 @@
     "Prometheus"
    ],
    "title": "Cloud Engineer"
+  },
+  "0a604038ffbe8934f3eafc7a036603141d5737fe": {
+   "company": "SpaceX",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "AI Tutor, Maltese - Temporary"
   },
   "0a63952ca976680b9bacf5013b6df50187ed15ac": {
    "company": "Lorvale Academy",
@@ -9552,6 +9567,14 @@
    "gaps": [],
    "title": "Business Analyst, Informatics"
   },
+  "248316b5a8a89a6f04a153ef76e68930c9289eaf": {
+   "company": "Global Relay",
+   "date": "2026-12-22",
+   "gaps": [
+    "SCCM / MECM"
+   ],
+   "title": "Windows Systems Administrator - L3"
+  },
   "2487faf0e2e2b0aaed9a7dd46e9584c833b5268f": {
    "company": "RBC",
    "date": "2026-11-13",
@@ -9898,6 +9921,12 @@
    "date": "2026-10-10",
    "gaps": [],
    "title": "ATM Technical Instructor"
+  },
+  "25ecf0cdcca37573dfd46752516ed623c5cc463c": {
+   "company": "Benevity",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "Product Owner, Data Platform & Analytics"
   },
   "25efd45262b48df300af534daf9564b60b6f40dc": {
    "company": "Ricoh",
@@ -10503,6 +10532,12 @@
     "distributed systems"
    ],
    "title": "Product Specialist – Streaming & SQL Platforms"
+  },
+  "284239c91af803397ae0cb01b83205be5c8da6bb": {
+   "company": "Henry Schein",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "Software Engineer I"
   },
   "2849e903d483037d72d857af7370b61062ef4ccf": {
    "company": "city of north vancouver",
@@ -13692,6 +13727,12 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "FPGA Design Engineer"
+  },
+  "3512d19196c5cd4366be4ecd070dec798e582443": {
+   "company": "Benevity",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "Product Owner, Data Platform & Analytics"
   },
   "3513be5e65ed7967497ab44d51112a48c7590563": {
    "company": "Dexterra",
@@ -25834,6 +25875,12 @@
    ],
    "title": "Software Developer Intern - SOTI MobiControl Apple HQ (January 2027 12 Months)"
   },
+  "662708763ea3fd4618129e4913f296b4a12c367b": {
+   "company": "SpaceX",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "AI Tutor, Irish - Temporary"
+  },
   "662c75e5befeea2968251326a2793fc995c7b6e2": {
    "company": "Canadian Tire",
    "date": "2026-10-23",
@@ -34863,6 +34910,12 @@
    ],
    "title": "QA Specialist"
   },
+  "8a37d149bb197aa40719e32d824b403725fee26d": {
+   "company": "SpaceX",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "AI Tutor, Icelandic - Temporary"
+  },
   "8a38f9cc89e07034ae004ce2f92ac063ec5a7450": {
    "company": "BMO",
    "date": "2026-10-21",
@@ -36256,6 +36309,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Inventory - Field Data Collector"
+  },
+  "8fa423e257fda6e78367e7598f91d3d7b3e5b8c0": {
+   "company": "Scotiabank",
+   "date": "2026-12-22",
+   "gaps": [],
+   "title": "Analyst, Business Risk Management - Toronto, ON"
   },
   "8fa7cd7fc609669e3d9040361da60d8880833603": {
    "company": "Lavender",
@@ -55144,6 +55203,15 @@
    "date": "2026-11-27",
    "gaps": [],
    "title": "Environmental Engineer – Fuel Tank Systems"
+  },
+  "db3c40c525c651b8436865498c30b05c1c0e864b": {
+   "company": "Resend",
+   "date": "2026-12-22",
+   "gaps": [
+    "Airflow",
+    "dbt"
+   ],
+   "title": "Data Engineer"
   },
   "db3cb93cc300bef01931ee3a01f3f9d087606c73": {
    "company": "Scotiabank",
