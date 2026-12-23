@@ -5591,6 +5591,12 @@
    "gaps": [],
    "title": "AI Enablement and Business Process Analyst"
   },
+  "14d915279d157a30870ad35bf671c5e2e909955b": {
+   "company": "Outside",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Social Media Strategist - Cycling Specialist"
+  },
   "14daf908ee0eeb0530d6cdd3f563a8633a57346f": {
    "company": "Canonical",
    "date": "2026-11-10",
@@ -6657,6 +6663,12 @@
    "date": "2026-11-13",
    "gaps": [],
    "title": "Business Systems Analyst"
+  },
+  "1966d95848416f51385b6399225d75c2660c5405": {
+   "company": "PointClickCare",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Database Analyst, Data Operations (SQL Server)"
   },
   "19777dec3f739cd7235a460ecc59c51235f64bc0": {
    "company": "BC Public Service",
@@ -12848,6 +12860,14 @@
    "gaps": [],
    "title": "Quality Engineering Intern"
   },
+  "30b4b69ab26aa86e50a3ddac3ce2dcb39e676362": {
+   "company": "GoDaddy",
+   "date": "2026-12-23",
+   "gaps": [
+    "Airflow"
+   ],
+   "title": "Software Development Engineer"
+  },
   "30bba8a983f3ac7907390ce7e459eba5d5f447db": {
    "company": "Wbmelback",
    "date": "2026-11-09",
@@ -13341,6 +13361,17 @@
    "date": "2026-12-08",
    "gaps": [],
    "title": "AP Analyst (8-month Co-op starting in January 2027)"
+  },
+  "32b729149ef87ae654e9140b832c5f2c5ba8aa43": {
+   "company": "Fortinet",
+   "date": "2026-12-23",
+   "gaps": [
+    "GCP",
+    "Grafana",
+    "Prometheus",
+    "firewalls"
+   ],
+   "title": "DevOps Developer"
   },
   "32bad36af3f541f2290044d65406178b26816ca0": {
    "company": "Long View",
@@ -17101,6 +17132,12 @@
    ],
    "title": "Data Analyst - Informatics And Systems"
   },
+  "41023bbd02aa2e8b77ad2070fc39be3e45e895a1": {
+   "company": "Aarorn Technologies",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Remote Vulnerability Management Specialist Application Security"
+  },
   "410d7feeb4afd70174feed1d506abc71f80cb34f": {
    "company": "Ricoh",
    "date": "2026-12-22",
@@ -19495,6 +19532,12 @@
    "gaps": [],
    "title": "2027 Summer - ECCO, Resilience COE Business Analyst Intern (4 Months)"
   },
+  "4a99d841644666fadcf99b1fca8cf14ec46982ab": {
+   "company": "Encepta",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Software Developer Co-op"
+  },
   "4a9fd5a7b479d9cd2ab618afbcf907f4785284b5": {
    "company": "Varicent",
    "date": "2026-11-25",
@@ -20257,6 +20300,12 @@
    "date": "2026-12-12",
    "gaps": [],
    "title": "Technical Writer"
+  },
+  "4dbb461f21596c897a925b3e91f9997b9eaf8bf6": {
+   "company": "Airbnb",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Support Specialist, Regulatory Response"
   },
   "4dcccf5cd602fc341ec1d27072f0aabf390161fd": {
    "company": "Fasken",
@@ -22386,6 +22435,15 @@
    "date": "2026-11-30",
    "gaps": [],
    "title": "Staﬀ Scientist (Organic)"
+  },
+  "56fbda839a0c9b0e0638b7266aa9ef0468ce27ff": {
+   "company": "Superhuman",
+   "date": "2026-12-23",
+   "gaps": [
+    "Go",
+    "Oracle"
+   ],
+   "title": "Machine Learning Research Intern"
   },
   "56fda851140fdf1ae16aca8bd6582830a437f856": {
    "company": "D2L",
@@ -25832,6 +25890,15 @@
    "gaps": [],
    "title": "Learning and Development Specialist"
   },
+  "6430c7f0fc03e4e4e31a460cfab32c69f550bb62": {
+   "company": "Photonic",
+   "date": "2026-12-23",
+   "gaps": [
+    "Grafana",
+    "Tableau"
+   ],
+   "title": "Photonic Characterisation & Test Data Engineer"
+  },
   "6431225fd9f5e9b6ad8c05e09eddf1873f70153c": {
    "company": "Slihrms",
    "date": "2026-10-17",
@@ -28398,6 +28465,15 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "IT & Business Application Support Specialist"
+  },
+  "6f1eff96a6d106cef353c3a99892d35b8bdb241e": {
+   "company": "Scotiabank",
+   "date": "2026-12-23",
+   "gaps": [
+    "JUnit",
+    "Postman"
+   ],
+   "title": "Product Systems Specialist-Cash Management Technology"
   },
   "6f24f1086c2e459e18643868bf9088f13bbb6c06": {
    "company": "Granite",
@@ -38237,6 +38313,14 @@
    "gaps": [],
    "title": "Laser Ablation, Automation and Digitisation Research Scientist"
   },
+  "9502810d7e00801401cf95c8eb89a6edb7235a46": {
+   "company": "Banyan Software",
+   "date": "2026-12-23",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Database Developer, PL/SQL"
+  },
   "951347cd0fd7869d83db6972efdb5299e35d5345": {
    "company": "TMX Group",
    "date": "2026-11-05",
@@ -42043,6 +42127,15 @@
    ],
    "title": "Deal Desk Specialist"
   },
+  "a43363237e936813bbf1e4505703185740a966ad": {
+   "company": "NETGEAR",
+   "date": "2026-12-23",
+   "gaps": [
+    "Cisco",
+    "VLANs"
+   ],
+   "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution"
+  },
   "a43cf0b1e9a4481576c5dbb7bf567d82a518046c": {
    "company": "Vancouver Coastal Health",
    "date": "2026-11-18",
@@ -43583,6 +43676,14 @@
     "unit testing"
    ],
    "title": "Financial Analyst"
+  },
+  "ab147af3f495b0b4d5772513fff139de3afbb130": {
+   "company": "StackAdapt",
+   "date": "2026-12-23",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Integrations Developer"
   },
   "ab181b8d374c0cc3c6750e6ada25798fb2fab3a9": {
    "company": "TD Bank",
@@ -47047,6 +47148,12 @@
     "SAP"
    ],
    "title": "Cost Estimator, Data center construction"
+  },
+  "b90f2ccb348127f612940679b0f1f3c5510aa87b": {
+   "company": "Encepta",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Data Architecture Co-op"
   },
   "b91445d7163d6c3403b79e45d1c693e597ae6873": {
    "company": "FYidoctors",
@@ -58532,6 +58639,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "Application Programmer"
+  },
+  "e4aee02137814437043c5caf5599aaa4379d5f13": {
+   "company": "Scotiabank",
+   "date": "2026-12-23",
+   "gaps": [],
+   "title": "Junior Business Analyst-High Value Payments Technology"
   },
   "e4b4f30d8893c1b759f03c1465f75c990bd54ca2": {
    "company": "Hopewell Support Services",
