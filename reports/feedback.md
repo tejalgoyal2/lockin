@@ -1,27 +1,27 @@
 # What gets picked
 
-Reviewed rows (ticked `done-del`) since 2026-11-15: **240**, picked (`I` or `A`): **38** (16%). Counts only; a rate needs 10+ rows. If Score is doing its job, the pick rate rises with it.
+Reviewed rows (ticked `done-del`) since 2026-11-15: **257**, picked (`I` or `A`): **39** (15%). Counts only; a rate needs 10+ rows. If Score is doing its job, the pick rate rises with it.
 
 ## Score
 
 | Score | Reviewed | Picked | Pick rate |
 |---|---:|---:|---:|
-| 5 | 91 | 25 | 27% |
-| 4 | 149 | 13 | 9% |
+| 5 | 98 | 26 | 27% |
+| 4 | 159 | 13 | 8% |
 
 ## Exp
 
 | Exp | Reviewed | Picked | Pick rate |
 |---|---:|---:|---:|
-| 1 | 97 | 22 | 23% |
-| 2 | 143 | 16 | 11% |
+| 1 | 107 | 23 | 21% |
+| 2 | 150 | 16 | 11% |
 
 ## Province
 
 | Province | Reviewed | Picked | Pick rate |
 |---|---:|---:|---:|
-| Alberta | 23 | 5 | 22% |
-| BC | 64 | 12 | 19% |
+| Alberta | 25 | 5 | 20% |
+| BC | 67 | 12 | 18% |
 | Canada | 19 | 1 | 5% |
-| Ontario | 115 | 15 | 13% |
-| Remote | 37 | 8 | 22% |
+| Ontario | 124 | 16 | 13% |
+| Remote | 41 | 8 | 20% |

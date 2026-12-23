@@ -19,6 +19,10 @@
   "name": "Docebo",
   "checked": "2026-11-07"
  },
+ "Ashby:eliseai": {
+  "name": "EliseAI",
+  "checked": "2026-12-23"
+ },
  "Ashby:gorgias": {
   "name": "Gorgias",
   "checked": "2026-10-26"
@@ -662,6 +666,10 @@
  "Workday:enbridge.wd3.myworkdayjobs.com/enbridge_careers": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:enmax.wd3.myworkdayjobs.com/enmaxcareers": {
+  "name": "ENMAX",
+  "checked": "2026-12-23"
  },
  "Workday:entrust.wd1.myworkdayjobs.com/entrustcareers": {
   "name": "",

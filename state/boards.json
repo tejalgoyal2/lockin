@@ -63,6 +63,15 @@
    "seen": 6,
    "status": "added"
   },
+  "ashby/jane": {
+   "canadian": 0,
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "name": "jane",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
+  },
   "ashby/openai": {
    "canadian": 8,
    "first": "2026-12-04",
@@ -248,16 +257,16 @@
    "first": "2026-12-22",
    "last": "2026-12-23",
    "name": "dentalook",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/flipp": {
    "canadian": 0,
    "first": "2026-12-23",
    "last": "2026-12-23",
    "name": "flipp",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
    "status": "empty"
   },
@@ -599,9 +608,9 @@
    "first": "2026-12-22",
    "last": "2026-12-23",
    "name": "Techo-Bloc",
-   "probes": 2,
+   "probes": 3,
    "seen": 3,
-   "status": "empty"
+   "status": "dead"
   },
   "workday/aaaie.wd1/csaacareers": {
    "canadian": 0,
