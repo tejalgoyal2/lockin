@@ -2462,6 +2462,12 @@
    "gaps": [],
    "title": "AI Security Specialist"
   },
+  "096397ed76c89725cf1940686310217a891ab951": {
+   "company": "ICBC",
+   "date": "2026-12-24",
+   "gaps": [],
+   "title": "IT Service Desk Representative"
+  },
   "096ae3bc83ea2cd30049e7a80bfbf7593dcef4bb": {
    "company": "Geaerospace",
    "date": "2026-10-12",
@@ -12644,6 +12650,12 @@
    "date": "2026-11-07",
    "gaps": [],
    "title": "Forward Deployment Engineer (FDE)"
+  },
+  "2f825c523ff0e2fdb1e34be1b7b9c7299faa5d0f": {
+   "company": "Region of Waterloo",
+   "date": "2026-12-24",
+   "gaps": [],
+   "title": "Tenant & Community Relations Specialist (Housing)"
   },
   "2f890a2b0440f05ced0e9e9069c0cac464826c0b": {
    "company": "Royal Bank of Canada",
@@ -26738,6 +26750,18 @@
    ],
    "title": "AI-Directed Software Engineer"
   },
+  "66655b6053142d780475a9d413d2fdac4d441156": {
+   "company": "Tailscale",
+   "date": "2026-12-24",
+   "gaps": [
+    "Ansible",
+    "Datadog",
+    "Elasticsearch",
+    "Go",
+    "Prometheus"
+   ],
+   "title": "Software Engineer, Infrastructure & Tooling"
+  },
   "6669ffd432cf3077b1fe018ae20cb22d03513301": {
    "company": "University of Toronto",
    "date": "2026-11-09",
@@ -29063,6 +29087,12 @@
     "Salesforce"
    ],
    "title": "CRM Specialist, Marketing Automation & Personalization"
+  },
+  "700489c82870907991af87cbcb105acdae4a40b8": {
+   "company": "BETA Technologies",
+   "date": "2026-12-24",
+   "gaps": [],
+   "title": "Software Engineer, Digital Operations"
   },
   "700a4e028d6ff0e4acdf59f508b337519492958b": {
    "company": "Workada",
@@ -54780,6 +54810,12 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "Systems Performance Engineering Associate I"
+  },
+  "d34fece092647468165f8048de2978f5525f9748": {
+   "company": "Kastle",
+   "date": "2026-12-24",
+   "gaps": [],
+   "title": "Operations Systems Analyst – AI & Automation"
   },
   "d35dcb8b15b718eaa8f983fc07f198a0f12d6336": {
    "company": "SAP",

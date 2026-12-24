@@ -20,16 +20,16 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 A board is given up after 3 probes that find nothing to add.
 
 - `ashby/directive` directive: dead after 3 probes
-- `ashby/jane` jane: empty after 1 probes
+- `ashby/jane` jane: empty after 2 probes
 - `ashby/xona-space` xona-space: dead after 3 probes
 - `greenhouse/2k` 2k: dead after 3 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
-- `greenhouse/appspace` appspace: empty after 1 probes
-- `greenhouse/array` array: empty after 1 probes
+- `greenhouse/appspace` appspace: empty after 2 probes
+- `greenhouse/array` array: empty after 2 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
 - `greenhouse/dentalook` dentalook: dead after 3 probes
-- `greenhouse/flipp` flipp: empty after 2 probes
+- `greenhouse/flipp` flipp: dead after 3 probes
 - `greenhouse/instalilyai` InstaLILY: dead after 3 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
