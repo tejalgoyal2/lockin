@@ -123,3 +123,4 @@ boards:
   - {ats: lever, slug: alimentiv-2, name: "alimentiv-2"}        # 17 Canadian postings when found, 2026-12-22
   - {ats: ashby, slug: eliseai, name: "eliseai"}        # 19 Canadian postings when found, 2026-12-22
   - {ats: greenhouse, slug: orennia, name: "orennia"}        # 4 Canadian postings when found, 2026-12-22
+  - {ats: greenhouse, slug: daiyafoodsinc, name: "daiyafoodsinc"}        # 4 Canadian postings when found, 2026-12-24

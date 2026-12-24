@@ -68,9 +68,9 @@
    "first": "2026-12-23",
    "last": "2026-12-24",
    "name": "jane",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "ashby/openai": {
    "canadian": 8,
@@ -162,6 +162,15 @@
    "seen": 2,
    "status": "added"
   },
+  "greenhouse/aloyoga": {
+   "canadian": 0,
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "name": "aloyoga",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
+  },
   "greenhouse/aon3d": {
    "canadian": 0,
    "first": "2026-11-21",
@@ -185,18 +194,18 @@
    "first": "2026-12-23",
    "last": "2026-12-24",
    "name": "appspace",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/array": {
    "canadian": 0,
    "first": "2026-12-23",
    "last": "2026-12-24",
    "name": "array",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/artefactlinkedin": {
    "canadian": 0,
@@ -250,6 +259,15 @@
    "name": "clutch",
    "probes": 0,
    "seen": 2,
+   "status": "added"
+  },
+  "greenhouse/daiyafoodsinc": {
+   "canadian": 4,
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "name": "daiyafoodsinc",
+   "probes": 0,
+   "seen": 1,
    "status": "added"
   },
   "greenhouse/dentalook": {

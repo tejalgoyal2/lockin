@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (0)
+## Added this run (1)
 
-- none
+- `greenhouse/daiyafoodsinc` daiyafoodsinc: 4 Canadian postings, 2 pass the title filters
 
 ## Resting (4)
 
@@ -15,18 +15,19 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `icims/careersen-mackenzieinvestments.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-mackenzieinvestments.icims.com/jobs/search?ss=1)
 - `icims/careersen-victoria.icims.com`: 3 failures, back on 2026-12-25 (HTTPError: 504 Server Error: Gateway Time-out for url: https://careersen-victoria.icims.com/jobs/search?ss=1&in_iframe=1)
 
-## Candidates not added (241)
+## Candidates not added (242)
 
 A board is given up after 3 probes that find nothing to add.
 
 - `ashby/directive` directive: dead after 3 probes
-- `ashby/jane` jane: empty after 2 probes
+- `ashby/jane` jane: dead after 3 probes
 - `ashby/xona-space` xona-space: dead after 3 probes
 - `greenhouse/2k` 2k: dead after 3 probes
+- `greenhouse/aloyoga` aloyoga: empty after 1 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
-- `greenhouse/appspace` appspace: empty after 2 probes
-- `greenhouse/array` array: empty after 2 probes
+- `greenhouse/appspace` appspace: dead after 3 probes
+- `greenhouse/array` array: dead after 3 probes
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
 - `greenhouse/dentalook` dentalook: dead after 3 probes
 - `greenhouse/flipp` flipp: dead after 3 probes
