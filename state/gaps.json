@@ -15699,6 +15699,15 @@
    "gaps": [],
    "title": "Peer Specialist - Indigenous Mobile Withdrawal Management Services (76-26)"
   },
+  "3b04b09a0647168eb101e57e920d8c436b5f1ff3": {
+   "company": "GitLab",
+   "date": "2026-12-25",
+   "gaps": [
+    "Looker",
+    "Tableau"
+   ],
+   "title": "Remote Data Scientist, Enterprise Analytics"
+  },
   "3b04c158e1cbd4fdb0b9df46cb595461cfbeae49": {
    "company": "Iko",
    "date": "2026-12-11",
@@ -25012,6 +25021,17 @@
    "date": "2026-11-16",
    "gaps": [],
    "title": "Registered Nurse (RN) - New Grad RNs"
+  },
+  "5e6676337f3fc12dd538f8a1d8c3cac590a68ac8": {
+   "company": "Arista Networks",
+   "date": "2026-12-25",
+   "gaps": [
+    "Cisco",
+    "Perl",
+    "VLANs",
+    "routing protocols"
+   ],
+   "title": "Network Advanced Services Engineer"
   },
   "5e6b339a11617be564fa2d6003114fb19514c492": {
    "company": "Entegris",
@@ -51538,6 +51558,14 @@
    ],
    "title": "Systems Administrator I"
   },
+  "c547f4cfc1154498b29e0c7de87f77b52fc70056": {
+   "company": "Taseko Mines Limited",
+   "date": "2026-12-25",
+   "gaps": [
+    "Airflow"
+   ],
+   "title": "Data Scientist"
+  },
   "c54a7775e7cb46764869045dd16685524e14c198": {
    "company": "Connor, Clark & Lunn Financial Group Ltd.",
    "date": "2026-12-23",
@@ -59252,6 +59280,15 @@
    "gaps": [],
    "title": "Mortgage Specialist"
   },
+  "e198ae62561fe7491b945eebfb6ffc822df83f5a": {
+   "company": "Sulserv",
+   "date": "2026-12-25",
+   "gaps": [
+    "Cisco",
+    "VLANs"
+   ],
+   "title": "L3 Technical Support Engineer – Enterprise Networking & AV Solution"
+  },
   "e198f01452b532cec581dc0873440046a326d137": {
    "company": "AbbVie",
    "date": "2026-11-12",
@@ -63907,6 +63944,12 @@
    "date": "2026-11-18",
    "gaps": [],
    "title": "Accounts Payable Specialist"
+  },
+  "f41c55625aff94ce5c5bffcd5ca2e1cd2979af86": {
+   "company": "Canadian Nuclear Laboratories LTD",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Environmental Analyst"
   },
   "f4250d9f8bac50739dd548e5a2947ace523a39bc": {
    "company": "Lyft",
