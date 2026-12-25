@@ -1473,6 +1473,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "0580709f17e1d30eaee26361b5cdb8b6fbc550c7": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Work From Home - Family Needs Assessment Specialist"
+  },
   "0584f52e155f208c39e80b54d5fbff75aa968c3a": {
    "company": "Nokia",
    "date": "2026-11-12",
@@ -7522,6 +7528,14 @@
    "gaps": [],
    "title": "Mech and Robotics Tech"
   },
+  "1bee29f4dee48780fcca89b39df219fd2ea72c5c": {
+   "company": "Drax Group Canada",
+   "date": "2026-12-25",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "IT Helpdesk Analyst Remote"
+  },
   "1bf09ecca1defdaef37652f81345f39c723a487d": {
    "company": "Torc Robotics",
    "date": "2026-10-27",
@@ -8153,6 +8167,14 @@
     "unit testing"
    ],
    "title": "Software Development Engineer in Test"
+  },
+  "1dc722e63a2065e7012f1870ff490b6fd31c686d": {
+   "company": "Linamar",
+   "date": "2026-12-25",
+   "gaps": [
+    "MATLAB"
+   ],
+   "title": "Model Based Simulation Engineer"
   },
   "1dcb9febd47b85eca209896d0a17560eae0f7868": {
    "company": "Torontobluejays",
@@ -9874,6 +9896,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Technical Trainer"
+  },
+  "245f9d2f420457d1a9bd9b2f2324a92ffe37a2b3": {
+   "company": "Canonical",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "MLOps Field Engineer"
   },
   "24770d01638ae5673a1e6b407bc8c1e7d3312da3": {
    "company": "Alsglobal",
@@ -12475,6 +12503,12 @@
    "gaps": [],
    "title": "Customer Service Centre Specialist"
   },
+  "2e21cc641c2f8e7f2d8d16634fba3787109cd4ea": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement"
+  },
   "2e2b8bc21e8e52f5fa37d41e7d0c81a605cb490e": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -13229,6 +13263,12 @@
    "gaps": [],
    "title": "Data and Information Management Coordinator"
   },
+  "311f450bbab5fff4ebb56e3c448a68a2b4f20028": {
+   "company": "Watt Consulting Group",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Transportation Engineer"
+  },
   "31258df1bd73fb9984832a8a97a8d7825cf7b3a2": {
    "company": "University Pension Plan",
    "date": "2026-12-04",
@@ -13257,6 +13297,12 @@
    "date": "2026-11-17",
    "gaps": [],
    "title": "Field Specialist I, Technology Service"
+  },
+  "31465a81ae1560372acf3499f8680aeca8f2d3d3": {
+   "company": "Verifast",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "AI Product Engineer"
   },
   "314b5febcfeb663e1caf849a20b0b2ebfa3f8062": {
    "company": "University of Toronto",
@@ -15675,6 +15721,12 @@
    "gaps": [],
    "title": "Deskside and MEM Analyst"
   },
+  "3ad5fc4bfdc27aa2674138efed79389ad3403418": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Analyst Intern - Analytic Insights"
+  },
   "3ad959fa2c1332521c423c5eca4c4500cbe0eeae": {
    "company": "TD Bank",
    "date": "2026-11-09",
@@ -17565,6 +17617,14 @@
    "gaps": [],
    "title": "New Grad Field Engineer I - Summer 2027"
   },
+  "413fc3c1d72f691d2c5475979f889750fa4cf2dc": {
+   "company": "Armstrong Fluid Technology",
+   "date": "2026-12-25",
+   "gaps": [
+    "Tableau"
+   ],
+   "title": "Supply Chain Analyst (Digital Planning & Execution)"
+  },
   "4144939053b54b49ad82d4afd2bb74e1339dea4e": {
    "company": "Zynga Early Careers",
    "date": "2026-12-03",
@@ -17794,6 +17854,12 @@
    "date": "2026-10-24",
    "gaps": [],
    "title": "Analyst, Retail E-Commerce, Tim Hortons, Canada"
+  },
+  "423e768fe63b5f6dea40bd50213da5c40661ee9a": {
+   "company": "Signal 1",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "IT Ops Engineer"
   },
   "4243b18b71ec82de95f25e1afac1d7d6686338d1": {
    "company": "Canadian Tire",
@@ -18998,6 +19064,12 @@
    "date": "2026-11-22",
    "gaps": [],
    "title": "Supply Chain Specialist"
+  },
+  "470b002890abee09a1891873e7c7ce50b8e2c46d": {
+   "company": "Catalera Biosolutions Inc.",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Accounts Payable Specialist"
   },
   "470dfb1ce5145cc093b469c0b8e730d674547df6": {
    "company": "BMO",
@@ -21628,6 +21700,12 @@
    "gaps": [],
    "title": "Agent Deployment Engineer"
   },
+  "5160e7550135a506b1daf247fcef0225e8df417c": {
+   "company": "University Health Network",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Clinical Study and Regulatory Specialist I"
+  },
   "516123ebadaeec3794f1d6260e3706c0de982c04": {
    "company": "Town of Oakville",
    "date": "2026-11-27",
@@ -23101,6 +23179,12 @@
    "date": "2026-11-25",
    "gaps": [],
    "title": "Software Development Engineer"
+  },
+  "57592ed16ccecb27f8f78dec4da1469b297b347e": {
+   "company": "Jolera",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Bilingual Systems Support Professional"
   },
   "57598a0b557ff1f40fd33678f5bfabeb74f51fcb": {
    "company": "TD Bank",
@@ -26944,6 +27028,12 @@
    "gaps": [],
    "title": "Automotive Data Analyst"
   },
+  "6637d985aeb2e18f8941a47dfc9e111f637c1cd8": {
+   "company": "Watt Consulting Group",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Transportation Engineer"
+  },
   "663b3745ed595d3447487f9c0700bbc3d61c83dd": {
    "company": "Nemetschek SE2",
    "date": "2026-12-03",
@@ -27346,6 +27436,12 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "Vendor and Contract Specialist, FT"
+  },
+  "67ecdb238d04b0dd53cc57521cccee84a5c2dbfe": {
+   "company": "Tru Cooperative Bank",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Regulatory Reporting Specialist (Hybrid)"
   },
   "67f016062f74fdfdb74ca83a80ae3036973755f3": {
    "company": "Affirm",
@@ -28863,6 +28959,12 @@
    "date": "2026-11-21",
    "gaps": [],
    "title": "Residency Internship Program - Engineering"
+  },
+  "6e1d2e83781dcfb84b9be94f45babf778e80e1a1": {
+   "company": "Osler",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Data and Knowledge Solutions Analyst"
   },
   "6e227a68e552f1a5504c40c0d418bdb67f62130a": {
    "company": "INNOTECH SOFTWARE SOLUTIONS INC.",
@@ -30534,6 +30636,12 @@
    "gaps": [],
    "title": "Wealth Specialist"
   },
+  "74adfbbfc7b2f92a8443a2b4fbdccb5a56283aee": {
+   "company": "Ipsos",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Research Analyst CO OP, Channel Performance"
+  },
   "74bd0cc84bc63dbdac6399411fbddfe7dd711a5e": {
    "company": "AO Garcia Agency",
    "date": "2026-12-15",
@@ -32151,6 +32259,12 @@
    ],
    "title": "Electronic Circuit Automation and DevOps Developer/Engineer"
   },
+  "7aceb6f36547c2f4838933b6d1b9ea2e30877d95": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Software Engineer Intern - Innovation CoE"
+  },
   "7ad52839e9973099ce31904cc09f6129e1fd3191": {
    "company": "Loblaw",
    "date": "2026-10-07",
@@ -33622,6 +33736,16 @@
    ],
    "title": "DevSecOps Engineer | Protein Metrics"
   },
+  "7fd088351b11c8be1462d90a75e7da387181dd8c": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [
+    "CISSP / GIAC",
+    "GCP",
+    "Ruby"
+   ],
+   "title": "Engineering New Grad - EAI&D"
+  },
   "7fd90d34bebadb8dfc3d86247001caed79591e6b": {
    "company": "Fispan",
    "date": "2026-10-07",
@@ -35056,6 +35180,12 @@
    "gaps": [],
    "title": "Transportation Specialist"
   },
+  "850076c9aa59b9d06722e4d30ecc3a7d4371d80f": {
+   "company": "Launch Potato",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Content Syndication Specialist"
+  },
   "8507602e3546aaeea47499f6ca6764bbbe64de32": {
    "company": "Ema",
    "date": "2026-12-24",
@@ -35468,6 +35598,12 @@
    "date": "2026-12-24",
    "gaps": [],
    "title": "People & Performance Program Specialist"
+  },
+  "86d9d95e0e8163c8a73a56790f4eb79d6e60fc99": {
+   "company": "WSP",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Piping Engineer, Resources"
   },
   "86de4f378f0040b5d7e70cf346a2e472e4e4b280": {
    "company": "Loblaw",
@@ -37432,6 +37568,12 @@
    ],
    "title": "AI Engineer"
   },
+  "8e5ae0f5fd3fc3764585db80367f84aef537e01b": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Work From Home - Benefits Walkthrough Specialist"
+  },
   "8e622b146ab6386989538d643842c6b3b7e2a399": {
    "company": "Lakeland Roman Catholic Separate School Division",
    "date": "2026-12-09",
@@ -38817,6 +38959,14 @@
    "gaps": [],
    "title": "Hardware Intern - AI HW & System on a Chip"
   },
+  "938dc725bdc3128f8c8f3255c150d843569f295f": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [
+    "CISSP / GIAC"
+   ],
+   "title": "Tech & Transformation Co-op/Intern - Engineering"
+  },
   "93954d27e49b65e99e5ca2aa0f3ce8e9a6d086a8": {
    "company": "External Dillon",
    "date": "2026-11-13",
@@ -39011,6 +39161,12 @@
    "date": "2026-10-10",
    "gaps": [],
    "title": "ANALYST, KNOW YOUR CLIENT - Vancouver, Calgary"
+  },
+  "944748885d997c3970377a003c0dbe42a6ab9be9": {
+   "company": "Gusto, Inc.",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "AI Quality and Evals Analyst"
   },
   "944e3fe6c9058fc5317bc091cdf359d2b593e31d": {
    "company": "Merative",
@@ -39870,6 +40026,12 @@
     "ITIL"
    ],
    "title": "Technology Operations Analyst"
+  },
+  "979ad70ff7b635a6e7350296bff2189932a8e7c0": {
+   "company": "Mindrift",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Health Lab Test Results - Freelance Document Data Contributor"
   },
   "97ae5f992727ee0fb857a7f1b531f97ec6b9343d": {
    "company": "Tolko",
@@ -42992,6 +43154,12 @@
    ],
    "title": "AI Experience Engineer (Conversational AI)"
   },
+  "a3bb80649b2f61dca81a0d7c6c33b209bb5c0e8a": {
+   "company": "Craver",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Onboarding Specialist (Remote)"
+  },
   "a3c3ef88e998de3ec6d933d33dca405b55462115": {
    "company": "Canadian Cancer Society",
    "date": "2026-12-11",
@@ -43832,6 +44000,12 @@
    "date": "2026-11-05",
    "gaps": [],
    "title": "Service Apprentice – Door hardware/Locksmith Specialist – Sudbury"
+  },
+  "a75196a658f95dd7edef787dbb10369304dabaee": {
+   "company": "HML Chevrolet Cadillac",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Information technology (IT) support technician"
   },
   "a76d080439aae2cc5a2aa2715024d5fe027143b4": {
    "company": "Fa Evlf Saasfaprod1",
@@ -45336,6 +45510,14 @@
     "Swift"
    ],
    "title": "Distinguished Engineer"
+  },
+  "ad6085f2990f2b798d9ce3c70a6dfc8066613fd3": {
+   "company": "BC Ferries",
+   "date": "2026-12-25",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "Associate Technical Analyst - Service Desk"
   },
   "ad64839994907e87447108bc1de9a5b09004f1cb": {
    "company": "ICBC",
@@ -48349,6 +48531,12 @@
    ],
    "title": "Intern, Cybersecurity"
   },
+  "b93c72ebc122243df4191ee4050c2af05ff50df8": {
+   "company": "Staples Canada",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Product Specialist (Private Label)"
+  },
   "b9401d7dcef45338d71527db145f5e95e59152ab": {
    "company": "Workada",
    "date": "2026-11-30",
@@ -51352,6 +51540,12 @@
    "gaps": [],
    "title": "Systems Analyst, Information Technology"
   },
+  "c495e964a020cb5dac7b05f4b8c5576835172d8c": {
+   "company": "AFG Inc",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Paid Panel Immediate Start. Full-Time / Part-Time. Help Desk Support Welcome"
+  },
   "c49f57936864639a00663b5f400490cadfc05acf": {
    "company": "Thales",
    "date": "2026-11-11",
@@ -53662,6 +53856,12 @@
    "date": "2026-11-26",
    "gaps": [],
    "title": "Analyst, Client Transitions"
+  },
+  "cd5ed1147f4c831eae2630b3e9d52047e9a90e37": {
+   "company": "Kensington",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Intern - QA & Support"
   },
   "cd734a4f581df61f9942aef9107f6e0c6172b7de": {
    "company": "Clariti Cloud Inc.",
@@ -56857,6 +57057,14 @@
    "gaps": [],
    "title": "Corporate Actions & Data Notification , Analyst"
   },
+  "d91424451ac9e14bfec1a0e6732fb8aeda6bbd26": {
+   "company": "Deloitte",
+   "date": "2026-12-25",
+   "gaps": [
+    "CISSP / GIAC"
+   ],
+   "title": "Tech & Transformation New Grad - Engineering"
+  },
   "d921879a031ea5d3e913b9ac9717af6e852fd7f7": {
    "company": "Workada",
    "date": "2026-11-28",
@@ -58690,6 +58898,12 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Software Developer"
+  },
+  "df706b303bf3ffaf4f48cea8fa5b9a688ad64716": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Work From Home - Benefits Presentation Specialist"
   },
   "df8ea19849d5852df56cbb1ac2ee367b30756a04": {
    "company": "Positive Development",
@@ -61268,6 +61482,12 @@
    "gaps": [],
    "title": "IT Support Specialist"
   },
+  "e930e6e83294ed55b01dee24f4688982b8b5eab1": {
+   "company": "Backlight",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Support Specialist"
+  },
   "e934c227a954b1ccc9d5794233e36b2550d5d790": {
    "company": "Aviva",
    "date": "2026-10-27",
@@ -62489,6 +62709,12 @@
     "microservices"
    ],
    "title": "Full-Stack Software Engineer - React"
+  },
+  "edc6338bbf8dfaa701fbc134d5644fb371835db5": {
+   "company": "Triple M Metal",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Environment Health & Safety Specialist"
   },
   "eddbe9c9de4dfc0bcaa533325f0492563570c12c": {
    "company": "Powerline Plus",
@@ -64985,6 +65211,12 @@
    ],
    "title": "Site Reliability Engineer (AWS & GCP)"
   },
+  "f85a4fab1f8cd0b314ee5592dca1c5154413e92e": {
+   "company": "Co-operators",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "Associate Contract Analyst"
+  },
   "f8671e3cbb912c64cd7b5e0462fa6cdbf9c51626": {
    "company": "Canonical",
    "date": "2026-11-12",
@@ -65048,6 +65280,14 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Embedded Software Developer Co-op (Optical Circuit Switch)"
+  },
+  "f88c1a35586554f032d1166c59e4ec39d29860da": {
+   "company": "Alimentiv",
+   "date": "2026-12-25",
+   "gaps": [
+    "GCP"
+   ],
+   "title": "Quality Assurance Specialist"
   },
   "f8934a650331fed245dc29972e2ee5317d2706d3": {
    "company": "Spirit Omega Inc.",
@@ -66138,6 +66378,15 @@
    "gaps": [],
    "title": "Associate Applied AI Engineer - GenAI Systems"
   },
+  "fc645183525502c83f463205bbc10939150cd4c1": {
+   "company": "Concert Properties LTD.",
+   "date": "2026-12-25",
+   "gaps": [
+    "CompTIA Security+",
+    "Microsoft Sentinel / Defender"
+   ],
+   "title": "Information Security Analyst"
+  },
   "fc64bbc585319deed6f437630454e1a7fb6799ad": {
    "company": "Ford",
    "date": "2026-12-13",
@@ -66757,6 +67006,12 @@
    "date": "2026-12-18",
    "gaps": [],
    "title": "Major Projects – Engineering, Design & Project Delivery Opportunities (Talent Community)"
+  },
+  "ff4934bdba6289d7069aca338674c4121e9a213e": {
+   "company": "Keilty Realty",
+   "date": "2026-12-25",
+   "gaps": [],
+   "title": "KEILTY | Leasing Specialist"
   },
   "ff4ff6c18f3c38bdebc071dc494b1e3312f63d77": {
    "company": "CBI Health",

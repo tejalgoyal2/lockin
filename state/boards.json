@@ -167,9 +167,9 @@
    "first": "2026-12-24",
    "last": "2026-12-25",
    "name": "aloyoga",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/aon3d": {
    "canadian": 0,
@@ -306,6 +306,15 @@
    "seen": 2,
    "status": "added"
   },
+  "greenhouse/gusto": {
+   "canadian": 0,
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "name": "gusto",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
+  },
   "greenhouse/instalilyai": {
    "canadian": 0,
    "first": "2026-12-18",
@@ -323,6 +332,15 @@
    "probes": 0,
    "seen": 2,
    "status": "added"
+  },
+  "greenhouse/launch2": {
+   "canadian": 0,
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "name": "launch2",
+   "probes": 1,
+   "seen": 1,
+   "status": "empty"
   },
   "greenhouse/method": {
    "canadian": 0,
@@ -527,7 +545,7 @@
    "first": "2026-12-25",
    "last": "2026-12-25",
    "name": "knix",
-   "probes": 1,
+   "probes": 2,
    "seen": 1,
    "status": "empty"
   },

@@ -15,7 +15,7 @@ Failed 3+ reads in a row; tried again after the date shown (a working read clear
 - `icims/careersen-mackenzieinvestments.icims.com`: 4 failures, back on 2027-01-08 (ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port=443): Max retries exceeded wi)
 - `icims/careersen-victoria.icims.com`: 4 failures, back on 2027-01-08 (ConnectionError: HTTPSConnectionPool(host='careersen-victoria.icims.com', port=443): Max retries exceeded with url: /job)
 
-## Candidates not added (243)
+## Candidates not added (245)
 
 A board is given up after 3 probes that find nothing to add.
 
@@ -23,7 +23,7 @@ A board is given up after 3 probes that find nothing to add.
 - `ashby/jane` jane: dead after 3 probes
 - `ashby/xona-space` xona-space: dead after 3 probes
 - `greenhouse/2k` 2k: dead after 3 probes
-- `greenhouse/aloyoga` aloyoga: empty after 2 probes
+- `greenhouse/aloyoga` aloyoga: dead after 3 probes
 - `greenhouse/aon3d` aon3d: dead after 3 probes
 - `greenhouse/appdirect` appdirect: dead after 3 probes
 - `greenhouse/appspace` appspace: dead after 3 probes
@@ -31,12 +31,14 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/artefactlinkedin` artefactlinkedin: dead after 3 probes
 - `greenhouse/dentalook` dentalook: dead after 3 probes
 - `greenhouse/flipp` flipp: dead after 3 probes
+- `greenhouse/gusto` gusto: empty after 1 probes
 - `greenhouse/instalilyai` InstaLILY: dead after 3 probes
+- `greenhouse/launch2` launch2: empty after 1 probes
 - `greenhouse/method` Method: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
 - `lever/kickmaker` kickmaker: dead after 3 probes
-- `lever/knix` knix: empty after 1 probes
+- `lever/knix` knix: empty after 2 probes
 - `lever/mirego` mirego: dead after 3 probes
 - `lever/servicerocket` ServiceRocket: dead after 3 probes
 - `smartrecruiters/techo-bloc` Techo-Bloc: dead after 3 probes
