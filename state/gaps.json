@@ -128,6 +128,12 @@
    "gaps": [],
    "title": "Mental Health Specialist Dispatch, Temporary"
   },
+  "00af353a1b8692290f6a6c90079ae4583186039a": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Environmental Data Analytics and Dashboards Intern"
+  },
   "00b081191fb50af270e9e559afdf981da6f06607": {
    "company": "Cresta",
    "date": "2026-11-28",
@@ -2875,6 +2881,12 @@
    "gaps": [],
    "title": "Concepteur.trice technique avancé.e / Advanced Technical Designer"
   },
+  "0aef1358d8c45c0b8cc2f1f9d97b3257234c854b": {
+   "company": "Amii",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Machine Learning Resident - BioAro (12 month term)"
+  },
   "0af39c2959c1d30e3cc3d8835eb1e50c28bbf4ef": {
    "company": "Promiserobotics",
    "date": "2026-11-18",
@@ -3971,6 +3983,12 @@
    "gaps": [],
    "title": "Engineer-in-Training, Drill & Blast"
   },
+  "0f26cc3d389d81fc75c817c3cb6a4e1d9acda3f3": {
+   "company": "Aecon Group",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "GIS Analyst Co-op"
+  },
   "0f27bae839eeaf9e798d7fd1f7229ad32b16c50b": {
    "company": "Assent",
    "date": "2026-12-15",
@@ -4187,6 +4205,16 @@
    "date": "2026-12-03",
    "gaps": [],
    "title": "D365 F&O Developer"
+  },
+  "0fbe638e1242c0c054b55736bbd86ac64e1136ad": {
+   "company": "Precision Drilling Corporation",
+   "date": "2026-12-26",
+   "gaps": [
+    "Grafana",
+    "Kafka",
+    "Snowflake"
+   ],
+   "title": "Data Developer Intern"
   },
   "0fbeda49dfacd42ea09853ad01bd26a767185f7f": {
    "company": "Amazon",
@@ -5075,6 +5103,12 @@
    "date": "2026-11-09",
    "gaps": [],
    "title": "information technology (IT) analyst"
+  },
+  "12f35a3c5c4cdd55ef8db68daa62b4e903bccefe": {
+   "company": "Precision Drilling Corporation",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Drilling Engineering Intern"
   },
   "12f3f41687f2386fdbe06931b6f3b8625a275b1f": {
    "company": "OPENLANE",
@@ -10409,6 +10443,12 @@
    "gaps": [],
    "title": "Junior Systems Reliability Engineer"
   },
+  "265fc9ebfe55771323d70e564fde5e9db0ea8320": {
+   "company": "Alberta Machine Intelligence Institute",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Machine Learning Resident - Rifco (12 month term)"
+  },
   "2660df031f9caa05831698ebdb893f6f169dc332": {
    "company": "BMO",
    "date": "2026-10-07",
@@ -11564,6 +11604,12 @@
    "date": "2026-12-16",
    "gaps": [],
    "title": "Power Systems Engineer"
+  },
+  "2a908e91f1eb6d77a36ce1f003045921d9cb34e7": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Engineering Intern"
   },
   "2a98433eae25858910a77d9d111a877eac7703c7": {
    "company": "Workada",
@@ -14598,6 +14644,12 @@
    "gaps": [],
    "title": "Analyst/ Associate, Global Investment Banking - Technology"
   },
+  "36526cce47d7e1f29fb16a285f309ebfed2d6d95": {
+   "company": "D2L",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Commercial Contracts Specialist"
+  },
   "36577f501940b8882a19a149670a33b3cefd1393": {
    "company": "Q-Block Computing",
    "date": "2026-11-26",
@@ -15801,6 +15853,14 @@
    "date": "2026-12-18",
    "gaps": [],
    "title": "Solutions Engineer"
+  },
+  "3b23230dcc7d9b84ca56cc4dc0d0a19e4e026d2a": {
+   "company": "Voith",
+   "date": "2026-12-26",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Software Development & Digital Transformation Intern"
   },
   "3b2446779f03e95022629e8124f09475799640f2": {
    "company": "Sun Life",
@@ -25507,6 +25567,14 @@
    "gaps": [],
    "title": "DevOps - Developer"
   },
+  "5fcb23fc67286943fdb83318e77eaee4ac4c280c": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [
+    "Tableau"
+   ],
+   "title": "Advanced Technology Engineering Intern"
+  },
   "5fcc58ac1135d0945a561b243d8ba3fce1b38084": {
    "company": "Thales",
    "date": "2026-11-12",
@@ -26255,6 +26323,16 @@
    "date": "2026-12-16",
    "gaps": [],
    "title": "Build and Release Software Engineer"
+  },
+  "62b45606a208ddc5933513d1bfa7176035333932": {
+   "company": "Oak Valley Health",
+   "date": "2026-12-26",
+   "gaps": [
+    "Cisco",
+    "ITIL",
+    "firewalls"
+   ],
+   "title": "Network Administrator - Full Time - Markham Stouffville Hospital"
   },
   "62b888098f6548db03da16d2a3c40530d0655f86": {
    "company": "Orennia",
@@ -27484,6 +27562,14 @@
     "unit testing"
    ],
    "title": "AWS Developer Entry Level"
+  },
+  "682224ec27eca6d521267185dc0f5791d9f396d7": {
+   "company": "Lincoln Electric",
+   "date": "2026-12-26",
+   "gaps": [
+    "GitLab"
+   ],
+   "title": "Software Engineer Intern"
   },
   "682d3bbe5ad1ebbce9c37c4027dac78300cb7846": {
    "company": "Bouygues",
@@ -30248,6 +30334,12 @@
    "date": "2026-11-17",
    "gaps": [],
    "title": "Cloud Consultant"
+  },
+  "730b5c8d75c7c1c2a17cc582868e8ae76a3a25ab": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Software Engineer Intern"
   },
   "730df7db2fe061ac3ccea1b1365fbbd1a1a111bb": {
    "company": "Pleora",
@@ -33735,6 +33827,12 @@
     "Prometheus"
    ],
    "title": "DevSecOps Engineer | Protein Metrics"
+  },
+  "7fce0bce137ea1881bd30bc748a2cdfbecb6a7dd": {
+   "company": "Precision Drilling Corporation",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Rig Automation Software Engineer Intern"
   },
   "7fd088351b11c8be1462d90a75e7da387181dd8c": {
    "company": "Deloitte",
@@ -38066,6 +38164,12 @@
    ],
    "title": "Software Analyst Intern (Winter 2027, 8-12months)"
   },
+  "904160c2c059a15b5e593fbeb95c6b79c8cd5586": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Software Engineering Developer Intern"
+  },
   "90421f002249347c5caed39da8d2756d9beb4270": {
    "company": "Polytainers, Inc.",
    "date": "2026-11-15",
@@ -39964,6 +40068,12 @@
    "gaps": [],
    "title": "Application Specialist"
   },
+  "9763c8be4b061190784793ec876c3d357942cb80": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Software Engineering Intern"
+  },
   "976751d068107b8125100395ef171ea31c2c08f2": {
    "company": "Tab Products of Canada LLC",
    "date": "2026-11-09",
@@ -41814,6 +41924,15 @@
    "date": "2026-10-23",
    "gaps": [],
    "title": "Billing & Reporting Analyst"
+  },
+  "9ee431baeb665d8ae37c111028dedb2983900a4f": {
+   "company": "Telna",
+   "date": "2026-12-26",
+   "gaps": [
+    "CompTIA A+",
+    "CompTIA Network+"
+   ],
+   "title": "Remote 1st Line Systems Administrator"
   },
   "9eee1cf808c0540aded646c7756c4881065a265d": {
    "company": "Centah Inc",
@@ -47764,6 +47883,16 @@
    ],
    "title": "Data Governance Specialist (Data Analytics) - BMO Insurance"
   },
+  "b668d4fdf40bf2f235908ab9f90002fa3bf9bd79": {
+   "company": "Ross",
+   "date": "2026-12-26",
+   "gaps": [
+    "Cisco",
+    "Oracle",
+    "firewalls"
+   ],
+   "title": "Network Administrator"
+  },
   "b66ab0eb26372b33ec9dd8324e312d2b16da0cdf": {
    "company": "Alberta Motor Association",
    "date": "2026-10-07",
@@ -53349,6 +53478,12 @@
    "gaps": [],
    "title": "Ranger (Activity Specialist)"
   },
+  "cb5c27b138d7063839994ae31d74967c5cf7aed6": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Market Analyst Automotive Intern"
+  },
   "cb6fa0f50c3246a4b27e397c2b0ea5ef138913e4": {
    "company": "AECOM",
    "date": "2026-11-12",
@@ -54934,6 +55069,14 @@
    "gaps": [],
    "title": "Student, Cloud CX Consultant (Winter 2027)"
   },
+  "d11267977dc92ac798777239df509d600acff7e2": {
+   "company": "Canadian National Railway",
+   "date": "2026-12-26",
+   "gaps": [
+    "Grafana"
+   ],
+   "title": "Onboard and Network Developer Intern"
+  },
   "d116b1daa3e625a7f67c9d53b196a0748c907fb1": {
    "company": "The Crump Group",
    "date": "2026-12-04",
@@ -55177,6 +55320,17 @@
     "Trino"
    ],
    "title": "Vendor Conflicts Specialist"
+  },
+  "d1cf91f643e359c688978fe00952a236f8af73b2": {
+   "company": "Project X Ltd.",
+   "date": "2026-12-26",
+   "gaps": [
+    "Airflow",
+    "Snowflake",
+    "Tableau",
+    "firewalls"
+   ],
+   "title": "Consultant, It Systems Administrator (Airflow/Snowflake)"
   },
   "d1ebc4f5903f494276c0cd9adf81bc60bce68e0c": {
    "company": "City of Toronto",
