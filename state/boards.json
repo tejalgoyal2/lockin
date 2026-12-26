@@ -216,6 +216,15 @@
    "seen": 7,
    "status": "dead"
   },
+  "greenhouse/beyondtrust": {
+   "canadian": 11,
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "name": "beyondtrust",
+   "probes": 0,
+   "seen": 2,
+   "status": "added"
+  },
   "greenhouse/brave": {
    "canadian": 3,
    "first": "2026-11-25",
@@ -311,9 +320,9 @@
    "first": "2026-12-25",
    "last": "2026-12-26",
    "name": "gusto",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/instalilyai": {
    "canadian": 0,
@@ -338,9 +347,9 @@
    "first": "2026-12-25",
    "last": "2026-12-26",
    "name": "launch2",
-   "probes": 2,
+   "probes": 3,
    "seen": 1,
-   "status": "empty"
+   "status": "dead"
   },
   "greenhouse/method": {
    "canadian": 0,

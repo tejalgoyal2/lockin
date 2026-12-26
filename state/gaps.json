@@ -1128,6 +1128,12 @@
    "gaps": [],
    "title": "IT Program Coordinator"
   },
+  "0421e6dbdfd51a1f38e328faa609afa302e0a3a7": {
+   "company": "All Weather Windows",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Product Engineer"
+  },
   "04239dddd8721bac5eb6355b2741e4c439508585": {
    "company": "Long View Systems",
    "date": "2026-11-20",
@@ -1490,6 +1496,12 @@
    "date": "2026-11-12",
    "gaps": [],
    "title": "Software Automation Developer"
+  },
+  "058fa0ea92e6332ce49ac0f2e9f7e338359848c2": {
+   "company": "Maple Lodge Farms",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "HR Leaves Specialist"
   },
   "0593b3be8930e1c003fcd5db2b0f3be7ce17a3ad": {
    "company": "Apple",
@@ -4431,6 +4443,14 @@
    "date": "2026-11-03",
    "gaps": [],
    "title": "Workday Developer"
+  },
+  "10948b1abb7ce833f6f653e566b43917f13fc796": {
+   "company": "Titan Trailers",
+   "date": "2026-12-26",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Financial Data and Cost Analyst"
   },
   "1096cf94dda399430fbc02b144e1a5175870c27c": {
    "company": "INDEGENE LIMITED",
@@ -9610,6 +9630,12 @@
    "date": "2026-11-24",
    "gaps": [],
    "title": "Data Scientist"
+  },
+  "230a0db24833b706acba5934dc153e4a92c33241": {
+   "company": "Iceberg Finance Group",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Credit Analyst"
   },
   "230a32fbb599dad59eeba5e8c1fbe69b4df69af6": {
    "company": "Autofi",
@@ -17153,6 +17179,16 @@
    "gaps": [],
    "title": "Engineer-In-Training, Interconnections"
   },
+  "3f63e2bf713de2a0ea970c46e19bdedc3ff97abd": {
+   "company": "Coeur Mining",
+   "date": "2026-12-26",
+   "gaps": [
+    "ITIL",
+    "Oracle",
+    "firewalls"
+   ],
+   "title": "IT Analyst"
+  },
   "3f71d13635e5b6ac1b38de3edf5e3675f953d10d": {
    "company": "Poka EN",
    "date": "2026-12-03",
@@ -20252,6 +20288,12 @@
     "unit testing"
    ],
    "title": "Software Design/Engineer - New Grad"
+  },
+  "4b390df760878b0e97da17167a1f71f6cee4416f": {
+   "company": "Canadore College",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Finance & Corporate Services - Financial Analyst – Accounting"
   },
   "4b4e62f8f3cd0cb151efc21213397f9b266bcdbd": {
    "company": "Aarorn Technologies Inc.",
@@ -30187,6 +30229,12 @@
    "gaps": [],
    "title": "Customer Onboarding Specialist"
   },
+  "726a9339047ae7c9551514236eefb143217030a1": {
+   "company": "City of Markham",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Engineering Development Program (EDP) - Engineering Associate"
+  },
   "72701f1ef59cc066a4d3f55e90e4895aa54b20bf": {
    "company": "navcanada",
    "date": "2026-12-07",
@@ -35553,6 +35601,14 @@
    "gaps": [],
    "title": "Machine Learning Engineer New Grad"
   },
+  "860311a854fe0f84ce26d50cb0e977bdc3f72a8b": {
+   "company": "WK Kellogg Co",
+   "date": "2026-12-26",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Plant Finance Analyst"
+  },
   "860a92cfcfd93204c7235bf4096f06c3804afe9a": {
    "company": "NOV Inc.",
    "date": "2026-12-17",
@@ -36190,6 +36246,12 @@
    "date": "2026-11-21",
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
+  },
+  "88cdb940fd205820ab44e68d8f5f6f019e4062b9": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Work From Home - Client Needs Analyst"
   },
   "88da1004e1ee3ac625a38ad7cd55b221c7f639f0": {
    "company": "Centricsoftware",
@@ -37185,6 +37247,12 @@
     "Trino"
    ],
    "title": "Support Engineer"
+  },
+  "8cacc7f9c61c18ca101c9cfd2763214834683de4": {
+   "company": "1-800-GOT-JUNK?",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Junk Removal Specialist"
   },
   "8cbd095038f079caad7001578ee9a94e9fb4a16d": {
    "company": "Marsh",
@@ -39756,6 +39824,14 @@
    "gaps": [],
    "title": "New Grad Business Analyst"
   },
+  "962e7086957edd3df5cf0aec3df23815f54b1d9f": {
+   "company": "Maple Leaf Foods",
+   "date": "2026-12-26",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Inventory Analyst 3PL"
+  },
   "963426997197644349309eaf5160868db3a8fe51": {
    "company": "Caledon",
    "date": "2026-11-27",
@@ -41269,6 +41345,12 @@
     "integration testing"
    ],
    "title": "HR Analyst"
+  },
+  "9c4a7993a0eea39704772f92ca3e40b8dd2e1b81": {
+   "company": "Career Team",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Workforce Development Data Specialist"
   },
   "9c4ad08107958973776365ec664b9d37b26af114": {
    "company": "1Password",
@@ -49762,6 +49844,12 @@
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
   },
+  "bd5c0c74c39a9605db5a99eab13775105e62b068": {
+   "company": "BeyondTrust",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Security Researcher"
+  },
   "bd654aa07637d6f5828ff2b525e845042f425e1d": {
    "company": "Ci",
    "date": "2026-11-03",
@@ -56056,6 +56144,12 @@
    "gaps": [],
    "title": "Project Superintendent, Electrical - Canem Systems"
   },
+  "d45ba1ae7e55d069801158707171a625ca0e6d8d": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Work From Home - Benefits Education Specialist"
+  },
   "d45d7408ee6cf10099a3a15e46482aaeefc6e6d7": {
    "company": "Workada",
    "date": "2026-11-29",
@@ -56901,6 +56995,12 @@
    "date": "2026-11-04",
    "gaps": [],
    "title": "Systems Analyst (2 Positions)"
+  },
+  "d7e32518c5e5451a3f255844942d496238d12924": {
+   "company": "De Havilland Aircraft of Canada",
+   "date": "2026-12-26",
+   "gaps": [],
+   "title": "Training Analyst"
   },
   "d7e8a88bb9d742f58cb2e6a11aeff2ef0ef62962": {
    "company": "Sectigo",
