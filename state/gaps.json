@@ -9024,6 +9024,16 @@
    "gaps": [],
    "title": "AI Linguistic Evaluator - Telugu"
   },
+  "20cd8545a51c7c3ff44270dc221bee1bd68c4e00": {
+   "company": "Astra North Infoteck Inc.",
+   "date": "2026-12-27",
+   "gaps": [
+    "Appium",
+    "Jenkins",
+    "Selenium"
+   ],
+   "title": "QA Automation Engineer - Playwright, Selenium, API, AI Testing"
+  },
   "20d11f862ad34a543b9431a8e4a29dda8ee24cba": {
    "company": "Tacten Industrial Inc",
    "date": "2026-12-12",
@@ -12844,6 +12854,12 @@
     "SAP"
    ],
    "title": "Operations Analyst"
+  },
+  "2f4987c57338a91d527c091fea5770a662682af5": {
+   "company": "Klick Health",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Omnichannel Business Analyst Co-Op"
   },
   "2f69cbdd0cb6ae2f1f22f5ee2de8243008e3c614": {
    "company": "Marriott",
@@ -18160,6 +18176,14 @@
    ],
    "title": "SOC Tier 1 Analyst"
   },
+  "4309f001ad03f4bda81a6ba630ad175aa471e623": {
+   "company": "Sapling Financial Consultants",
+   "date": "2026-12-27",
+   "gaps": [
+    "VBA"
+   ],
+   "title": "Analyst - Business Intelligence & Data Analytics"
+  },
   "430c3f840d80927c76709e18b8dd4d344261fb20": {
    "company": "Lyft",
    "date": "2026-10-15",
@@ -20845,6 +20869,12 @@
     "Tableau"
    ],
    "title": "Information Technology (IT) Analyst"
+  },
+  "4d6e3eb0a98b778663ffb778a0cf16701b1e9f6e": {
+   "company": "Stantec",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Indigenous Engagement Specialist"
   },
   "4d6f519b0e8a873fe5c07abb5461c831e4739569": {
    "company": "Saltworks Technologies",
@@ -30772,6 +30802,20 @@
    "gaps": [],
    "title": "Project Accountant – Consulting Engineering"
   },
+  "749cd2b2fb277d6e86ae7ca1dcb7b8d73672b3c4": {
+   "company": "3Y Health",
+   "date": "2026-12-27",
+   "gaps": [
+    "Datadog",
+    "GraphQL",
+    "Kotlin",
+    "NestJS",
+    "React Native",
+    "Snowflake",
+    "gRPC"
+   ],
+   "title": "Full Stack Engineer"
+  },
   "749d2b960ab5eb698c62c34acb16252bb8dc65b8": {
    "company": "Experienced Career",
    "date": "2026-12-17",
@@ -31501,6 +31545,20 @@
     "distributed systems"
    ],
    "title": "Software Engineer, Planned Pricing"
+  },
+  "77a195f4f51e210f06d9cdc7250cffc5b03707df": {
+   "company": "3Y Health",
+   "date": "2026-12-27",
+   "gaps": [
+    "Datadog",
+    "GraphQL",
+    "Kotlin",
+    "NestJS",
+    "React Native",
+    "Snowflake",
+    "gRPC"
+   ],
+   "title": "Founding Engineer"
   },
   "77a2681e60a8edc5da5dd979ee1461dc113cb6eb": {
    "company": "Workada",
@@ -41507,6 +41565,12 @@
    ],
    "title": "Gainsight Developer"
   },
+  "9cadbeada1a783eef1ea608ec9332413e8fdd973": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Fully Remote - Member Benefits Specialist"
+  },
   "9caed9a22a6eb094a342873257a7e1e7f8621fac": {
    "company": "Co-operators",
    "date": "2026-12-05",
@@ -43752,6 +43816,14 @@
    "gaps": [],
    "title": "Embedded & Desktop Linux Systems Engineer - Optimisation"
   },
+  "a5331e023a97092fb6ef835563d4e0c06e00a81e": {
+   "company": "Telnyx",
+   "date": "2026-12-27",
+   "gaps": [
+    "Salesforce"
+   ],
+   "title": "Forward Deployed Engineer, GTM (RevOps)"
+  },
   "a535de236fb09fa164618c200d0f4cb45d00caa1": {
    "company": "Enmax",
    "date": "2026-10-16",
@@ -45091,6 +45163,12 @@
    "date": "2026-10-07",
    "gaps": [],
    "title": "Operational Excellence Analyst"
+  },
+  "aaec2989497461e6d3b8db8b95e736441b3de2a8": {
+   "company": "CIMA+",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Construction Engineering Technologist - Municipal Infrastructure"
   },
   "aaed16b8d5029769f22b331a61d9b1e06e6ea935": {
    "company": "Highmarkhealth",
@@ -51920,6 +51998,12 @@
    ],
    "title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)"
   },
+  "c4d9e43fb22fe3f9e59d88fdaff72dc04ac6f7b1": {
+   "company": "ARC Business Solutions",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "IT Financial Analyst"
+  },
   "c4dd575f4370d273db4e3492c0cd22427555b74c": {
    "company": "Securiguard",
    "date": "2026-11-09",
@@ -53505,6 +53589,12 @@
    ],
    "title": "Backend Java Developer"
   },
+  "cae6c947b895c6ebbc31d197f574480cf6f90027": {
+   "company": "United Services Group",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Bilingual Human Resources Specialist – English & French -Hybrid Role"
+  },
   "caeea147466d2b91ec53442804bb558a6e4a3925": {
    "company": "AO Garcia Agency",
    "date": "2026-12-12",
@@ -54948,6 +55038,12 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
+  },
+  "d01e0fd853d8e40adba9afc6434a43acf9bc3b1f": {
+   "company": "Bird Construction",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "The Project Controls - Cost Specialist - Rotational Position"
   },
   "d029bdc4152450ef8f1d4ed01897ba3d17848654": {
    "company": "MaintainX",
@@ -57525,6 +57621,15 @@
    "date": "2026-12-08",
    "gaps": [],
    "title": "Engineering Student Internship, Avionics (Spring 2027)"
+  },
+  "d9e2983a8a6dc2b8a15f80c057fa95eaf71a58c0": {
+   "company": "IntelliH",
+   "date": "2026-12-27",
+   "gaps": [
+    "GitLab",
+    "Jenkins"
+   ],
+   "title": "DevOps Engineer"
   },
   "d9ee8b41db0a53ffb65ae849f486ebd080a77315": {
    "company": "Workada",
@@ -60994,6 +61099,14 @@
    "gaps": [],
    "title": "Security Coordinator (Airport/Construction)"
   },
+  "e5fc4e04875637109bf8ce3a747fc66ffb90792f": {
+   "company": "Delta Research Turkey Ltd. Şti.",
+   "date": "2026-12-27",
+   "gaps": [
+    "Selenium"
+   ],
+   "title": "QA Automation Engineer (m/f)"
+  },
   "e5fffee9130984b3dcd46e2f5dd40155f11e5b34": {
    "company": "CIBC",
    "date": "2026-11-13",
@@ -62036,6 +62149,12 @@
     "gRPC"
    ],
    "title": "Full Stack Engineer"
+  },
+  "ea1ddb7f0e94c88461b54f263ee557901fbce94e": {
+   "company": "veritree",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "QA Engineer"
   },
   "ea2209eb3f46a5ff8495e7ee0d1956880bb4fcc8": {
    "company": "Homeequitybank",
@@ -64352,6 +64471,12 @@
    "gaps": [],
    "title": "Associate AI Marketing Builder (Co-op)"
   },
+  "f385167ef0dc28eb612a06024d9bd3bad7914168": {
+   "company": "AO Garcia Agency",
+   "date": "2026-12-27",
+   "gaps": [],
+   "title": "Fully Remote - Benefits Navigation Specialist"
+  },
   "f385fc148009615ee4a65184844bca6e8d95dfcc": {
    "company": "Homeequitybank",
    "date": "2026-10-10",
@@ -65807,6 +65932,14 @@
    "date": "2026-12-15",
    "gaps": [],
    "title": "CMM Programmer"
+  },
+  "f935c5c9e464660a7ac0b4ef1bd1fb7950e9ae2b": {
+   "company": "Superior Propane",
+   "date": "2026-12-27",
+   "gaps": [
+    "Tableau"
+   ],
+   "title": "Network Performance Analyst Power Bi"
   },
   "f93a2c3047d27eb7bc34975cbd2ec923e29589fd": {
    "company": "Manulife",
