@@ -2,12 +2,14 @@
 
 Read this when you suspect a good job is being lost: each reason names the rule, then lists the jobs it dropped (up to 40, newest first). A reason that drops a job you wanted is a rule to loosen in `config.yaml`.
 
-## experience_too_high: 173
+## experience_too_high: 176
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
-- [Data Engineer](https://www.careerbeacon.com/en/job-9/4182890/riseup-labs/data-driven-qa-automation-engineer/vancouver-bc?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Curis Solutions | British Columbia | 2026-12-26 (asks 3+ years)
-- [Cyber Defense Engineer](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698) | BeyondTrust | Remote Canada | 2026-12-26 (asks 4+ years)
+- [Data & Machine Learning Engineer](https://www.careerbeacon.com/en/job-9/4204495/b-c-college-of-nurses-and-midwives/data-machine-learning-engineer/vancouver-bc?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | B.C. College of Nurses and Midwives | Vancouver, BC | 2026-12-27 (asks 5+ years)
+- [Software Engineer (Backend)](https://ca.linkedin.com/jobs/view/software-engineer-backend-at-aicamp-4434168069?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | AICamp | British Columbia | 2026-12-27 (asks 3+ years)
+- [Site Reliability Engineer (SRE)](https://jobs.scotiabank.com/job/Toronto-Site-Reliability-Engineer-%28SRE%29-ON-M5V2T3/598813017/) | Scotiabank | Toronto, ON, CA, M5V2T3 | 2026-12-27 (asks 7+ years)
+- [Implementations Configuration Specialist - Canada](https://jobicy.com/jobs/172007-implementations-configuration-specialist-canada-2) | AutoFi | Remote, Canada | 2026-12-26 (asks 2-3 years)
 - [HR Technology Analyst](https://job-boards.greenhouse.io/taketwo/jobs/8487469) | Take-Two Interactive Software, Inc. | Toronto, Ontario, Canada | 2026-12-26 (asks 3+ years)
 - [Software Engineer, Java, Global Payments Engineering (Future Opportunities)](https://jobs.scotiabank.com/job/Toronto-Software-Engineer%2C-Java%2C-Global-Payments-Engineering-%28Future-Opportunities%29-ON/605706517/) | Scotiabank | Toronto, ON, CA | 2026-12-26 (asks 5+ years)
 - [Agent Deployment Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/442637be-6512-467c-a5b2-1255811ab258) | True Talent Solutions Partners | Toronto | 2026-12-25 (asks 3+ years)
@@ -17,6 +19,8 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Technical Specialist Advisory](https://jobs.scotiabank.com/job/Toronto-Technical-Specialist-Advisory-ON-M5H-1H1/608406017/) | Scotiabank | Toronto, ON, CA, M5H 1H1 | 2026-12-25 (asks 3+ years)
 - [Analytics Engineer](https://job-boards.greenhouse.io/practicebetter/jobs/5514403008) | Practice Better | Remote - Canada | 2026-12-24 (asks 3+ years)
 - [Transportation Planning Engineer](https://careers.urbansystems.ca/application-form/?gh_jid=8237299003) | Urban Systems | Calgary, AB | 2026-12-24 (asks 7+ years)
+- [It Cyber Security Analyst](https://www.recruit.net/job/cyber-security-analyst-jobs/42AD1E59835D8FFF?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Gaming Laboratories International | British Columbia | 2026-12-24 (asks 2-4 years)
+- [Applications Support Analyst (It)](https://www.recruit.net/job/applications-support-analyst-jobs/DC573FEC003AD66A?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Compu-Vision Consulting Inc. | West Vancouver, BC | 2026-12-24 (asks 6+ years)
 - [Information Security Analyst](https://jobs.dayforcehcm.com/en-US/concert/concert/jobs/4917) | Concert Properties LTD. | Vancouver, BC, CA | 2026-12-24 (asks 2-4 years)
 - [Environment Health & Safety Specialist](https://jobs.dayforcehcm.com/en-US/ggigroup/ClientCareersSiteTMM/jobs/5936) | Triple M Metal | Brampton, ON, CA | 2026-12-24 (asks 3+ years)
 - [Tenant & Community Relations Specialist (Housing)](https://careers.regionofwaterloo.ca/RoW/job/Kitchener-Tenant-&amp;-Community-Relations-Specialist-%28Housing%29-ON/608163617/) | Region of Waterloo | Location Kitchener, ON, CA | 2026-12-24 (asks 3+ years)
@@ -35,23 +39,18 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [Turner & Townsend logo Data Centre Construction – Technical Project Management & Commissioning](https://jobs.smartrecruiters.com/turnertownsend/744000168801819) | Turner & Townsend | Calgary, Canada, ca | 2026-12-23 (asks 15+ years)
 - [Full Stack Engineer](https://ats.rippling.com/accommodations-plus-international/jobs/d6c0b09f-b6bc-427b-9795-a6b0bb221241) | Accommodations Plus International | Markham, Canada | 2026-12-23 (asks 5+ years)
 - [Recruitment Specialist](https://recruiting.ultipro.ca/MCM5000MCMIL/JobBoard/dde8e456-1ae1-4cfa-aef0-4602bb1f6268/OpportunityDetail?opportunityId=7104208d-1fba-4501-bbe4-9878b90e524d) | McMillan | Toronto, ON, Canada | 2026-12-23 (asks 5+ years)
+- [Cyber Defense Engineer](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698) | beyondtrust | Remote Canada | 2026-12-23 (asks 4+ years)
 - [Technical Java Consultant](https://test-yantra-eu-2.breezy.hr/p/81fa7735f89b01-technical-java-consultant) | TestYantra Software Solutions | Toronto, ON | 2026-12-23 (asks 7+ years)
 - [Full Stack Game Engineer (Client & Backend)](https://jobs.lever.co/skyboxlabs/dc639ddb-d91e-4d01-a388-ba40b0aceb2e) | skyboxlabs | Burnaby, British Columbia | 2026-12-23 (asks 3+ years)
 - [Reliability Specialist, Maintenance](https://jobs.lever.co/evr/25f90d69-6516-4f08-9482-e578b1282fc7) | evr | Sparwood, BC | 2026-12-23 (asks 5+ years)
 - [Behaviour Analyst (1 Year Contract)](https://recruiting.ultipro.ca/YOU5000YDT/JobBoard/6df1ca4a-6174-47c9-aaa9-0e0bf38ac79d/OpportunityDetail?opportunityId=643fb038-ad1f-47c3-bf3c-2486b3628576) | Youthdale | Inpatient Units, Toronto, ON, Canada | 2026-12-23 (asks 3+ years)
 - [Benefits and Wellness Specialist](https://careers.fluor.com/careers/job/1099557973303) | Fluor | Calgary, CA-AB, Canada | 2026-12-23 (asks 8+ years)
 - [People & Performance Program Specialist](https://jobs.dayforcehcm.com/en-US/westlandcorp/CANDIDATEPORTAL/jobs/39801) | Westland Insurance Ltd. | Surrey, BC, CA | 2026-12-23 (asks 3+ years)
-- [Training Analyst](https://jobs.dayforcehcm.com/en-US/westerkirk/DEHAVILLANDCORPORATECAREERS/jobs/14852) | De Havilland Aircraft of Canada | Victoria, BC, CA | 2026-12-23 (asks 2-3 years)
-- [Support Specialist, Regulatory Response](https://careers.airbnb.com/positions/8510957?gh_jid=8510957) | Airbnb | Montreal, Quebec, Canada / Toronto, Ontario, Canada | 2026-12-23 (asks 3+ years)
-- [Employment Specialist](https://jobs.dayforcehcm.com/en-US/pqchc/CANDIDATEPORTAL/jobs/4761) | Pinecrest Queensway Community Health Centre | Ottawa, ON, CA | 2026-12-23 (asks 3+ years)
-- [Customer & Consumer Quality Specialist](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6869) | Give and Go Foods | Toronto, ON, CA | 2026-12-23 (asks 3+ years)
-- [Finance & Corporate Services - Financial Analyst – Accounting](https://jobs.dayforcehcm.com/en-CA/canadore/CANDIDATEPORTAL/jobs/2701) | Canadore College | North Bay, ON, CA | 2026-12-23 (asks 5+ years)
 
-## not_a_tech_job: 149
+## not_a_tech_job: 143
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
-- [Android Engineer](https://ca.expertini.com/job/android-engineer-canada-guestlist-4483-2322735/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Guestlist | British Columbia | 2026-12-26 (generic title, 1 of your tools in the description (needs 2))
 - [CA - Specialist](https://jobs.apple.com/en-us/details/114438004/ca-specialist) | Apple | Canada | 2026-12-26 (generic title, 0 of your tools in the description (needs 2))
 - [Work From Home - Benefits Education Specialist](https://jobs.lever.co/aogarciaagency/1125764e-7139-4da3-9178-7032009aaead) | AO Garcia Agency | Coquitlam, British Columbia | 2026-12-26 (generic title, 0 of your tools in the description (needs 2))
 - [Work From Home - Client Needs Analyst](https://jobs.lever.co/aogarciaagency/10d8976c-cc2a-4f16-8849-642aee01351f) | AO Garcia Agency | Guelph, Ontario | 2026-12-26 (generic title, 0 of your tools in the description (needs 2))
@@ -91,8 +90,9 @@ _the description does not show a tech job: the less the title says, the more of 
 - [Shift Engineer, Full-Time (Parental Leave Contract \| December 2026 - February 2027)](https://jobs.smartrecruiters.com/AccorHotel/744000168776108) | AccorHotel | Vancouver, BC, ca | 2026-12-23 (generic title, 0 of your tools in the description (needs 2))
 - [Ihsan Assurance Specialist](https://ats.rippling.com/yaqeencareers/jobs/5aa7fe4c-5fe3-43a7-93df-2a792305699a) | Yaqeen Institute | Canada | 2026-12-23 (generic title, 0 of your tools in the description (needs 2))
 - [Project & Business Process Analyst](https://jobs.smartrecruiters.com/universityhealthnetwork/744000168738012) | University Health Network | Toronto, ON, ca | 2026-12-23 (generic title, 0 of your tools in the description (needs 2))
+- [Work From Home - Part-Time Client Onboarding Specialist](https://jobs.lever.co/aogarciaagency/889e99b8-742a-45e5-a103-5dcffe0db0e5) | AO Garcia Agency | Hamilton, Ontario | 2026-12-23 (generic title, 0 of your tools in the description (needs 1))
 
-## location_unresolved_url_not_canadian: 107
+## location_unresolved_url_not_canadian: 96
 
 _"N Locations", the description could not be read and the place in the link is not Canadian_
 
@@ -189,12 +189,11 @@ _the JD requires French_
 - [Specialist, Project Cost Estimation](https://jobs.dayforcehcm.com/en-US/yyc/CANDIDATEPORTAL/jobs/9988) | Calgary Airports | Calgary, AB, CA | 2026-12-21
 - [Health, Safety and Environment Specialist (Contract)](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234792) | BGIS | Toronto, ON, Canada | 2026-12-21
 
-## security_clearance: 13
+## security_clearance: 12
 
 _the JD requires a security clearance_
 
-- [Data Engineer- Silver Conversions and Scheduling](https://www.jobs.ca/plato/jobs/data-engineer-silver-conversions-and-scheduling-bc-6ad7642a153f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | PLATO | British Columbia | 2026-12-26
-- [Streaming Data Engineer](https://www.jobs.ca/plato/jobs/streaming-data-engineer-remote-canada-b8a5e11bccb3?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | PLATO | British Columbia | 2026-12-26
+- [Computer Vision Engineer – Full-Time, Vancouver, BC, Canada](https://ca.linkedin.com/jobs/view/computer-vision-engineer-%E2%80%93-full-time-vancouver-bc-canada-at-aim-defence-4420694895?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | AIM Defence | Vancouver, BC | 2026-12-27
 - [Tech & Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) | Deloitte | Toronto, ON, Canada | 2026-12-25
 - [Defence & Security Infrastructure - Join Our Talent Community](https://job-boards.greenhouse.io/tiree/jobs/5519333008) | Tiree | Ottawa, Ontario | 2026-12-23
 - [Officer, Construction Security (Term)](https://recruiting.ultipro.ca/GRE5001GRAT/JobBoard/f3ff6021-0c43-4d9f-a20d-4f8139a89507/OpportunityDetail?opportunityId=c4a6b7f7-6100-43db-a24c-914fcb1b5334) | Greater Toronto Airports Authority | Toronto, ON, Canada | 2026-12-23
@@ -214,12 +213,11 @@ _the employer's own location list has no Canadian place_
 - [Payroll & People Operations Specialist](https://cardioscan.bamboohr.com/careers/214) | cardioscan | Camberwell, Victoria | 2026-12-23
 - [Language Specialist (Transcription) - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4557059009) | Innodata Inc. | Remote - Canada | 2026-12-22
 
-## generic_title_no_description: 2
+## generic_title_no_description: 1
 
 _a generic title in a plainly non-tech field, and no description to show otherwise_
 
 - [Events Specialist](https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Events-Specialist_JR27085) | ubc | UBC Vancouver Campus - Vancouver, BC, Canada | 2026-12-23 (generic title in a non-tech field, and no description to show otherwise)
-- [Member Services Specialist](https://bcaa.wd3.myworkdayjobs.com/bcaacareers/job/Burnaby-BC/Member-Services-Specialist_REQ-6558) | bcaa | Burnaby, BC | 2026-12-20 (generic title in a non-tech field, and no description to show otherwise)
 
 ## location_quebec_only: 1
 

@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (1)
+## Added this run (0)
 
-- `greenhouse/beyondtrust` beyondtrust: 11 Canadian postings, 2 pass the title filters
+- none
 
 ## Resting (4)
 
@@ -35,7 +35,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/instalilyai` InstaLILY: dead after 3 probes
 - `greenhouse/launch2` launch2: dead after 3 probes
 - `greenhouse/method` Method: empty after 2 probes
-- `greenhouse/practicebetter` practicebetter: empty after 1 probes
+- `greenhouse/practicebetter` practicebetter: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
 - `lever/kickmaker` kickmaker: dead after 3 probes
