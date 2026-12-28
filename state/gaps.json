@@ -3530,6 +3530,12 @@
    "gaps": [],
    "title": "Hearing Aid Specialist or Audiologist"
   },
+  "0d3763c26fe0c44d6cb4fd65ea76ce745ea9017b": {
+   "company": "Deloitte",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "Cloud Engineer, Azure, Deloitte Global Technology"
+  },
   "0d3aacaf56072efc6b9c390f4d6a64e62aad9651": {
    "company": "IMP Solutions",
    "date": "2026-11-09",
@@ -3866,6 +3872,12 @@
    "date": "2026-10-30",
    "gaps": [],
    "title": "Arts and Culture Programmer - 075-2026"
+  },
+  "0ea8c8d76ec885a3137fd43ca534d434274a27f2": {
+   "company": "Deloitte",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "AI Research Engineer"
   },
   "0ea9319f271c526355ad69eddab543c026a122cb": {
    "company": "Source Code",
@@ -28423,6 +28435,14 @@
    "gaps": [],
    "title": "Genetics Lab Annotation Specialist"
   },
+  "6b61e593a9e0c886b5be4ee3287ec037963152d0": {
+   "company": "Teck Resources Limited",
+   "date": "2026-12-28",
+   "gaps": [
+    "SAP"
+   ],
+   "title": "Global People Systems Analyst"
+  },
   "6b66395b30b084a051bbd8dc3204c949d9668cf4": {
    "company": "Bis",
    "date": "2026-10-24",
@@ -37822,6 +37842,18 @@
    "gaps": [],
    "title": "Analyst, Business Systems Enablement"
   },
+  "8e56490405cba42cf9c8f243320f4af404977373": {
+   "company": "Trimble",
+   "date": "2026-12-28",
+   "gaps": [
+    "Datadog",
+    "Helm",
+    "Jenkins",
+    "New Relic",
+    "Splunk"
+   ],
+   "title": "Site Reliability Engineer"
+  },
   "8e58e45c1e409bf53e6c40c0e1526acd1f1f66ad": {
    "company": "Capco",
    "date": "2026-10-07",
@@ -38080,6 +38112,12 @@
    "date": "2026-10-12",
    "gaps": [],
    "title": "Product Analyst Intern (Part Time)"
+  },
+  "8f4c1ec7a2a36b3170276b207eb510483c0868f9": {
+   "company": "Ubc Ubcstaffjobs",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "Research IT Systems Analyst"
   },
   "8f4cc35421c9fc96eec856512ba9873e8f311dda": {
    "company": "Trimble",
@@ -44258,6 +44296,16 @@
    "gaps": [],
    "title": "Intern - Substation Engineering"
   },
+  "a70cd82f16f1cc69fad786c2e1757ef5db00f05d": {
+   "company": "Accenture",
+   "date": "2026-12-28",
+   "gaps": [
+    "SAP",
+    "Salesforce",
+    "microservices"
+   ],
+   "title": "Forward Deployed AI Engineer"
+  },
   "a723fffc76da267da78543d1134c9b190cb4f07d": {
    "company": "Powerex Corp.",
    "date": "2026-12-17",
@@ -47542,6 +47590,12 @@
    ],
    "title": "Underwriting Analyst"
   },
+  "b472b2ea6f12f53872d35b603475fe6763539725": {
+   "company": "Lakeridge Health Corporation",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "Cloud Engineer Aws Screen Recording"
+  },
   "b47762efd3ead4e9c753b57dfe6e236344201c54": {
    "company": "Astra North Infoteck Inc.",
    "date": "2026-11-09",
@@ -47913,6 +47967,12 @@
    "gaps": [],
    "title": "Business Intelligence Analyst Co-op"
   },
+  "b5dc7e235a519fd57958bbddf5dd229aebb0863f": {
+   "company": "Delta Intelligent Building Technologies (Canada) Inc.",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "Applied AI Engineer: Internal Tools & Governance"
+  },
   "b5dd7cfffda630db911706b21c3d3faf6724640b": {
    "company": "Cohere",
    "date": "2026-12-16",
@@ -48006,6 +48066,14 @@
    "date": "2026-11-28",
    "gaps": [],
    "title": "Information Technology (IT) Analyst"
+  },
+  "b625bca07de4eb537e5784303dd32b43a0b7ac37": {
+   "company": "WSP in Canada",
+   "date": "2026-12-28",
+   "gaps": [
+    "FastAPI"
+   ],
+   "title": "AI Developer (LLM & Agentic Systems)"
   },
   "b627171e037d4ab3fd429f43e538a52749a02075": {
    "company": "Tenstorrent Inc.",
@@ -63960,6 +64028,12 @@
    "date": "2026-11-06",
    "gaps": [],
    "title": "Business Analyst – Gas Market Analysis"
+  },
+  "f131a723251d2aea70245d05a8d1398e610a4ba8": {
+   "company": "Upriver",
+   "date": "2026-12-28",
+   "gaps": [],
+   "title": "Founding AI Engineer"
   },
   "f14170224dbe13200c5c1a96874ee6164aed2b49": {
    "company": "ABB",
