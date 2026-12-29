@@ -22723,6 +22723,12 @@
    "gaps": [],
    "title": "EverPro - SEO Strategist for PLG Growth & AI Visibility (Remote, Canada)"
   },
+  "549d1fb994758c0931c83e1e4ed91ea6f9204485": {
+   "company": "The Martin-Brower Co.",
+   "date": "2026-12-29",
+   "gaps": [],
+   "title": "It Support Analyst - Contract"
+  },
   "54aad53d7ea51859a0d7fd1639f64ac9b1084834": {
    "company": "A49",
    "date": "2026-11-15",
@@ -29303,6 +29309,14 @@
    "date": "2026-10-30",
    "gaps": [],
    "title": "Field Engineer - Intern"
+  },
+  "6e8a6663366e007b4dac13b5fe39274d4d15be61": {
+   "company": "CO3000 CDW Canada Corporation",
+   "date": "2026-12-29",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "Bilingual Service Desk Support Analyst"
   },
   "6e8c347c66df535c648aa7ed9ab02175e22e401e": {
    "company": "API",
@@ -42031,6 +42045,14 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "9e0247d65da336e392c2d47c0a0496a94648a692": {
+   "company": "EIZIE",
+   "date": "2026-12-29",
+   "gaps": [
+    "Oracle"
+   ],
+   "title": "Database Administrator"
+  },
   "9e04aa374f56b7d0bf90221b59d34f790a0bd253": {
    "company": "RBC",
    "date": "2026-11-03",
@@ -45230,6 +45252,15 @@
    "date": "2026-11-14",
    "gaps": [],
    "title": "Associate Cyber Generalist"
+  },
+  "aaa3ae596a1565af1ed49bc7fc81d0edd637915d": {
+   "company": "Rogers",
+   "date": "2026-12-29",
+   "gaps": [
+    "Ansible",
+    "OpenShift"
+   ],
+   "title": "Infrastructure Specialist"
   },
   "aaa42882a3bbe9100fa9bc52401e22799c5675e0": {
    "company": "entOS",
@@ -52221,6 +52252,18 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "c4f9ad4f3c7f855d5aafa4b784f8b35b6865b2c6": {
+   "company": "Humber College",
+   "date": "2026-12-29",
+   "gaps": [
+    "Cisco",
+    "CompTIA Network+",
+    "CompTIA Security+",
+    "Oracle",
+    "firewalls"
+   ],
+   "title": "Enterprise Network Infrastructure Engineer"
+  },
   "c4fd5ba928d9571bec1a0adb260d14ee52a262f8": {
    "company": "Workada",
    "date": "2026-11-29",
@@ -54954,6 +54997,14 @@
    "gaps": [],
    "title": "WEB ORDER ASSOCIATE"
   },
+  "cf4bfb956bea1444226c4730dbc7162567865db1": {
+   "company": "CDW",
+   "date": "2026-12-29",
+   "gaps": [
+    "ITIL"
+   ],
+   "title": "Bilingual Service Desk Support Analyst"
+  },
   "cf4ed73aebc37637cacc38469912e5f68c669931": {
    "company": "Amplifon",
    "date": "2026-12-13",
@@ -57352,6 +57403,12 @@
    "gaps": [],
    "title": "Funding & Business Supports Specialist"
   },
+  "d8093eb73f35e39db2fecd289746f7f87807088d": {
+   "company": "ICBC",
+   "date": "2026-12-29",
+   "gaps": [],
+   "title": "IT Service Desk Representative"
+  },
   "d80e3d52a99992b0382af1f872eca4bfd1a60d3f": {
    "company": "TD Bank",
    "date": "2026-11-07",
@@ -59516,6 +59573,16 @@
    "gaps": [],
    "title": "Work From Home - Benefits Presentation Specialist"
   },
+  "df77d4aeef8fd99e7dee96a36566e59656a19103": {
+   "company": "Klue",
+   "date": "2026-12-29",
+   "gaps": [
+    "CircleCI",
+    "GCP",
+    "GitLab"
+   ],
+   "title": "Software Engineer, DevOps & Security"
+  },
   "df8ea19849d5852df56cbb1ac2ee367b30756a04": {
    "company": "Positive Development",
    "date": "2026-10-07",
@@ -59533,6 +59600,12 @@
    "date": "2026-12-08",
    "gaps": [],
    "title": "Cloud Administrator"
+  },
+  "dfa829fdb1f614e16e4f56936f2a2c365fcf7a4a": {
+   "company": "Tenstorrent",
+   "date": "2026-12-29",
+   "gaps": [],
+   "title": "Trade Compliance Specialist"
   },
   "dfab117361991ceaa05df8fe1c649ad9dc3b7c31": {
    "company": "GSK",
@@ -63018,6 +63091,12 @@
    "gaps": [],
    "title": "Architectural & Technical Representative"
   },
+  "ec6df232fcb11a08b3b5d1fc30610f9b141e0a29": {
+   "company": "MiTek",
+   "date": "2026-12-29",
+   "gaps": [],
+   "title": "Shipping & Receiving Specialist I"
+  },
   "ec79921a07c0fa085fd332ca732ac3b7800af940": {
    "company": "FortisBC",
    "date": "2026-11-25",
@@ -63979,6 +64058,12 @@
    "date": "2026-10-14",
    "gaps": [],
    "title": "Loss Prevention Store Security Agent"
+  },
+  "f0751e393a8b7a5e519a55b9478af887ff73e983": {
+   "company": "Scotiabank",
+   "date": "2026-12-29",
+   "gaps": [],
+   "title": "Analyst, Corporate Banking - Toronto, ON"
   },
   "f07be83ba6bb772749bd025a3bdda5ceea791ee3": {
    "company": "Alterna Savings and Credit Union Limited",

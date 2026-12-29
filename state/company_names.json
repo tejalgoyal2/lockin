@@ -315,6 +315,10 @@
   "name": "PACT",
   "checked": "2026-12-03"
  },
+ "BambooHR:palainteractive": {
+  "name": "Pala Interactive",
+  "checked": "2026-12-29"
+ },
  "BambooHR:paybyphone": {
   "name": "PayByPhone",
   "checked": "2026-12-04"
@@ -385,7 +389,7 @@
  },
  "BambooHR:tractionrec": {
   "name": "Traction Rec",
-  "checked": "2026-11-10"
+  "checked": "2026-12-29"
  },
  "BambooHR:trp": {
   "name": "Trillium Rail Partners",
@@ -557,7 +561,7 @@
  },
  "Workday:bestbuycanada.wd3.myworkdayjobs.com/bestbuyca_career": {
   "name": "",
-  "checked": "2026-11-17"
+  "checked": "2026-12-29"
  },
  "Workday:bird.wd3.myworkdayjobs.com/birdconstructioncareers": {
   "name": "",

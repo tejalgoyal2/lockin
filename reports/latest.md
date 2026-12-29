@@ -1,15 +1,16 @@
 # Canadian entry-level tech jobs: candidates
 
-- Generated: 2026-12-28 22:00 UTC
+- Generated: 2026-12-29 14:00 UTC
 - Window: first seen in the last 7 day(s)
 - Feashliaa dataset last updated: 2026-12-28T19:56:30.188758Z
-- New candidates after dedupe: **815**
-- Kept by the JD rules: **384** (best Score first)
+- New candidates after dedupe: **739**
+- Kept by the JD rules: **368** (best Score first)
 
 Score = role + skills + level (scanner/rating.py). Fit is the share of the tech the posting names that is in skills.yaml; Skills counts your tools it names.
 
 | Score | Exp | Province | Posted | Company | Role | Title tier | Fit | Skills | Notes | Gaps | Source | URL |
 |---:|---:|---|---|---|---|---|---:|---:|---|---|---|---|
+| 4 | 2 | BC | 2026-12-28 | klue | Software Engineer, DevOps & Security | core | 71% | 8 |  | CircleCI, GCP, GitLab | Ashby | https://jobs.ashbyhq.com/klue/43dec234-9227-4082-8a2e-4c3fa83d1fd0 |
 | 3 | 1 | Alberta | 2026-12-28 | Trans Mountain | IT Optimization and Innovation Intern | support | 60% | 3 | internship, new grad | Vue | Simplify | https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors |
 | 3 | 1 | BC | 2026-12-28 | Xylem | AI and Automation Solutions Analyst - Entry Level | core |  | 0 | new grad, junior, no description, entry-level title |  | Simplify | https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250 |
 | 3 | 1 | Ontario | 2026-12-28 | Bank of Montreal | Junior Software Developer Co-op Intern | core |  | 0 | internship, new grad, junior, no description, entry-level title |  | Simplify | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2 |
@@ -22,23 +23,18 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 3 | 1 | Ontario | 2026-12-26 | Lincoln Electric | Software Engineer Intern | core | 78% | 6 | internship, new grad | GitLab | Simplify | https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors |
 | 3 | 1 | Ontario | 2026-12-25 | Deloitte | Tech & Transformation Co-op/Intern - Engineering | generic | 78% | 8 | internship, new grad | CISSP / GIAC | Simplify | https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors |
 | 3 | 1 | Ontario | 2026-12-25 | Deloitte | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | core | 95% | 17 | internship, new grad |  | Simplify | https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors |
-| 3 | 1 | Ontario | 2026-12-24 | careers.celestica.com | Student Intern, Engineering AI Development | core | 75% | 8 | internship | GCP | SuccessFactors | https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233/ |
 | 3 | 1 | Ontario | 2026-12-24 | careers.celestica.com | Student Intern, Engineering Data Analytics | core | 79% | 5 | internship |  | SuccessFactors | https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Data-Analytics-ON/1460684533/ |
-| 3 | 1 | Ontario | 2026-12-23 | Manulife Financial | Associate Data Scientist | core |  | 0 | new grad, junior, no description, entry-level title |  | Simplify | https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149 |
+| 3 | 1 | Ontario | 2026-12-24 | careers.celestica.com | Student Intern, Engineering AI Development | core | 75% | 8 | internship | GCP | SuccessFactors | https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233/ |
 | 3 | 1 | BC, Alberta, Ontario | 2026-12-23 | BDO Canada | Business Analyst New Grad - Data & Analytics | core |  | 0 | new grad, no description, entry-level title |  | Simplify | https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560 |
 | 3 | 1 | BC | 2026-12-23 | Fortinet | Infrastructure Operations Specialist | generic | 64% | 3 | new grad | firewalls | Jobhive | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25498 |
+| 3 | 1 | Ontario | 2026-12-22 | GVF Group | Junior AgInt Specialist Intern | generic | 91% | 10 | internship, new grad, junior, entry-level title |  | Simplify | https://gvf.bamboohr.com/careers/251/ |
 | 3 | 1 | Ontario | 2026-12-22 | Export Development Canada \| Exportation et développement Canada | EDC Student / New Grad Positions - Technology and Analytics (Ongoing Winter 2027 | core |  | 0 | internship, new grad, no description, entry-level title |  | Workable | https://apply.workable.com/j/6F6AD50267 |
 | 3 | 1 | Ontario | 2026-12-22 | Prolucid Technologies | Junior Software Engineer/Developer | core |  | 0 | junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/DBA98070BB |
 | 3 | 1 | Ontario | 2026-12-22 | Diamond Property Services | Weekend Overnight Security Frontdesk Associate | core |  | 0 | junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/11A1CE5530 |
 | 3 | 1 | Ontario | 2026-12-22 | Diamond Property Services | Overnight Front Desk Security Associate | core |  | 0 | junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/711337712B |
 | 3 | 1 | Ontario | 2026-12-22 | CMG Marketing | Junior Data Support Analyst-1-Year Contract | core |  | 0 | junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/C4AE644868 |
-| 3 | 1 | Ontario | 2026-12-22 | Royal Bank of Canada | 2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months) | core | 56% | 1 | internship, thin description |  | Jobhive | https://jobs.rbc.com/ca/en/job/R-0000195673 |
-| 3 | 1 | Ontario | 2026-12-22 | GVF Group | Junior AgInt Specialist Intern | generic | 91% | 10 | internship, new grad, junior, entry-level title |  | Simplify+Jobhive | https://gvf.bamboohr.com/careers/251/ |
-| 3 | 1 | Ontario | 2026-12-22 | TD SYNNEX | AI Pioneer Internship Program - Summer 2027 \| Programme de stage Pionniers de l’IA - Été 2027 | core | 82% | 8 | internship, new grad | Vue | Jobhive | https://careers.tdsynnex.com/us/en/job/R59437 |
-| 3 | 2 | BC | 2026-12-28 | Inland Truck & Equipment | Equipment Technical Support Representative | support | 60% | 1 | thin description |  | Google Jobs | https://bebee.com/ca/jobs/equipment-technical-support-representative-inland-truck-equipment-langley-district--techmap_ca_0d0f360aec52?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
-| 3 | 2 | BC | 2026-12-28 | Sharp Brains | Information Technology Network Engineer | support | 25% | 0 | thin description | firewalls | Google Jobs | https://bebee.com/ca/jobs/information-technology-network-engineer-sharp-brains-british-columbia--t7xk-929881586?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
-| 3 | 2 | BC, Remote | 2026-12-28 | Telna | Remote 1st Line Systems Administrator | support | 67% | 2 |  | CompTIA A+, CompTIA Network+ | Google Jobs | https://ca.talent.com/view?id=647364373204970273&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
-| 3 | 2 | BC | 2026-12-28 | KPMG Canada | Bilingual One Port User Support Analyst | support | 71% | 3 |  |  | Google Jobs | https://bebee.com/ca/jobs/bilingual-one-port-user-support-analyst-kpmg-canada-prince-george-british-columbia--t7xk-942353445?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
+| 3 | 2 | BC | 2026-12-29 | Sharp Brains | Information Technology Network Engineer | support | 25% | 0 | thin description | firewalls | Google Jobs | https://bebee.com/ca/jobs/information-technology-network-engineer-sharp-brains-british-columbia--t7xk-929881586?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
+| 3 | 2 | Ontario | 2026-12-29 | jobs.rogers.com | Infrastructure Specialist | generic | 71% | 5 |  | Ansible, OpenShift | SuccessFactors | https://jobs.rogers.com/job/Brampton-Infrastructure-Specialist-ON/1454515200/ |
 | 3 | 2 | BC, Ontario | 2026-12-27 | Aviso Wealth | Business Analytics Specialist, 12 month contract | core | 80% | 3 |  |  | Jobhive | https://apply.workable.com/j/17EFCA804A |
 | 3 | 2 | Remote | 2026-12-26 | censys | Offensive Security Engineer | core | 76% | 3 |  |  | Greenhouse | https://job-boards.greenhouse.io/censys/jobs/8986126002 |
 | 3 | 2 | Alberta | 2026-12-26 | ARC Business Solutions | IT Financial Analyst | support | 50% | 1 | thin description |  | Jobhive | https://arcbusinesssolutions.applytojob.com/apply/jobs/details/NuImS77G7Y |
@@ -47,13 +43,14 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 3 | 2 | BC, Alberta, Ontario | 2026-12-25 | Mindrift | Health Lab Test Results - Freelance Document Data Contributor | core |  | 0 | thin description |  | Workable+Jobhive | https://apply.workable.com/j/8D0DFA0253 |
 | 3 | 2 | BC | 2026-12-25 | Coeur Mining | IT Analyst | support | 43% | 2 |  | ITIL, Oracle, firewalls | Jobhive | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=81c0aabf-6f03-44c5-9c88-1eda433fbbd5&ccId=19000101_000001&lang=en_US&jobId=9201544218738_51&source=CC2 |
 | 3 | 2 | Ontario | 2026-12-25 | jobs.scotiabank.com | Consultant, Digitization & Automation | core | 50% | 0 | thin description |  | SuccessFactors | https://jobs.scotiabank.com/job/Toronto-Consultant%2C-Digitization-&amp;-Automation-ON-M5H-1H1/608442717/ |
-| 3 | 2 | BC | 2026-12-24 | willis-towers-watson | AI Security Specialist | core |  | 0 | thin description |  | Built In | https://builtinvancouver.org/job/ai-security-specialist/13795925 |
 | 3 | 2 | Remote, Ontario | 2026-12-24 | Jerry.ai | Legal Analyst, Operations & Automation (Remote) | core | 0% | 0 | thin description | firewalls | Jobhive | https://jobs.ashbyhq.com/Jerry.ai/bf4f0f46-dea7-4f2f-ad5a-040ee0b683b4 |
 | 3 | 2 | Ontario | 2026-12-24 | Osler | Data and Knowledge Solutions Analyst | core | 50% | 2 | thin description |  | Jobhive | https://recruiting.ultipro.ca/CAR5001CARS/JobBoard/048eb299-c116-4fad-8152-4015b53361bb/OpportunityDetail?opportunityId=dd01261e-514e-47bc-a324-0b5b89bd552e |
+| 3 | 2 | BC | 2026-12-24 | The Martin-Brower Co. | It Support Analyst - Contract | support | 78% | 3 |  |  | Google Jobs | https://ca.expertini.com/job/it-support-analyst-contract-fraser-heights-the-martin-brower-co-5443-4514433/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
 | 3 | 2 | BC | 2026-12-24 | WTW | AI Security Specialist | core |  | 0 | thin description |  | Jobhive | https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607860 |
 | 3 | 2 | BC | 2026-12-24 | Infoblox | Talent Product Specialist, AI Enablement | core | 50% | 1 | thin description |  | Jobhive | https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8499 |
 | 3 | 2 | Alberta | 2026-12-23 | Turner & Townsend | Data Centre Construction - Project Management | core | 50% | 1 | thin description |  | Jobhive | https://jobs.smartrecruiters.com/turnertownsend/744000168803079 |
 | 3 | 2 | Ontario | 2026-12-23 | Turner & Townsend | Data Centre Construction - Project Management | core | 50% | 1 | thin description |  | Jobhive | https://jobs.smartrecruiters.com/turnertownsend/744000168801500 |
+| 3 | 2 | Ontario | 2026-12-23 | palainteractive | Business Intelligence Specialist | generic | 60% | 5 |  | Looker, Tableau | BambooHR | https://palainteractive.bamboohr.com/careers/122 |
 | 3 | 2 | BC | 2026-12-23 | evr | Geologist-in-Training or Engineer-in-Training | generic | 81% | 4 |  |  | Lever | https://jobs.lever.co/evr/5f8c6cba-b921-4640-9ec3-c377f90ec60e |
 | 3 | 2 | Ontario | 2026-12-23 | Ericsson | Radio Integration and Verification Tester | adjacent | 75% | 3 |  |  | Jobhive | https://ericsson.eightfold.ai/careers/job/563121777562916 |
 | 3 | 2 | Ontario | 2026-12-23 | jobs.scotiabank.com | Site Reliability Engineer (Capital Markets Technology) | adjacent | 87% | 12 |  | Airflow | SuccessFactors | https://jobs.scotiabank.com/job/Toronto-Site-Reliability-Engineer-%28Capital-Markets-Technology%29-ON-M5H4A6/609251617/ |
@@ -64,15 +61,6 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 3 | 2 | Remote | 2026-12-22 | valtech | AI Strategist | core | 20% | 0 | thin description |  | Greenhouse+Jobhive | https://job-boards.eu.greenhouse.io/valtech/jobs/5087282101 |
 | 3 | 2 | Alberta | 2026-12-22 | Turner & Townsend | Data Centre Construction - Project Management | core | 50% | 1 | thin description |  | Jobhive | https://jobs.smartrecruiters.com/turnertownsend/744000168561029 |
 | 3 | 2 | Ontario | 2026-12-22 | Paralucent | OpenText Developer (PL6673) | core |  | 0 | thin description |  | Jobhive | https://careers.paralucent.com/o/opentext-developer-pl6673 |
-| 3 | 2 | Alberta | 2026-12-22 | CSS | Program Coordinator - Job Developer (Ready to Serve) | core | 33% | 1 | thin description |  | Jobhive | https://jobs.dayforcehcm.com/en-US/cssalberta/CANDIDATEPORTAL/jobs/11946 |
-| 3 | 2 | BC | 2026-12-22 | Westland Insurance Ltd. | Data Processor, Rollovers | core | 50% | 1 | thin description |  | Jobhive | https://jobs.dayforcehcm.com/en-US/westlandcorp/CANDIDATEPORTAL/jobs/39742 |
-| 3 | 2 | Ontario | 2026-12-22 | Canada Cartage | IT Application Analyst (WMS) | support | 71% | 3 |  |  | Jobhive | https://jobs.dayforcehcm.com/en-CA/ccgroup/CANDIDATEPORTAL/jobs/836 |
-| 3 | 2 | Ontario | 2026-12-22 | Tigercat \| MacDonald Steel | Electronic Systems Software Developer | core | 56% | 2 |  |  | Jobhive | https://jobs.dayforcehcm.com/en-US/tcii/TIND/jobs/11553 |
-| 3 | 2 | Ontario | 2026-12-22 | palainteractive | Business Intelligence Specialist | generic | 60% | 5 |  | Looker, Tableau | BambooHR+Jobhive | https://palainteractive.bamboohr.com/careers/122 |
-| 3 | 2 | Ontario | 2026-12-22 | jobs.scotiabank.com | Technical Analyst - Tandem (HPE NonStop) Infrastructure | adjacent | 71% | 4 |  | Oracle | SuccessFactors | https://jobs.scotiabank.com/job/Toronto-Technical-Analyst-Tandem-%28HPE-NonStop%29-Infrastructure-ON-M1L-4S2/608261017/ |
-| 3 | 2 | BC | 2026-12-22 | AFL | Production Data Admin (1 Year contract) | core | 50% | 1 | thin description |  | Jobhive | https://careers.aflglobal.com/us/en/job/PRODU009745 |
-| 3 | 2 | Ontario | 2026-12-22 | Wesco | Analyst - Data Governance | core | 56% | 2 |  | Oracle | Jobhive | https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36908 |
-| 3 | 2 | BC | 2026-12-21 | xero | Engineer - Payments | generic | 81% | 7 |  | microservices | Built In | https://builtinvancouver.org/job/engineer-payments/12051723 |
 | 2 | 1 | Ontario | 2026-12-28 | rbc | 2027 CFO, Summer Data Analyst Treasury Data, AI Analytics, and Automation (8 Months) | core |  | 0 | internship, no description |  | Workday | https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931 |
 | 2 | 1 | Ontario | 2026-12-28 | Bank of Montreal | Data Analyst Co-op Intern | core |  | 0 | internship, new grad, no description |  | Simplify | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2 |
 | 2 | 1 | Ontario | 2026-12-28 | Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | core |  | 0 | internship, new grad, no description |  | Simplify | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2 |
@@ -97,6 +85,7 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 2 | 1 | Ontario | 2026-12-23 | kepler | Flight Software Engineering Intern (May 2027) (4 months) | core |  | 0 | internship, no description |  | Lever | https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803 |
 | 2 | 1 | BC | 2026-12-23 | Lacework | DevOps Developer | core |  | 0 | new grad, no description |  | Simplify | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25495 |
 | 2 | 1 | Ontario | 2026-12-23 | Skygrid Construction Inc | Junior Business Analyst | generic | 78% | 3 | junior, entry-level title |  | Jobhive | https://jobs.dayforcehcm.com/en-US/skygrid/CANDIDATEPORTAL/jobs/209 |
+| 2 | 1 | Ontario | 2026-12-23 | Chubb | Summer Intern - Analytics | core |  | 0 | internship, new grad, no description |  | Simplify | https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746 |
 | 2 | 1 | BC, Alberta, Ontario | 2026-12-23 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | adjacent |  | 0 | internship, new grad, no description |  | Simplify | https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558 |
 | 2 | 1 | Canada | 2026-12-23 | Analog Devices | AI and Agentic Engineering Intern | core |  | 0 | internship, new grad, no description |  | Simplify | https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126 |
 | 2 | 1 | Ontario | 2026-12-22 | Estée Lauder Companies | Junior Specialist, Process Innovation & Technology Transfer (6-month contract) | adjacent | 50% | 1 | junior, thin description, entry-level title |  | Jobhive | https://elcompanies.eightfold.ai/careers/job/1168277321293 |
@@ -104,9 +93,6 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 2 | 1 | Ontario | 2026-12-22 | Norfolk County | Roads Technical Summer Student (SS.27.31) | adjacent |  | 0 | internship, no description |  | Workable | https://apply.workable.com/j/2A2A4EB6B0 |
 | 2 | 1 | Ontario | 2026-12-22 | Norfolk County | Information Technology Summer Student (SS.27.07) | support |  | 0 | internship, no description |  | Workable | https://apply.workable.com/j/0853723CE4 |
 | 2 | 1 | BC | 2026-12-22 | DataVisor | Software Engineer Internship - Winter 2027 | core |  | 0 | internship, no description |  | Workable | https://apply.workable.com/j/2FB6A93BF6 |
-| 2 | 1 | Ontario | 2026-12-22 | TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | core |  | 0 | new grad, no description |  | Simplify | https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668 |
-| 2 | 1 | Ontario | 2026-12-22 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | core |  | 0 | internship, new grad, no description |  | Simplify | https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931 |
-| 2 | 1 | Ontario | 2026-12-22 | Sun Life | Data Analyst Intern | core |  | 0 | internship, new grad, no description |  | Simplify | https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313 |
 | 2 | 2 | Ontario | 2026-12-28 | veralto | Product Security Engineer | core |  | 0 | no description |  | Workday | https://veralto.wd1.myworkdayjobs.com/trojanjobs/job/London-Ontario-Canada/Product-Security-Engineer_R10269982 |
 | 2 | 2 | Ontario | 2026-12-28 | fil | Security Representative | core |  | 0 | no description |  | Workday | https://fil.wd3.myworkdayjobs.com/fidelitycanada/job/Toronto-Office/Security-Representative_J66996 |
 | 2 | 2 | Remote | 2026-12-27 | Long View Systems | Technical Consultant, D365 Finance & Operations | adjacent | 78% | 3 |  |  | Jobicy | https://jobicy.com/jobs/172028-technical-consultant-d365-finance-operations |
@@ -116,7 +102,6 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 2 | 2 | Ontario | 2026-12-24 | cityofhamilton | Job ID #32420: Application Support Coordinator | support | 64% | 1 |  |  | BambooHR | https://cityofhamilton.bamboohr.com/careers/2534 |
 | 2 | 2 | BC | 2026-12-24 | ubc | Data Analyst | core |  | 0 | no description |  | Workday | https://ubc.wd10.myworkdayjobs.com/ubcstaffjobs/job/UBC-Hospital-Site---Vancouver-BC-Canada/Data-Analyst_JR27073 |
 | 2 | 2 | BC | 2026-12-24 | Fortinet | ETAC Specialist | generic | 64% | 3 |  | firewalls | Jobhive | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25501 |
-| 2 | 2 | BC | 2026-12-22 | Sulserv | L3 Technical Support Engineer – Enterprise Networking & AV Solution | support | 46% | 1 |  | Cisco, VLANs | Google Jobs | https://www.jobleads.com/ca/job/l3-technical-support-engineer-enterprise-networking-av-solution--british-columbia--e0f3891284f3b3efb16970ea0e32b18c1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
 | 2 | 2 | Remote, Ontario | 2026-12-22 | Boldr | Technical Support Specialist T3 | support |  | 0 | no description |  | Workable | https://apply.workable.com/j/17A087433C |
 | 2 | 2 | Remote | 2026-12-22 | Mindrift | Health Lab Test Results - Freelance Document Data Contributor | core |  | 0 | no description |  | Workable | https://apply.workable.com/j/5164CC595B |
 | 2 | 2 | Ontario | 2026-12-22 | Mindrift | Health Lab Test Results - Freelance Document Data Contributor | core |  | 0 | no description |  | Workable+Jobhive | https://apply.workable.com/j/76E20DA045 |
@@ -216,9 +201,9 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 2 | 2 | Ontario | 2026-12-22 | Sapsol Technologies Inc | DevOps Engineer | core |  | 0 | no description |  | Workable | https://apply.workable.com/j/95AA449185 |
 | 2 | 2 | Alberta | 2026-12-22 | Ndax Canada Inc. | Full Stack Blockchain Developer | core |  | 0 | no description |  | Workable | https://apply.workable.com/j/81FA675A60 |
 | 2 | 2 | Remote, Ontario | 2026-12-22 | Two95 International Inc. | Java Backend Developer - Remote Work | core |  | 0 | no description |  | Workable | https://apply.workable.com/j/1ACED8B597 |
-| 2 | 2 | Ontario | 2026-12-22 | jobs.scotiabank.com | Technical Analyst Advisory (Mortgage Backed Securities and Securitization) \| 16 Month Contract | adjacent | 82% | 3 |  |  | SuccessFactors | https://jobs.scotiabank.com/job/Toronto-Technical-Analyst-Advisory-%28Mortgage-Backed-Securities-and-Securitization%29-16-Month-Contract-ON-M5H4A6/608299517/ |
 | 2 | 3 | BC | 2026-12-26 | Fortinet | Software Dev QA Specialist (FortiNDR) | core | 74% | 8 | asks 2 years | Perl, firewalls | Jobhive | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25502 |
 | 2 | 3 | Remote | 2026-12-23 | absorblms | Recruitment Operations & Systems Specialist | adjacent | 69% | 3 | asks 2 years |  | Ashby+Jobhive | https://jobs.ashbyhq.com/absorblms/642dbdc8-77e3-4853-9908-7ff11661f6f7 |
+| 2 | 3 | BC, Remote | 2026-12-23 | tractionrec | Mobile Developer (Remote or Hybrid) | core | 57% | 5 | asks 2 years | Kotlin, Salesforce, Dart, React Native | BambooHR | https://tractionrec.bamboohr.com/careers/166 |
 | 2 | 3 | Ontario | 2026-12-23 | University Health Network | Data Engineer (Application Developer) - Digital Health Platform | core | 82% | 9 | asks 2 years | Oracle | Jobhive | https://jobs.smartrecruiters.com/universityhealthnetwork/744000168768169 |
 | 2 | 3 | Ontario | 2026-12-23 | Four Seasons Hotels and Resorts | Analyst, Guest Insights | generic | 86% | 6 | asks 2 years |  | Jobhive | https://careers.fourseasons.com/us/en/job/REQ10402032 |
 | 2 | 3 | Alberta | 2026-12-23 | amii | Machine Learning Scientist | core | 92% | 11 | asks 2 years |  | BambooHR+Jobhive | https://amii.bamboohr.com/careers/265 |
@@ -226,12 +211,11 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 2 | 3 | Remote | 2026-12-22 | Packetlabs | Penetration Tester (Canada) | adjacent | 92% | 11 | asks 2 years |  | Jobhive | https://ats.rippling.com/packetlabs/jobs/3d8f0c3b-c109-498e-9bf7-694fbf5499e0 |
 | 2 | 3 | Ontario | 2026-12-22 | House of Commons (Canada) / Chambre des communes (Canada) | IT Product Delivery Operations Analyst | support | 79% | 9 | asks 2 years | ITIL | Jobhive | https://jobs.smartrecruiters.com/houseofcommonscanadachambredescommunescanada/744000168580419 |
 | 2 | 3 | Canada | 2026-12-22 | top-hat | Associate Security Engineer | core | 67% | 6 | junior, asks 2 years, entry-level title | GCP, Django | Ashby+Jobhive | https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599 |
-| 2 | 3 | BC, Remote | 2026-12-22 | tractionrec | Mobile Developer (Remote or Hybrid) | core | 57% | 5 | asks 2 years | Kotlin, Salesforce, Dart, React Native | BambooHR+Jobhive | https://tractionrec.bamboohr.com/careers/166 |
-| 2 | 3 | BC | 2026-12-22 | Broadstreet Properties LTD | Application Support Specialist | support | 71% | 1 | asks 2 years |  | Jobhive | https://broadstreet.applytojob.com/apply/jobs/details/WdNNsj03gL |
 | 1 | 1 | Ontario | 2026-12-28 | rbc | 2027 CAE, Summer Model Risk Analyst (4 months) | generic |  | 0 | internship, no description |  | Workday | https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Model-Risk-Analyst--4-months-_R-0000195800 |
 | 1 | 1 | Ontario | 2026-12-28 | rbc | 2027 Summer - GRM, AML Analyst Intern (4 Months) | generic |  | 0 | internship, no description |  | Workday | https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--AML-Analyst-Intern--4-Months-_R-0000195845 |
 | 1 | 1 | Ontario | 2026-12-28 | Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | generic |  | 0 | internship, new grad, no description |  | Simplify | https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1 |
 | 1 | 1 | Remote | 2026-12-26 | Brim Financial | Engineer Intern | generic |  | 0 | internship, new grad, no description |  | Simplify | https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply |
+| 1 | 1 | BC | 2026-12-25 | Humber College | Enterprise Network Infrastructure Engineer | generic | 37% | 3 | new grad | Cisco, CompTIA Network+, CompTIA Security+, Oracle, firewalls | Google Jobs | https://www.recruit.net/job/enterprise-network-infrastructure-engineer-jobs/D69438A75EC96E5F?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
 | 1 | 1 | BC | 2026-12-23 | ubc | Student Salaried - Graduate Research Asst | generic |  | 0 | internship, no description |  | Workday | https://ubc.wd10.myworkdayjobs.com/ubcstudentjob/job/UBC-Okanagan-Campus---Kelowna-BC-Canada/Student-Salaried---Graduate-Research-Asst_JR27077 |
 | 1 | 1 | Ontario | 2026-12-23 | Thomson Reuters | Research Engineer Intern | generic |  | 0 | internship, new grad, no description |  | Simplify | https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059 |
 | 1 | 1 | Ontario | 2026-12-22 | Prophix | Associate Solution Engineer | generic |  | 0 | junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/D3A6EE99CE |
@@ -240,6 +224,7 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 1 | 1 | Ontario | 2026-12-22 | Norfolk County | GIS / Engineering Drainage Summer Student (SS.27.27) | generic |  | 0 | internship, no description |  | Workable | https://apply.workable.com/j/23EA2FF50F |
 | 1 | 1 | Ontario | 2026-12-22 | DataVisor | Infrastructure Engineer, Junior / New Grad (Toronto) | generic |  | 0 | new grad, junior, no description, entry-level title |  | Workable | https://apply.workable.com/j/14ABD92A86 |
 | 1 | 1 | Ontario | 2026-12-22 | Almag Aluminum | Engineering Co-op | generic |  | 0 | internship, no description |  | Workable | https://apply.workable.com/j/42CFB5C4EA |
+| 1 | 2 | BC | 2026-12-29 | Total Cloud | Network engineer | generic | 47% | 3 |  | Cisco, firewalls, routing protocols | Google Jobs | https://ca.linkedin.com/jobs/view/network-engineer-at-total-cloud-4440405504?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic |
 | 1 | 2 | Alberta | 2026-12-28 | suncor | Development Engineer Specialist | generic |  | 0 | no description |  | Workday | https://suncor.wd1.myworkdayjobs.com/suncor_external/job/Calgary-AB-CAN/Development-Engineer-Specialist_R0019028 |
 | 1 | 2 | Alberta | 2026-12-28 | suncor | Risk Analyst | generic |  | 0 | no description |  | Workday | https://suncor.wd1.myworkdayjobs.com/suncor_external/job/Calgary-AB-CAN/Risk-Analyst_R0019041 |
 | 1 | 2 | Remote | 2026-12-28 | Prointegrate | English & Literature Education Specialist | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/EAFA9EDA37 |
@@ -276,6 +261,7 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 1 | 2 | Alberta | 2026-12-23 | BGIS | Inventory Analyst - Future Opportunities | generic | 64% | 3 |  | SAP | Jobhive | https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235009 |
 | 1 | 2 | BC | 2026-12-23 | Pearson | Test Administrator | adjacent | 43% | 1 |  | Vue | Jobhive | https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26908 |
 | 1 | 2 | Remote | 2026-12-22 | Packetlabs | Penetration Tester - Hardware (Canada) | adjacent | 50% | 1 | thin description |  | Jobhive | https://ats.rippling.com/packetlabs/jobs/b7300aa8-8ed3-4664-9ca5-7d706bf3516a |
+| 1 | 2 | Ontario | 2026-12-22 | cmhawecb | TFT - Information Management Specialist | generic | 71% | 3 |  |  | BambooHR | https://cmhawecb.bamboohr.com/careers/361 |
 | 1 | 2 | Ontario | 2026-12-22 | eqbank | Business Support Specialist (14 months contract) | generic |  | 0 | no description |  | Lever | https://jobs.lever.co/eqbank/7fcad1f4-bff9-4a7c-9f82-4982c0e7ee8f |
 | 1 | 2 | Ontario | 2026-12-22 | Cam Tran | Industrial Engineer | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/5C0309DF26 |
 | 1 | 2 | Alberta | 2026-12-22 | AltaLink | Maintenance Engineer | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/324748E6CD |
@@ -391,8 +377,6 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | 1 | 2 | Alberta | 2026-12-22 | Ndax Canada Inc. | Trader - Market Making Specialist | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/D78D708AD0 |
 | 1 | 2 | BC | 2026-12-22 | Red Rabbit Robotics | Robotics Engineer - Motion Planning & Controls | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/D2AC8D14B6 |
 | 1 | 2 | Ontario | 2026-12-22 | Uptalent.io | O-Calc or SPIDACalc Engineer | generic |  | 0 | no description |  | Workable | https://apply.workable.com/j/A1727AC311 |
-| 1 | 2 | Ontario | 2026-12-22 | jobs.scotiabank.com | Analyst, Business Risk Management - Toronto, ON | generic | 67% | 2 | thin description |  | SuccessFactors | https://jobs.scotiabank.com/job/Toronto-Analyst%2C-Business-Risk-Management-Toronto%2C-ON-ON-M5H-0B4/609188817/ |
-| 1 | 2 | Ontario | 2026-12-22 | cmhawecb | TFT - Information Management Specialist | generic | 71% | 3 |  |  | BambooHR+Jobhive | https://cmhawecb.bamboohr.com/careers/361 |
 | 1 | 3 | BC | 2026-12-23 | RBGlobal | Financial Analyst | generic | 67% | 2 | asks 2 years, thin description |  | Jobhive | https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12214 |
 
 ## Stage counts
@@ -417,63 +401,63 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 39,463 |
-| active, visible, tech category | 7,395 |
-| first seen within window | 904 |
-| Canadian location | 136 |
-| not Quebec-only | 122 |
-| BC, Alberta, Ontario or remote | 112 |
-| not on blocklist | 112 |
-| not French-only | 112 |
-| title matches tech roles | 93 |
-| not senior / non-software | 93 |
-| not an intern / co-op / student title | 19 |
+| raw records | 39,598 |
+| active, visible, tech category | 7,430 |
+| first seen within window | 896 |
+| Canadian location | 129 |
+| not Quebec-only | 115 |
+| BC, Alberta, Ontario or remote | 106 |
+| not on blocklist | 106 |
+| not French-only | 106 |
+| title matches tech roles | 88 |
+| not senior / non-software | 88 |
+| not an intern / co-op / student title | 16 |
 |   of which not a core title | 2 |
 
 **Watchlist**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 16,433 |
-| first seen within window | 895 |
-| Canadian location | 533 |
-| not Quebec-only | 468 |
-| BC, Alberta, Ontario or remote | 424 |
-| not on blocklist | 424 |
-| not French-only | 424 |
-| title matches tech roles | 154 |
-| not senior / non-software | 59 |
-| not an intern / co-op / student title | 54 |
-|   of which not a core title | 28 |
+| raw records | 16,400 |
+| first seen within window | 779 |
+| Canadian location | 477 |
+| not Quebec-only | 418 |
+| BC, Alberta, Ontario or remote | 378 |
+| not on blocklist | 378 |
+| not French-only | 378 |
+| title matches tech roles | 131 |
+| not senior / non-software | 49 |
+| not an intern / co-op / student title | 44 |
+|   of which not a core title | 27 |
 
 **Built In**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 86 |
-| first seen within window | 22 |
-| Canadian location | 20 |
-| not Quebec-only | 20 |
-| BC, Alberta, Ontario or remote | 20 |
-| not on blocklist | 20 |
-| not French-only | 20 |
-| title matches tech roles | 9 |
-| not senior / non-software | 9 |
-| not an intern / co-op / student title | 9 |
-|   of which not a core title | 2 |
+| raw records | 66 |
+| first seen within window | 17 |
+| Canadian location | 16 |
+| not Quebec-only | 16 |
+| BC, Alberta, Ontario or remote | 16 |
+| not on blocklist | 16 |
+| not French-only | 16 |
+| title matches tech roles | 5 |
+| not senior / non-software | 5 |
+| not an intern / co-op / student title | 5 |
+|   of which not a core title | 1 |
 
 **Jobicy**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 136 |
-| first seen within window | 136 |
-| Canadian location | 129 |
-| not Quebec-only | 129 |
-| BC, Alberta, Ontario or remote | 129 |
-| not on blocklist | 129 |
-| not French-only | 129 |
-| title matches tech roles | 80 |
+| raw records | 127 |
+| first seen within window | 127 |
+| Canadian location | 123 |
+| not Quebec-only | 123 |
+| BC, Alberta, Ontario or remote | 123 |
+| not on blocklist | 123 |
+| not French-only | 123 |
+| title matches tech roles | 76 |
 | not senior / non-software | 18 |
 | not an intern / co-op / student title | 17 |
 |   of which not a core title | 6 |
@@ -482,42 +466,42 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 28 |
+| raw records | 24 |
 | first seen within window | 20 |
 | Canadian location | 20 |
 | not Quebec-only | 20 |
 | BC, Alberta, Ontario or remote | 20 |
-| not on blocklist | 19 |
-| not French-only | 19 |
+| not on blocklist | 20 |
+| not French-only | 20 |
 | title matches tech roles | 19 |
-| not senior / non-software | 13 |
-| not an intern / co-op / student title | 13 |
-|   of which not a core title | 5 |
+| not senior / non-software | 16 |
+| not an intern / co-op / student title | 16 |
+|   of which not a core title | 3 |
 
 **Jobhive**
 
 | Stage | Remaining |
 |---|---:|
-| raw records | 5,248 |
-| first seen within window | 5,248 |
-| Canadian location | 5,178 |
-| not Quebec-only | 4,425 |
-| BC, Alberta, Ontario or remote | 3,631 |
-| not on blocklist | 3,614 |
-| not French-only | 3,607 |
-| title matches tech roles | 696 |
-| not senior / non-software | 330 |
-| not an intern / co-op / student title | 307 |
-|   of which not a core title | 200 |
+| raw records | 3,930 |
+| first seen within window | 3,930 |
+| Canadian location | 3,870 |
+| not Quebec-only | 3,256 |
+| BC, Alberta, Ontario or remote | 2,713 |
+| not on blocklist | 2,699 |
+| not French-only | 2,693 |
+| title matches tech roles | 503 |
+| not senior / non-software | 234 |
+| not an intern / co-op / student title | 224 |
+|   of which not a core title | 149 |
 
 **Combined**
 
 | Stage | Remaining |
 |---|---:|
-| before dedupe | 875 |
-|   merged by canonical URL | 78 |
-|   merged by fuzzy company+title | 22 |
-| after dedupe | 775 |
+| before dedupe | 778 |
+|   merged by canonical URL | 60 |
+|   merged by fuzzy company+title | 19 |
+| after dedupe | 699 |
 
 ## JD rules
 
@@ -525,12 +509,12 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Reason | Jobs |
 |---|---:|
-| experience_too_high | 135 |
 | location_unresolved_url_not_canadian | 129 |
-| not_a_tech_job | 119 |
-| requires_enrollment | 25 |
-| requires_french | 13 |
-| security_clearance | 6 |
+| experience_too_high | 106 |
+| not_a_tech_job | 95 |
+| requires_enrollment | 20 |
+| requires_french | 10 |
+| security_clearance | 7 |
 | location_ats_not_canada | 2 |
 | generic_title_no_description | 1 |
 | location_quebec_only | 1 |
@@ -539,18 +523,18 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 
 | Source:status | Jobs |
 |---|---:|
-| Ashby:ok | 12 |
+| Ashby:ok | 11 |
 | BambooHR:ok | 25 |
-| Built In:ok | 3 |
-| Google Jobs:ok | 10 |
+| Built In:ok | 1 |
+| Google Jobs:ok | 13 |
 | Greenhouse:ok | 22 |
-| Jobhive:ok | 243 |
+| Jobhive:ok | 173 |
 | Jobicy:ok | 9 |
 | Lever:not_found | 2 |
 | Lever:ok | 9 |
-| Simplify:ok | 21 |
-| Simplify:unsupported | 35 |
-| SuccessFactors:ok | 29 |
+| Simplify:ok | 20 |
+| Simplify:unsupported | 32 |
+| SuccessFactors:ok | 27 |
 | Workable:ok | 4 |
 | Workable:unsupported | 228 |
 | Workday:unsupported | 163 |
@@ -590,8 +574,8 @@ Score = role + skills + level (scanner/rating.py). Fit is the share of the tech 
 | Score | Jobs |
 |---|---:|
 | Score 5 | 0 |
-| Score 4 | 0 |
-| Score 3 | 63 |
-| Score 2 | 155 |
-| Score 1 | 166 |
+| Score 4 | 1 |
+| Score 3 | 50 |
+| Score 2 | 150 |
+| Score 1 | 167 |
 
