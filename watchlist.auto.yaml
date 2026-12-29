@@ -125,3 +125,4 @@ boards:
   - {ats: greenhouse, slug: orennia, name: "orennia"}        # 4 Canadian postings when found, 2026-12-22
   - {ats: greenhouse, slug: daiyafoodsinc, name: "daiyafoodsinc"}        # 4 Canadian postings when found, 2026-12-24
   - {ats: greenhouse, slug: beyondtrust, name: "beyondtrust"}        # 11 Canadian postings when found, 2026-12-26
+  - {ats: greenhouse, slug: quadbridge, name: "quadbridge"}        # 9 Canadian postings when found, 2026-12-29

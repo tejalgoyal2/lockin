@@ -2,9 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (0)
+## Added this run (1)
 
-- none
+- `greenhouse/quadbridge` quadbridge: 9 Canadian postings, 4 pass the title filters
 
 ## Resting (4)
 

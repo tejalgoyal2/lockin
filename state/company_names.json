@@ -71,6 +71,10 @@
   "name": "Terac",
   "checked": "2026-11-13"
  },
+ "Ashby:top-hat": {
+  "name": "Top Hat",
+  "checked": "2026-12-29"
+ },
  "Ashby:yobi": {
   "name": "Yobi",
   "checked": "2026-12-13"
@@ -190,6 +194,10 @@
  "BambooHR:decisivedividendmil": {
   "name": "Marketing Impact",
   "checked": "2026-11-19"
+ },
+ "BambooHR:dilfo": {
+  "name": "Dilfo",
+  "checked": "2026-12-29"
  },
  "BambooHR:emilanderson": {
   "name": "Emil Anderson Group",
@@ -347,6 +355,10 @@
   "name": "Relic",
   "checked": "2026-11-09"
  },
+ "BambooHR:ridgetech": {
+  "name": "RidgeTech Automation",
+  "checked": "2026-12-29"
+ },
  "BambooHR:rogii": {
   "name": "Rogii",
   "checked": "2026-11-26"
@@ -459,6 +471,10 @@
   "name": "Tenstorrent University",
   "checked": "2026-11-25"
  },
+ "Workday:adventhealth.wd12.myworkdayjobs.com/ah_external_career_site": {
+  "name": "",
+  "checked": "2026-12-29"
+ },
  "Workday:agecare.wd10.myworkdayjobs.com/agecare_careers_external": {
   "name": "",
   "checked": "2026-12-16"
@@ -554,6 +570,10 @@
  "Workday:bdx.wd1.myworkdayjobs.com/external_career_site_canada": {
   "name": "",
   "checked": "2026-12-13"
+ },
+ "Workday:beautyhealth.wd12.myworkdayjobs.com/beautyhealthcareer": {
+  "name": "",
+  "checked": "2026-12-29"
  },
  "Workday:beneva.wd10.myworkdayjobs.com/benevasite_carriere": {
   "name": "",
@@ -714,6 +734,10 @@
  "Workday:flsmidth.wd3.myworkdayjobs.com/fls_global": {
   "name": "",
   "checked": "2026-12-17"
+ },
+ "Workday:fortra.wd12.myworkdayjobs.com/fortracareers": {
+  "name": "",
+  "checked": "2026-12-29"
  },
  "Workday:fugro.wd3.myworkdayjobs.com/careers": {
   "name": "Fugro",
@@ -971,6 +995,10 @@
   "name": "",
   "checked": "2026-11-09"
  },
+ "Workday:salesforce.wd12.myworkdayjobs.com/external_career_site": {
+  "name": "",
+  "checked": "2026-12-29"
+ },
  "Workday:salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles": {
   "name": "",
   "checked": "2026-11-28"
@@ -1030,6 +1058,10 @@
  "Workday:synechron.wd1.myworkdayjobs.com/synechroncareers": {
   "name": "",
   "checked": "2026-10-31"
+ },
+ "Workday:syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site": {
+  "name": "",
+  "checked": "2026-12-29"
  },
  "Workday:synnex.wd5.myworkdayjobs.com/hyvecareers": {
   "name": "",

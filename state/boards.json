@@ -396,6 +396,15 @@
    "seen": 1,
    "status": "empty"
   },
+  "greenhouse/quadbridge": {
+   "canadian": 9,
+   "first": "2026-12-29",
+   "last": "2026-12-29",
+   "name": "quadbridge",
+   "probes": 0,
+   "seen": 3,
+   "status": "added"
+  },
   "greenhouse/range": {
    "canadian": 15,
    "first": "2026-12-09",
