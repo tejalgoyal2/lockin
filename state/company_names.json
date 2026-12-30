@@ -3,6 +3,10 @@
   "name": "1Password",
   "checked": "2026-10-31"
  },
+ "Ashby:absorblms": {
+  "name": "Absorb",
+  "checked": "2026-12-30"
+ },
  "Ashby:aerovect": {
   "name": "AeroVect",
   "checked": "2026-11-06"
@@ -194,6 +198,10 @@
  "BambooHR:decisivedividendmil": {
   "name": "Marketing Impact",
   "checked": "2026-11-19"
+ },
+ "BambooHR:demetres": {
+  "name": "Demetres",
+  "checked": "2026-12-30"
  },
  "BambooHR:dilfo": {
   "name": "Dilfo",
@@ -750,6 +758,10 @@
  "Workday:genesys.wd1.myworkdayjobs.com/genesys": {
   "name": "Genesys",
   "checked": "2026-11-04"
+ },
+ "Workday:gfs.wd5.myworkdayjobs.com/intercitypackers": {
+  "name": "",
+  "checked": "2026-12-30"
  },
  "Workday:ghr.wd1.myworkdayjobs.com/lateral-canada": {
   "name": "",
