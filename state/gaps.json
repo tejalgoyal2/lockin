@@ -2843,6 +2843,14 @@
    ],
    "title": "Full Stack Developer - Entry Level"
   },
+  "0a8a4ec0c63b02ea432c72bd1804faddc37119ac": {
+   "company": "Kin Insurance",
+   "date": "2026-12-31",
+   "gaps": [
+    "Ruby"
+   ],
+   "title": "Software Engineer, Back-End Focus"
+  },
   "0a8c882c052105d1e5880dd7addafba0853242f7": {
    "company": "Elevenlabs",
    "date": "2026-11-23",
@@ -17460,6 +17468,15 @@
    ],
    "title": "Software Engineer, Integrations (US + Calgary)"
   },
+  "3f8337ee6844cd37f8b57a36fc002b76ff51a4bc": {
+   "company": "Apply Digital",
+   "date": "2026-12-31",
+   "gaps": [
+    "Datadog",
+    "Grafana"
+   ],
+   "title": "Service Desk Analyst - Tech Support & Troubleshooting"
+  },
   "3f847c2a0eccfe93516fda379c09e5c9c154b92f": {
    "company": "Cohere",
    "date": "2026-12-18",
@@ -20121,6 +20138,15 @@
    "date": "2026-11-15",
    "gaps": [],
    "title": "Marketing Technologist — AI & Automation"
+  },
+  "4913b4fae75046ca68a18ea52ada891998db1163": {
+   "company": "Rogers Foods Ltd.",
+   "date": "2026-12-31",
+   "gaps": [
+    "Cisco",
+    "ITIL"
+   ],
+   "title": "Desktop and Network Support Analyst"
   },
   "4919f4d5477a9082ea936aecebaf8c9842791b30": {
    "company": "Royal Bank of Canada",
@@ -25018,6 +25044,12 @@
    "gaps": [],
    "title": "Energy Engineer – Co-op"
   },
+  "5cd02f1eb521d81201307ad0e27a2b195ee254e5": {
+   "company": "Region of Waterloo",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "Engineering Technologist (Corridor Management)"
+  },
   "5cd318da83792692d2ca2cc8fe5a8af6aa19d90d": {
    "company": "Rogers",
    "date": "2026-12-05",
@@ -26293,6 +26325,14 @@
    "date": "2026-11-01",
    "gaps": [],
    "title": "Information Security Analyst"
+  },
+  "609c28d345505fe025e04806d5e619fba6aeb9e4": {
+   "company": "Compu-Vision Consulting Inc.",
+   "date": "2026-12-31",
+   "gaps": [
+    "Snowflake"
+   ],
+   "title": "Applications Support Analyst (It)"
   },
   "609ceeac70ae97af554f261038869f7f8d45adbc": {
    "company": "RBC",
@@ -30806,6 +30846,12 @@
    ],
    "title": "Software Developer, Critical Systems"
   },
+  "72c29cbdaf4164a424e2cd416a6305af39e51e3a": {
+   "company": "Royal Bank of Canada",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months"
+  },
   "72d1f30d2a40f807d4a9392744b241e79ced6327": {
    "company": "DHL",
    "date": "2026-11-21",
@@ -31057,6 +31103,12 @@
    "date": "2026-10-27",
    "gaps": [],
    "title": "Business Analyst, RBC Amplify 2027, Vancouver"
+  },
+  "73da08ce52a15c6347c54b6f59eee3365ec01abc": {
+   "company": "Jet Support Services, Inc.",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "Technical Advisor – Airframe & Engine"
   },
   "73de22875c7b637b7f444d45be9f6600d8db19f2": {
    "company": "Collectivfide Insurance Brokers Inc.",
@@ -40172,6 +40224,12 @@
     "Oracle"
    ],
    "title": "Database Developer, PL/SQL"
+  },
+  "95077ddd2b14d9db4273489e239980e457aef416": {
+   "company": "Alimentiv",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "Clinical Database Programmer"
   },
   "951347cd0fd7869d83db6972efdb5299e35d5345": {
    "company": "TMX Group",
@@ -57460,6 +57518,12 @@
    "gaps": [],
    "title": "Accounts Payable Analyst, Foreign Real Estate Accounting"
   },
+  "d5918d9917a46870ba1732e057771763c69dc7f8": {
+   "company": "Henry Schein",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "IT Helpdesk Analyst"
+  },
   "d598b8b5bd3df354e67517274040ef68ddd7cb64": {
    "company": "Workada",
    "date": "2026-11-29",
@@ -62780,6 +62844,12 @@
    "gaps": [],
    "title": "Software Developer"
   },
+  "e8fd4af5cc7e36a189c4c7d99ee6ccefebcf4b8c": {
+   "company": "WhatJobs Direct",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "Machine Learning Engineer - Remote"
+  },
   "e8fe40557eaf520034984df1e4496fbb3d8550d9": {
    "company": "OMERS",
    "date": "2026-12-30",
@@ -66459,6 +66529,12 @@
     "Java"
    ],
    "title": "Software Quality Assurance (QA) Analyst"
+  },
+  "f76ac2a7934285c2d0da226cde17107d751942ec": {
+   "company": "Jet Support Services, Inc.",
+   "date": "2026-12-31",
+   "gaps": [],
+   "title": "Engine Technical Advisor"
   },
   "f76b88f3df28969cedee4c7942dacd016b28d18f": {
    "company": "Openai",

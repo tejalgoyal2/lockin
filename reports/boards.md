@@ -6,10 +6,11 @@ What the scanner learned about employer boards (state/boards.json). Boards it fo
 
 - none
 
-## Resting (4)
+## Resting (5)
 
 Failed 3+ reads in a row; tried again after the date shown (a working read clears it).
 
+- `greenhouse/tribalscale`: 3 failures, back on 2027-01-07 (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tribalscale/jobs)
 - `icims/careers-kinaxis.icims.com`: 4 failures, back on 2027-01-08 (ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retries exceeded with url: /jobs/s)
 - `icims/careers-vch.icims.com`: 4 failures, back on 2027-01-08 (ConnectionError: HTTPSConnectionPool(host='careers-vch.icims.com', port=443): Max retries exceeded with url: /jobs/searc)
 - `icims/careersen-mackenzieinvestments.icims.com`: 4 failures, back on 2027-01-08 (ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port=443): Max retries exceeded wi)
@@ -38,7 +39,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/practicebetter` practicebetter: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
-- `lever/achievers` Achievers: empty after 1 probes
+- `lever/achievers` Achievers: empty after 2 probes
 - `lever/kickmaker` kickmaker: dead after 3 probes
 - `lever/knix` knix: dead after 3 probes
 - `lever/mirego` mirego: dead after 3 probes
