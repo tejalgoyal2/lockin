@@ -39,7 +39,7 @@ A board is given up after 3 probes that find nothing to add.
 - `greenhouse/practicebetter` practicebetter: empty after 2 probes
 - `greenhouse/workstream` Workstream: empty after 1 probes
 - `lever/360learning` 360learning: dead after 3 probes
-- `lever/achievers` Achievers: empty after 2 probes
+- `lever/achievers` Achievers: dead after 3 probes
 - `lever/kickmaker` kickmaker: dead after 3 probes
 - `lever/knix` knix: dead after 3 probes
 - `lever/mirego` mirego: dead after 3 probes

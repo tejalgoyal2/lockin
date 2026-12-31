@@ -482,9 +482,9 @@
    "first": "2026-12-30",
    "last": "2026-12-31",
    "name": "Achievers",
-   "probes": 2,
+   "probes": 3,
    "seen": 2,
-   "status": "empty"
+   "status": "dead"
   },
   "lever/alimentiv-2": {
    "canadian": 17,
