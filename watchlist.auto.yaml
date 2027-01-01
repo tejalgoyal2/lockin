@@ -126,3 +126,9 @@ boards:
   - {ats: greenhouse, slug: daiyafoodsinc, name: "daiyafoodsinc"}        # 4 Canadian postings when found, 2026-12-24
   - {ats: greenhouse, slug: beyondtrust, name: "beyondtrust"}        # 11 Canadian postings when found, 2026-12-26
   - {ats: greenhouse, slug: quadbridge, name: "quadbridge"}        # 9 Canadian postings when found, 2026-12-29
+  - {ats: greenhouse, slug: questrade, name: "questrade"}        # 71 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: innodatainc, name: "innodatainc"}        # 12 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: textnowinc, name: "textnowinc"}        # 15 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: momentenergy, name: "momentenergy"}        # 26 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: asteraearlycareer2027, name: "asteraearlycareer2027"}        # 7 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: lanternstudiosinc, name: "lanternstudiosinc"}        # 15 Canadian postings when found, 2027-01-01

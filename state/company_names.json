@@ -95,6 +95,10 @@
   "name": "Appficiency",
   "checked": "2026-12-04"
  },
+ "BambooHR:arcadion": {
+  "name": "Arcadion",
+  "checked": "2027-01-01"
+ },
  "BambooHR:armstrongfluidtechnology": {
   "name": "Armstrong Fluid Technology",
   "checked": "2026-11-09"
@@ -102,6 +106,10 @@
  "BambooHR:azrielifoundation": {
   "name": "Azrieli Foundation",
   "checked": "2026-12-21"
+ },
+ "BambooHR:b3systems": {
+  "name": "B3 Systems",
+  "checked": "2027-01-01"
  },
  "BambooHR:blanclabs": {
   "name": "Blanc Labs",
@@ -291,9 +299,13 @@
   "name": "Martello Technologies",
   "checked": "2026-10-28"
  },
+ "BambooHR:maverixpe": {
+  "name": "Maverix Private Equity",
+  "checked": "2027-01-01"
+ },
  "BambooHR:mmist": {
   "name": "MMIST",
-  "checked": "2026-11-28"
+  "checked": "2027-01-01"
  },
  "BambooHR:morison": {
   "name": "Morison Insurance Brokers",
@@ -338,6 +350,10 @@
  "BambooHR:paybyphone": {
   "name": "PayByPhone",
   "checked": "2026-12-04"
+ },
+ "BambooHR:planitar": {
+  "name": "Planitar",
+  "checked": "2027-01-01"
  },
  "BambooHR:pontosense": {
   "name": "Pontosense",
@@ -390,6 +406,10 @@
  "BambooHR:spoonity": {
   "name": "Spoonity",
   "checked": "2026-11-21"
+ },
+ "BambooHR:sprc": {
+  "name": "Social Research and Planning Council of Hamilton",
+  "checked": "2027-01-01"
  },
  "BambooHR:tantalussystems": {
   "name": "Tantalus",
@@ -591,6 +611,10 @@
   "name": "",
   "checked": "2026-12-29"
  },
+ "Workday:bethany.wd10.myworkdayjobs.com/bethanycareers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:bird.wd3.myworkdayjobs.com/birdconstructioncareers": {
   "name": "",
   "checked": "2026-11-14"
@@ -599,9 +623,17 @@
   "name": "",
   "checked": "2026-11-17"
  },
+ "Workday:bowvalleycollege.wd10.myworkdayjobs.com/bowvalleycollege": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:brenntag.wd3.myworkdayjobs.com/brenntag_jobs": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:caatpension.wd10.myworkdayjobs.com/careers": {
+  "name": "CAAT Pension",
+  "checked": "2027-01-01"
  },
  "Workday:cae.wd3.myworkdayjobs.com/career": {
   "name": "",
@@ -671,9 +703,17 @@
   "name": "Corpay",
   "checked": "2026-12-16"
  },
+ "Workday:cppib.wd10.myworkdayjobs.com/cppinvestments": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:csagroup.wd3.myworkdayjobs.com/csagroup": {
   "name": "CSA Group",
   "checked": "2026-12-15"
+ },
+ "Workday:dacgroup.wd10.myworkdayjobs.com/ext": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:danaher.wd1.myworkdayjobs.com/danaherjobs": {
   "name": "",
@@ -715,6 +755,10 @@
   "name": "",
   "checked": "2026-12-26"
  },
+ "Workday:exfo.wd10.myworkdayjobs.com/exfo_careers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:extendicare.wd10.myworkdayjobs.com/extendicare2023": {
   "name": "",
   "checked": "2026-11-09"
@@ -730,6 +774,14 @@
  "Workday:fedex.wd1.myworkdayjobs.com/ftn_can_external": {
   "name": "",
   "checked": "2026-12-27"
+ },
+ "Workday:fengate.wd10.myworkdayjobs.com/fengate_careers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
+ "Workday:ffpar.wd108.myworkdayjobs.com/external": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:fiserv.wd5.myworkdayjobs.com/ext": {
   "name": "",
@@ -799,6 +851,10 @@
   "name": "",
   "checked": "2026-12-07"
  },
+ "Workday:imax.wd10.myworkdayjobs.com/imax-careers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:ingredion.wd1.myworkdayjobs.com/ingredioncareers": {
   "name": "Ingredion",
   "checked": "2026-11-09"
@@ -831,6 +887,10 @@
   "name": "",
   "checked": "2026-11-21"
  },
+ "Workday:kruger.wd10.myworkdayjobs.com/kruger_products": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:kyndryl.wd5.myworkdayjobs.com/ismcareers": {
   "name": "",
   "checked": "2026-11-13"
@@ -847,6 +907,10 @@
   "name": "",
   "checked": "2026-11-09"
  },
+ "Workday:lithia.wd504.myworkdayjobs.com/pfaffcareers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:livenation.wd503.myworkdayjobs.com/tmexternalsite": {
   "name": "",
   "checked": "2026-12-11"
@@ -862,6 +926,10 @@
  "Workday:maersk.wd3.myworkdayjobs.com/apmt_careers": {
   "name": "",
   "checked": "2026-12-13"
+ },
+ "Workday:marcusmillichap.wd108.myworkdayjobs.com/marcusmillichap": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:marmon.wd501.myworkdayjobs.com/marmon_careers": {
   "name": "",
@@ -919,6 +987,10 @@
   "name": "",
   "checked": "2026-12-13"
  },
+ "Workday:newchartertech.wd12.myworkdayjobs.com/newchartertechnologies": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:northlandpower.wd3.myworkdayjobs.com/externalcs": {
   "name": "",
   "checked": "2026-12-16"
@@ -934,6 +1006,10 @@
  "Workday:onehealthineers.wd3.myworkdayjobs.com/shsjb": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:onni.wd10.myworkdayjobs.com/capwest_external_careers": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:onni.wd10.myworkdayjobs.com/onni_external_careers": {
   "name": "",
@@ -967,13 +1043,25 @@
   "name": "PetValu",
   "checked": "2026-11-09"
  },
+ "Workday:prhc.wd10.myworkdayjobs.com/prhc": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:priceline.wd1.myworkdayjobs.com/priceline": {
   "name": "",
   "checked": "2026-11-10"
  },
+ "Workday:prim.wd108.myworkdayjobs.com/primoris": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:primerica.wd1.myworkdayjobs.com/pri": {
   "name": "",
   "checked": "2026-11-09"
+ },
+ "Workday:promachbuilt.wd108.myworkdayjobs.com/promach": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:publichealthontario.wd10.myworkdayjobs.com/phocareersite": {
   "name": "",
@@ -1007,6 +1095,10 @@
   "name": "",
   "checked": "2026-11-09"
  },
+ "Workday:sagardholdings.wd10.myworkdayjobs.com/sagardcareers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:salesforce.wd12.myworkdayjobs.com/external_career_site": {
   "name": "",
   "checked": "2026-12-29"
@@ -1034,6 +1126,10 @@
  "Workday:seamar.wd12.myworkdayjobs.com/sea_mar": {
   "name": "Sea Mar",
   "checked": "2026-12-13"
+ },
+ "Workday:shift4payments.wd108.myworkdayjobs.com/shift4_external_careersite": {
+  "name": "",
+  "checked": "2027-01-01"
  },
  "Workday:slihrms.wd3.myworkdayjobs.com/careers": {
   "name": "",
@@ -1111,6 +1207,10 @@
   "name": "",
   "checked": "2026-12-13"
  },
+ "Workday:tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers": {
+  "name": "",
+  "checked": "2027-01-01"
+ },
  "Workday:trendmicro.wd3.myworkdayjobs.com/external": {
   "name": "",
   "checked": "2026-11-21"
@@ -1166,5 +1266,9 @@
  "Workday:wilsonhcg.wd5.myworkdayjobs.com/wilson_careers": {
   "name": "Wilson",
   "checked": "2026-12-16"
+ },
+ "Workday:worldpac.wd108.myworkdayjobs.com/worldpac_careers": {
+  "name": "",
+  "checked": "2027-01-01"
  }
 }
