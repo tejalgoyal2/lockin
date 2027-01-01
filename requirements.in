@@ -4,4 +4,4 @@
 requests>=2.31
 pyyaml>=6.0.5
 cryptography>=51.0.1
-pyarrow>=17      # reads the Jobhive dataset's Parquet snapshots
+pyarrow>=27.0.0      # reads the Jobhive dataset's Parquet snapshots
