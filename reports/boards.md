@@ -2,14 +2,9 @@
 
 What the scanner learned about employer boards (state/boards.json). Boards it found by itself are in `watchlist.auto.yaml`.
 
-## Added this run (6)
+## Added this run (1)
 
-- `greenhouse/questrade` questrade: 71 Canadian postings, 14 pass the title filters
-- `greenhouse/innodatainc` innodatainc: 12 Canadian postings, 12 pass the title filters
-- `greenhouse/textnowinc` textnowinc: 15 Canadian postings, 10 pass the title filters
-- `greenhouse/momentenergy` momentenergy: 26 Canadian postings, 6 pass the title filters
-- `greenhouse/asteraearlycareer2027` asteraearlycareer2027: 7 Canadian postings, 5 pass the title filters
-- `greenhouse/lanternstudiosinc` lanternstudiosinc: 15 Canadian postings, 4 pass the title filters
+- `greenhouse/sitimecorporation` sitimecorporation: 17 Canadian postings, 4 pass the title filters
 
 ## Resting (5)
 

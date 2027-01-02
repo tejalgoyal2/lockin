@@ -132,3 +132,4 @@ boards:
   - {ats: greenhouse, slug: momentenergy, name: "momentenergy"}        # 26 Canadian postings when found, 2027-01-01
   - {ats: greenhouse, slug: asteraearlycareer2027, name: "asteraearlycareer2027"}        # 7 Canadian postings when found, 2027-01-01
   - {ats: greenhouse, slug: lanternstudiosinc, name: "lanternstudiosinc"}        # 15 Canadian postings when found, 2027-01-01
+  - {ats: greenhouse, slug: sitimecorporation, name: "sitimecorporation"}        # 17 Canadian postings when found, 2027-01-02

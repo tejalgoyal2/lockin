@@ -47,11 +47,10 @@ _"N Locations", the description could not be read and the place in the link is n
 - [Clinical Care Analyst](https://mysrhs.wd108.myworkdayjobs.com/srhs/job/Pascagoula-MS/Clinical-Care-Analyst_JR102464) | mysrhs | 2 Locations | 2027-01-01
 - [Payment Integrity Analyst](https://careoregon.wd12.myworkdayjobs.com/co/job/Remote-Oregon/Payment-Integrity-Analyst_JR101104) | careoregon | 2 Locations | 2027-01-01
 
-## not_a_tech_job: 147
+## not_a_tech_job: 142
 
 _the description does not show a tech job: the less the title says, the more of your tools it must name (jd.relevance)_
 
-- [Support Engineer (Network Dept.) Intern](https://ca.linkedin.com/jobs/view/support-engineer-network-dept-intern-at-touch-solve-4441776492?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Touch & Solve | British Columbia | 2027-01-01 (generic title, 0 of your tools in the description (needs 2))
 - [Content Specialist (Part-Time)](https://job-boards.greenhouse.io/doxim/jobs/4526554009) | Doxim | Remote - Canada | 2027-01-01 (generic title, 0 of your tools in the description (needs 2))
 - [Quality Assurance Data Controller (Steel Products)](https://surespanca.bamboohr.com/careers/189) | surespanca | Duncan, British Columbia | 2027-01-01 (no tech term in the description)
 - [Compliance Analyst](https://job-boards.greenhouse.io/textnowinc/jobs/4463824009) | TextNow, Inc. | Waterloo, Ontario - Hybrid | 2027-01-01 (generic title, 0 of your tools in the description (needs 2))
@@ -91,14 +90,13 @@ _the description does not show a tech job: the less the title says, the more of 
 - [Battery Abuse Testing Engineer](https://job-boards.greenhouse.io/momentenergy/jobs/4522948009) | Moment Energy | Surrey, BC | 2027-01-01 (no tool or technology named in the description)
 - [Applications Engineer](https://job-boards.greenhouse.io/momentenergy/jobs/4531801009) | Moment Energy | Surrey, BC | 2027-01-01 (generic title, 0 of your tools in the description (needs 2))
 - [Communications Specialist](https://xtractone.bamboohr.com/careers/231) | xtractone | Toronto, Ontario | 2027-01-01 (generic title, 0 of your tools in the description (needs 2))
+- [API 510 Vessel Turnaround Inspector: Fall 2027, Vancouver BC](https://visionintegrity.bamboohr.com/careers/61) | visionintegrity | Vancouver, British Columbia | 2027-01-01 (no tool or technology named in the description)
 
-## experience_too_high: 144
+## experience_too_high: 137
 
 _the JD asks for more experience than jd.max_years (2): 3 or more years, or a range that starts at 2_
 
-- [IT Engineer](https://ca.trabajo.org/job-649-cc7fd7ff591c1282ff95b35ba4e79195?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | YOFC | British Columbia | 2027-01-01 (asks 2-3 years)
-- [Network Field Engineer](https://bebee.com/ca/jobs/network-field-engineer-sharp-brains-limited-prince-george-bc--t7xk-944439759?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Sharp Brains Limited | Prince George, BC | 2027-01-01 (asks 2-5 years)
-- [Database Administrator](https://jobmesh.io/job/01a2d0a6-6232-7795-9368-9da95549432e?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | EIZIE | Kitamaat Village, BC | 2027-01-01 (asks 3+ years)
+- [Data Engineer](https://jobs.scotiabank.com/job/Toronto-Data-Engineer-ON-M5H-4B6/608698217/) | Scotiabank | Toronto, ON, CA, M5H 4B6 | 2027-01-02 (asks 4+ years)
 - [Software Developer](https://job-boards.greenhouse.io/thoughtexchange/jobs/4401753009) | ThoughtExchange | Remote, Canada | 2027-01-01 (asks 3+ years)
 - [Water Management Engineer (NOC 21300)](https://wjgroundwater.bamboohr.com/careers/99) | wjgroundwater | North York, Ontario | 2027-01-01 (asks 7+ years)
 - [Site Reliability Engineer](https://job-boards.greenhouse.io/textnowinc/jobs/4221599009) | TextNow, Inc. | Canada - Remote | 2027-01-01 (asks 3+ years)
@@ -136,11 +134,14 @@ _the JD asks for more experience than jd.max_years (2): 3 or more years, or a ra
 - [AI Engineer](https://yuja.bamboohr.com/careers/561) | yuja | North York, Ontario | 2027-01-01 (asks 2-3 years)
 - [Financial Analyst - Parkland Lifestyle Residences - Full-Time - Permanant](https://job-boards.greenhouse.io/parklandretirementcareers/jobs/4510139009) | Parkland Retirement Living & Lifestyle Residences | Etobicoke, Ontario, Canada | 2027-01-01 (asks 3+ years)
 - [LC Mass Spec Analytical Chemistry Scientist](https://job-boards.greenhouse.io/certifiedgroup/jobs/4356635009) | Certified Group | Kitchener, ON, Canada | 2027-01-01 (asks 5+ years)
+- [GC Mass-Spec Analytical Chemistry Scientist](https://job-boards.greenhouse.io/certifiedgroup/jobs/4356614009) | Certified Group | Kitchener, ON, Canada | 2027-01-01 (asks 5+ years)
+- [Manger, Business Technology Solutions](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562169009) | Connor, Clark & Lunn Financial Group Ltd. | Toronto, Ontario, Canada | 2027-01-01 (asks 7+ years)
 
-## requires_french: 20
+## requires_french: 19
 
 _the JD requires French_
 
+- [Sailpoint Developer](https://careers.bankofcanada.ca/job/Ottawa-%28Downtown%29-Sailpoint-Developer-ON/608703517/) | Bank of Canada | Ottawa (Downtown), ON, CA | 2027-01-02
 - [Bilingual Client Services Specialist - Questbank (English & French)](https://job-boards.greenhouse.io/questrade/jobs/4485722009) | Questrade | Toronto, Ontario, Canada | 2027-01-01
 - [Acquisition Specialist](https://job-boards.greenhouse.io/questrade/jobs/4512649009) | Questrade | Toronto, Ontario, Canada | 2027-01-01
 - [Support Engineer in Test (Bilingual – French/English)](https://yuja.bamboohr.com/careers/559) | yuja | North York, Ontario | 2027-01-01
@@ -159,13 +160,13 @@ _the JD requires French_
 - [Client Success Analyst - Bilingual (French & English)](https://yuja.bamboohr.com/careers/564) | YuJa Inc. | North York, Ontario | 2026-12-29
 - [Health and Safety Specialist - Power Systems](https://recruiting.ultipro.ca/TOR5001TIL/JobBoard/24cbbe4b-86ee-4afa-9385-92863afdf1bd/OpportunityDetail?opportunityId=1aba7efc-f852-4028-bb59-f938da7bb78a) | Toromont Cat | Concord, ON, Canada | 2026-12-28
 - [Bilingual Human Resources Specialist – English & French -Hybrid Role](https://jobs.dayforcehcm.com/en-US/unitedservicesgroup/CANDIDATEPORTAL/jobs/3512) | United Services Group | Vaughan, ON, CA | 2026-12-27
-- [Software Engineering Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | Canada | 2026-12-26
-- [Software Engineer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | Canada | 2026-12-26
 
 ## requires_enrollment: 18
 
 _the JD asks for a currently enrolled student_
 
+- [GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) | Scotiabank | Toronto, ON, CA | 2027-01-02
+- [GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) | Scotiabank | Toronto, ON, CA | 2027-01-02
 - [Digital Design Engineer Intern (Toronto)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731399005) | Astera Labs Early Career - North America 2027 | Toronto, Ontario, Canada | 2027-01-01
 - [Engineering Intern](https://csmc.bamboohr.com/careers/66) | csmc | Waterloo, Ontario | 2027-01-01
 - [Intern, Investment Data Architecture](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Connor, Clark & Lunn Financial Group Ltd. | Vancouver, British Columbia, Canada | 2027-01-01
@@ -182,8 +183,6 @@ _the JD asks for a currently enrolled student_
 - [Student, Security Operations Centre](https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CATSA&cws=46&rid=2556) | CANADIAN AIR TRANSPORT SECURITY AUTHORITY | Ottawa - Head Office, Ontario, CA | 2026-12-29
 - [IT Enablement & Innovation Intern](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) | Trans Mountain | Calgary, AB, Canada | 2026-12-28
 - [Data Services Co-op](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) | ARC Resources | Calgary, AB, Canada | 2026-12-28
-- [GIS Analyst Co-op](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | 2026-12-26
-- [Student Intern, Aerospace and Defense, Material Pricing and Product Data](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Aerospace-and-Defense%2C-Material-Pricing-and-Product-Data-ON/1452685833/) | Celestica | Toronto, ON, CA | 2026-12-26
 
 ## location_ats_not_canada: 13
 
